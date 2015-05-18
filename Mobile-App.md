@@ -1,5 +1,6 @@
 # Screenshots
 
-## Settings
+(Must be signed into Slack)
 
-![Settings](https://files.slack.com/files-pri/T024GV2BW-F04QYV92L/settings.png)
+[https://files.slack.com/files-pri/T024GV2BW-F04QYV92L/settings.png](Settings)
+
