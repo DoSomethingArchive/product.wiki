@@ -72,16 +72,12 @@ hand. Generally, solution statements derive from expert opinions and case studie
 ## Supporting Statement on the Solution
 This statement is responsible for providing some color to the solution fact or statement. It will appear in The Solution column under the Solution fact or Statement (depending on which one is used for the campaign). To fill in the statement in the admin view, simply enter your text in the box labeled “Supporting Statement on the Solution.”    
 
-(Ex. _Solution Statement:_ Make and mail a birthday card to help ensure everyone gets to celebrate on their special day! _Supporting Statement on the Solution:_ A shelter staff member will receive the card you send. Then, the staff member, family, or friends will write a personal message inside for the birthday boy or girl.
-Additional Facts 
+(Ex.  
+_Solution Statement:_ Make and mail a birthday card to help ensure everyone gets to celebrate on their special day!   
+_Supporting Statement on the Solution:_ A shelter staff member will receive the card you send. Then, the staff member, family, or friends will write a personal message inside for the birthday boy or girl.
 
-The next field in the “Know it” section is adding additional Facts. These will appear on the member view in The Problem column - with the title “Learn more about [whatever issue the campaign is addressing}. Pictured below: 
-
-
-
-When a member clicks on “Learn more about…” - the pop-up modal will appear as pictured below: 
-
-
+### Additional Facts 
+These will appear on the member view under The Problem heading - with the hyperlinked title “Learn more about [whatever issue the campaign is addressing}." When a member clicks this link, a modal will pop-up displaying the cited facts.
 
 To fill in the additional facts - see section on filling in the “Problem Fact.” A completed Fact section in the admin view is pictured below: 
 
