@@ -2,7 +2,7 @@ The campaigns template has the following tabs for admins. If you don't see one o
 
 ![image](https://cloud.githubusercontent.com/assets/6330971/7706442/6dc3095a-fe18-11e4-963f-784516e5412f.png)
 
-* ### View ###
+* ### View
     * View is what a member will see when they are signed up for the campaign and logged in. If the campaign is in the closed state, the view tab will show the closed view of the campaign. Obviously if the campaign is unpublished, members will be taken to a 404 page.
 * # Edit
     * Edit is the form site editors fill out to create a campaign. Nearly all of the changes you'd like to make to a campaign can be made from this form.
