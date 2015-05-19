@@ -37,7 +37,7 @@ Follow this suggested template: "Sign up for facts on _______ [issue] and tips o
    
 (Ex. Sign up for facts on youth homelessness and instructions and stencils for two simple birthday cards. You'll also receive instructions on how to mail your cards. Plus, you’ll enter for the chance to win a $10,000 scholarship!)
 
-### Secondary Call to Action
+#### Secondary Call to Action
 Essentially, rewrite a shorter version of the CTA. If possible, include key phrases for SEO. This will be displayed with another "Sign Up" button at the bottom of the pitch page, and when a "beta" arrives at the campaign via an "alpha's" shared reportback. 
    
 (Ex. Send a birthday card.) 
@@ -90,18 +90,9 @@ FAQ can be reordered using the four-way arrows on the left of each question and 
 If your campaign has a PSA, this is where you add the link. Select "YouTube.com" from the Provider dropdown menu and add the ID of the Youtube video (comes after the ?v=) to the Video ID field.
 
 ## Starter Statement 
-The next section to be filled out is called the “Starter Statement.” This statement serves as a transitional statement between the “Know it” section, which is purely informational, to the “Plan it” section which requires action. It should be no more than 135 characters. The statement will appear under “Plan it” - as pictured below: 
+This statement serves as a transitional statement between the “Know it” section, which is purely informational, to the “Plan it” section which requires action. It should be no more than 135 characters. The statement will appear directly under the “Plan It” section header.  
 
-
-
-To fill in the “Starter Statement” in the Admin view: 
-
-1. Click the Starter Statement Title 
-
-A box will appear 
-
-
-2. The first field you will see in the box is titled “Starter Statement Header” - only fill this in if you are creating an SMS game. If you are creating an standard campaign - leave this blank. 
+The first field you will see in the box is titled “Starter Statement Header” - only fill this in if you are creating an SMS game. If you are creating an standard campaign - leave this blank. 
 
 3. Fill in the box titled “Campaign Specific Starter Statement” by clicking the box so that it is highlighted blue. 
 
