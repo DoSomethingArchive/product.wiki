@@ -7,32 +7,32 @@ Congrats on writing your first campaign! A few important rules and tips before w
 
 Here we go, section by section!
 ## Basic Info
-### Campaign Title
+#### Campaign Title
 A good campaign title should not only give users a sense of what the campaign is about but also incorporate the DoSomething.org brand. We want our titles to be fun, bold, and a bit cheeky. This title appears anywhere the campaign is referenced - the homepage, the campaign finder, the "Explore Campaigns" page (dosomething.org/campaigns), campaign collections, and the email digest. You can come up with something, but if you need help ask our content editor to give a few suggestions while he is editing the content.  
   
 (Ex: Birthday Mail, Trick or Treat for TP, 1 Star for Hate, Mirror Messages.)
 
-### Call to Action 
+#### Call to Action 
 A good call to action is simple, concise, and clear. It should tell users exactly what they are being asked to do in the most specific way possible. A call to action is one sentence, a maximum of 65 characters, and will always start with a verb and end with a period. This sentence appears anywhere the campaign is referenced - the homepage, the campaign finder, the "Explore Campaigns" page (dosomething.org/campaigns), campaign collections, and the email digest.
 
-### Campaign Type
+#### Campaign Type
 You must select one of these two options, as the active template will change depending on which you choose:
 * **Campaign** This is the category for most campaigns we do.
 * **SMS Game** This is the category for SMS experiences like The Bully Text and Science Sleuth.
 
-### Campaign Status
+#### Campaign Status
 You must select one of these two options, as it will change if the campaign is displayed to users as open or closed. (Closing campaigns will be discussed in another section. - link this)
 
-### Proof of Impact 
+#### Proof of Impact 
 Copy and paste the link for the campaign's impact sheet in this field. Make sure that the document is at least viewable by everyone at DoSomething.org.
 
-### Cover Image
+#### Cover Image
 This is uploaded by the creative team. If a photo is uploaded to the site but not associated with your campaign, start typing the image's name and you will be provided with a menu of options to select from. This image appears anywhere the campaign is referenced - the homepage, the campaign finder, the "Explore Campaigns" page (dosomething.org/campaigns), campaign collections, and the email digest.
 
 ## Pitch Page Additional Info
 Both of the following sections must be filled out for each campaign. They provide a user more context, explicitly call out the value add of signing up, and help optimize pitch pages for search engines.
 
-### What You Get
+#### What You Get
 Follow this suggested template: "Sign up for facts on _______ [issue] and tips on _______ [action]. You’ll also receive [anything the user physically gets like a banner or a sign template]. Plus, you’ll enter for the chance to win _________ [incentive]." 
    
 (Ex. Sign up for facts on youth homelessness and instructions and stencils for two simple birthday cards. You'll also receive instructions on how to mail your cards. Plus, you’ll enter for the chance to win a $10,000 scholarship!)
@@ -52,7 +52,7 @@ Only check the _Show End Date on Pitch & Action Page_ box if you would like the 
 ## Know It 
 This section outlines the specific problem the user will be addressing, details the proven solution, and then provides more context for the call to action than the call to action you filled out in the Basic Info section. It concisely explains why the user is doing what they are doing and why it is important. The problem and solution sections also appear on the pitch page to give users more context for signing up.
 
-### Problem Fact (user facing: The Problem) 
+#### Problem Fact (user facing: The Problem) 
 This is the specific issue the campaign call to action is addressing and must ALWAYS be cited. It’s important that our members not only trust us but that they can point to fact when questioned about the action they are taking. The other reason we cite our facts is so that they can be entered into our Facts Database - a sitewide database populated by any fact used in a campaign. It not only creates facts that can be used to create 11 Facts pages, but 
 this set up allows for content to be more easily updated (updating or rephrasing a fact in the database causes the changes to be reflected wherever the fact is listed throughout the site).
 
@@ -63,86 +63,52 @@ would be “smoking.” After typing in the keyword, a drop down menu will appea
 
 **2. Create a new fact.** To create a new fact, click the green "plus" sign on the right end of the problem statement box. You will be taken to the "Create a Fact" form. Fill in the “Fact” field with the fact you would like to add. Try to limit your fact to 135 characters. Fill in the “Source” field with fact’s source, using the [Citation Style Guide](https://docs.google.com/a/dosomething.org/document/d/1PtEqReKXU4s3tcXl-CaVvThQSEQcsx7j26k0OwqlCDE/edit), and save the fact using the button at the bottom of the screen. You will be taken back to the campaign creation page and your added fact will appear in the “Problem Fact” field. 
 
-## Solution Fact/Statement (user facing: The Solution) 
+#### Solution Fact/Statement (user facing: The Solution) 
 You will notice that the “Problem Fact” in the admin view is followed by two sections: “The Solution Fact” and “The Solution Statement.” For any campaign, you can choose to fill in “The Solution Fact” OR “The Solution Statement,” but NEVER both. Much like the Problem Fact, the Solution Fact must be a cited statement that is proven to solve the problem outlined previously.
 
 The Solution Statement does not have to be cited, but should be a well recognized solution to the problem at
 hand. Generally, solution statements derive from expert opinions and case studies. To fill in the Solution Statement, simply type the statement in the box labeled “Solution Statement.”
 
-## Supporting Statement on the Solution
+#### Supporting Statement on the Solution
 This statement is responsible for providing some color to the solution fact or statement. It will appear in The Solution column under the Solution fact or Statement (depending on which one is used for the campaign). To fill in the statement in the admin view, simply enter your text in the box labeled “Supporting Statement on the Solution.”    
 
 (Ex.  
 _Solution Statement:_ Make and mail a birthday card to help ensure everyone gets to celebrate on their special day!   
 _Supporting Statement on the Solution:_ A shelter staff member will receive the card you send. Then, the staff member, family, or friends will write a personal message inside for the birthday boy or girl.
 
-### Additional Facts 
+#### Additional Facts 
 These will appear on the member view under The Problem heading - with the hyperlinked title “Learn more about [whatever issue the campaign is addressing}." When a member clicks this link, a modal will pop up displaying the cited facts. To fill in the additional facts - see option 2 in the instructions about filling in the “Problem Fact.” 
 
-### Frequently Asked Questions (FAQ)
+#### Frequently Asked Questions (FAQ)
 The last section in the “Know It” section to complete is the “FAQ” (Frequently Asked Questions) - much like the “Facts” section detailed above - the FAQ will appear as a bulleted item under “The Problem.” When clicked, a modal will pop up displaying the FAQ.  
 
 Write questions as if a member was asking them (ex. "Where do I send the birthday cards I make?") and answer them in a friendly manner. To add more questions and answers click the “Add another item" button, and to remove an item, click the “Remove” button.  
 
 FAQ can be reordered using the four-way arrows on the left of each question and answer pair. As a best practice, order what is likely to be the most common question first. All campaigns should have FAQ. Don't hesitate to reiterate important information that can be found in the campaign template.
 
-### Video
+#### Video
 If your campaign has a PSA, this is where you add the link. Select "YouTube.com" from the Provider dropdown menu and add the ID of the Youtube video (comes after the ?v=) to the Video ID field.
 
 ## Starter Statement 
 This statement serves as a transitional statement between the “Know it” section, which is purely informational, to the “Plan it” section which requires action. It should be no more than 135 characters. The statement will appear directly under the “Plan It” section header.  
 
-The first field you will see in the box is titled “Starter Statement Header” - only fill this in if you are creating an SMS game. If you are creating an standard campaign - leave this blank. 
+The first field you will see in the box is titled “Starter Statement Header” - only fill this in if you are creating an SMS game - link. If you are creating an standard campaign - leave this blank. 
 
-3. Fill in the box titled “Campaign Specific Starter Statement” by clicking the box so that it is highlighted blue. 
+## Plan it 
+The “Plan it” section provides a list of all the prep a member needs to do before completing a campaign. It can contain up to 4 headers:  
 
+1. **Stuff You Need** Anything a member needs in order to complete the action 
+2. **Time and Place** Advice on timing and location for completing the action,
+3. **VIPs** Information on people that may need to be involved to complete the action. 
+4. **Hype** Advice on how a member can market the campaign to other people and how to promote it once it goes live. 
 
+Not all of these apply to every campaign, but at least TWO of the categories MUST be filled in in order to complete this section. A good rule of thumb is that all the content in this section should be as specific to the campaign as possible.  
 
-Fill in the statement 
-
-
-
-
-Plan it 
-The “Plan it” section provides a list of all the prep a member needs to do before completing a campaign. The picture below shows what it looks like to users: 
-
-
-
-It can contain up to 4 categories: 
-
-1. Stuff You need - Anything a member needs in order to complete the action 
-2. Time and Place - Advice on timing and location for completing the action 
-3. VIPs - Information on people that may need to be involved to complete the action. 
-4. Hype - Advice on how a member can market the campaign to other people and how to promote it once it goes live. 
-
-Not all of these apply to every campaign, but at least TWO of the categories MUST be filled in in order to complete this section. 
-
-Let’s get this section filled in! 
-
-1. Click “Plan it” 
-A box will drop down 
-
-Stuff you need 
-This will always appear as a bulleted list in the user view - pictured below  
-
-
-
-
-
-Click the box so that it is highlighted blue. 
-
-
-
-Rules: Stuff you Need 
-In order to have the items listed to appear as a bulleted list in the user view, please follow these instructions: 
-Put “ * “ in front of the word. For example, “*paper*crayons*smiles” 
-Capitalize the first letter of the first word in the list. For example, “*Paper” not “*paper” 
-Don’t use articles in a list. For example, *Car NOT *A Car 
-Use periods after the end of a list item if it’s sentence or long fragment. Do not use a period if it’s a single item. 
-
-The entered list will look like this in the admin view: 
-
-
+**Stuff you Need** In order to have the items listed to appear as a bulleted list in the user view, please follow these instructions: 
+* Put “ * “ in front of the word. For example, “*paper*crayons*smiles” 
+* Capitalize the first letter of the first word in the list. For example, “*Paper” not “*paper” 
+* Don’t use articles in a list. For example, *Car NOT *A Car 
+* Use periods after the end of a list item if it’s sentence or long fragment. Do not use a period if it’s a single item. 
 
 Action Guide 
 
