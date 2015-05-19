@@ -1,0 +1,34 @@
+The campaigns template has the following tabs for admins. If you don't see one of the following tabs fear not, it's most likely because it either a. doesn't apply to that campaign (i.e. Closed, Active, and/or Archive Activity) or b. your user role doesn't have access to those tabs. If you don't see the tab you need, please ask one of the friendly folks on the product team and they'll be happy to assist you.
+
+![image](https://cloud.githubusercontent.com/assets/6330971/7706442/6dc3095a-fe18-11e4-963f-784516e5412f.png)
+
+* # View
+    * View is what a member will see when they are signed up for the campaign and logged in. If the campaign is in the closed state, the view tab will show the closed view of the campaign. Obviously if the campaign is unpublished, members will be taken to a 404 page.
+* # Edit
+    * Edit is the form site editors fill out to create a campaign. Nearly all of the changes you'd like to make to a campaign can be made from this form.
+    * For documentation on the edit form see (link)
+* # Revisions
+    * This tab stores all previous revisions that have been made to a campaign. Here you can track who made a change when and also compare from one revision to another.
+* # Custom Settings
+    * This tab includes more unique customizations you can make to a campaign including:
+        * Different styles for sponsors
+        * Additional signup data like address collection form for shipping out items or school collection
+        * Impact and signup goals and progress
+        * A view of MailChimp and Mobile Commons groups connected to the campaign
+        * Asking for # of participants on the reportback form
+    * See documentation on the custom settings tab here (link)
+* # Pitch
+    * This tab shows what the pitch page looks like to users who are not signed up for the capaign
+* # Closed
+    * This tab shows what the campaign will look like once you put the campaign in the closed state.
+    * See documentation on closing campaigns (link)
+    * Note: partners can see this tab by sending them directly to the link (i.e. https://www.dosomething.org/node/362/closed) if they are signed in using the partnership username.
+* # Active
+    * This tab shows what the action page will look like once you put the campaign into the active state.
+    * Note: partners can see this tab by sending them directly to the link (i.e. https://www.dosomething.org/node/362/active) if they are signed in using the partnership username.
+* # Remove Signup
+    * This tab allows editors to remove their signup from the campaign. This is especially useful for testing purposes when we ask for additional information like address or school.
+* # Signups
+    * This tab shows all users who have signed up for a campaign and the timestamp of their signup.
+* # Archive Activity
+    * This tab should be used when running a campaign for a second (third, etc.) time. It moves all signups and reportbacks for this campaign over to a campaign run associated with the campaign. This way a user is able to start fresh on a campaign instead of updating her reportback record from a previous year.
