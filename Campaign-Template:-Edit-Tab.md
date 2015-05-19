@@ -133,60 +133,18 @@ A location finder is optional and only needs to be filled out for campaigns that
 
 (Ex. Find a local food bank that accepts donations. Call them to arrange drop off in advance.)
  
- will either: 
+For the _External Location Finder URL_ field, either: 
 
 * **link off to external site** that lists the locations necessary, like an H & M store finder for Comeback Clothes
 * **link to a staff-curated list** of organizations that have opted in to receive the item, like a list of Meals on Wheels locations for Love Letters
 
+## Do It 
+If member looks at nothing else related to the campaign, this section should be enough for them to complete the action. _During Header, During Copy, Snap a Pic, After Header,_ and _After Copy_, are required fields. Additionally, at least one tip under the During step must be filled in.
 
-
-A new box will drop down. The first section to fill in is the “Location Finder Copy.” This should introduce what the location finder is helping users find. 
-
-
- Click the box so that it highlights blue, and fill in the copy. 
-
-
- Next, in the box titled “External Location Finder URL” 
-
-
-
-Enter the link where users can find locations. 
-
-On the user view, this will appear as a button labeled “Locate” and pictured below. 
-
-Do it 
-The next section to complete is: “Do it.”
-
- If member looks at nothing else related to the campaign, this section should be enough for them to complete the action. 
-
-The section will always have the following three parts: 
-1. During 
-2. Snap a Pic 
-3. After 
-
-This is how it looks on the user view: 
-
-
-
-
-Now let’s start filling in these sections: 
-
-
-1. Click “Do it” 
-
-A box will drop down. 
-
-
-During Section: 
+#### During Section: 
 The during section contains tips for when the action starts. For example, if a young person is running clothing drives this section would contain tips for what to do while the drive is happening. 
 
-To fill it in: 
-
-1. Click the box titled: “During Header” so that it is highlighted blue. 
-
-
-
-The Rules: During Header 
+##### During Header 
 The header will state what the member needs to do before taking a picture. The text in the header	should follow these rules: 
 - Must start with a verb 
 - Must end with an “!” 
