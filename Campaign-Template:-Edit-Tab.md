@@ -39,15 +39,11 @@ Essentially, rewrite a shorter version of the CTA. If possible, include key phra
 (Ex. Send a birthday card.) 
 
 ## Timing
-Each of these fields is optional. Only fill each out if it's needed - for campaigns with scholarships attached,  
-Also just because you give something a high season, doesn't mean it needs a low season, and vice versa. 
-However, if you give something a High Season Start Date, make sure you give it a High Season End Date. 
-Campaigns that are in high season will have higher priority than non-seasonal campaigns, and campaigns that are in low season will have lower priority than non-seasonal campaigns.
-High Season: When a campaign should appear higher on search returns and on the home page 
-Low Season: When a campaign should appear lower on search returns and will not appear on the homepage 
+Each of these fields is optional. Only fill each out if it's needed - for campaigns with scholarships attached, or for a campaign with a hard end date like Teens for Jeans, or if a campaign is particularly relevant during a certain time and irrelevant during another (think Trick or Treat for TP; no one cares about it in July). Additionally, just because you give something a high season, doesn't mean it needs a low season, and vice versa. However, if you give something a High Season Start Date, make sure you give it a High Season End Date. Campaigns that are in high season will have higher priority than non-seasonal campaigns (in the finder and Explore Campaigns page), and campaigns that are in low season will have lower priority than non-seasonal campaigns.
+* **High Season:** When a campaign should appear higher on search returns and on the home page 
+* **Low Season:**  When a campaign should appear lower on search returns and will not appear on the homepage 
 
-Campaigns can have a high season without a low season, and vice versa. However, if you give campaign a High season start date - you must also give it a High season end date.
-
+Only check the __Show End Date on Pitch & Action Page__ if you would like the end date to appear below the call to action on the campaign's pitch page. This should only be checked for campaigns with scholarships attached, or for a campaign with a hard end date like Teens for Jeans.
 
 ## Know it 
 
@@ -549,4 +545,3 @@ Fill in campaign specific verb
 4. Click the box titled “Report back copy” so that it highlights blue. This copy should direct user on what picture to submit 
 
 Fill in text 
-
