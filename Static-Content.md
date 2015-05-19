@@ -22,21 +22,25 @@ We try to keep these pages as kickass as possible, so you have to show them to a
 
 * **User Experience**: Julie will work out with you which sections make the most sense for your content.
 
-* **Photos/art: Gets okay'd by Keri
+* **Photos/art**: Gets okay'd by Keri
 
-* **Words: Ben will help you. He will either write or need to have a look before we publish.
+* **Words**: Ben will help you. He will either write or need to have a look before we publish.
 
 ### MARKDOWN HOW-TO
 
 Never used it before? Now's a **great** time to learn! Markdown are additions to text in the admin view that affect fonts on the website. You can make additional headers to break up large text sections (like internships), create links, bolds + italics, and bullet lists. We never use ordered lists (1, 2, 3 etc).
 
 ------------------------------------------------------------------------------------------------
-https://cloud.githubusercontent.com/assets/6331017/7706315/c95ae0fe-fe17-11e4-8935-cf8c6a3173d6.png
 
+![](https://cloud.githubusercontent.com/assets/6331017/7706315/c95ae0fe-fe17-11e4-8935-cf8c6a3173d6.png)
 
+![](https://cloud.githubusercontent.com/assets/6331017/7706313/c954d9fc-fe17-11e4-94d5-27e030820d20.png)
 
+![](https://cloud.githubusercontent.com/assets/6331017/7706311/c94cbd58-fe17-11e4-8827-9951e5d776d2.png)
 
+![](https://cloud.githubusercontent.com/assets/6331017/7706314/c9551584-fe17-11e4-9f6c-f1fca3d0924c.png)
 
+![] (https://cloud.githubusercontent.com/assets/6331017/7706312/c952fee8-fe17-11e4-88c5-d535da21a7a6.png)
 
 
 
@@ -47,26 +51,25 @@ https://cloud.githubusercontent.com/assets/6331017/7706315/c95ae0fe-fe17-11e4-89
 I totally promise to:
 
 1. Use bulleted, unordered lists. I will never use a numbered list. These lists are for short bits of info, like: 
-
-
-
+![](https://cloud.githubusercontent.com/assets/6331017/7706716/1db5a394-fe1a-11e4-8259-e474fb9d747e.png)
 
 2. Use inline bold if I have lists with more text, like:
-
+![](https://cloud.githubusercontent.com/assets/6331017/7706717/1db8673c-fe1a-11e4-879e-f3320735c2ce.png)
 
 3. NEVER use italics, unless it is one of those horrid privacy policy or TOS pages.
 
-4. If I want to include a contact email address, I'll say: **Questions?** Email [xyz@dosomething.org](mailto:xyz@dosomething.org). For example, the donate page has:  **Questions?** Email [donate@dosomething.org](mailto:donate@dosomething.org) which reads: 
+4. I![](https://cloud.githubusercontent.com/assets/6331017/7706715/1db0027c-fe1a-11e4-8d14-40e646615138.png)
 
 Questions? Email donate@dosomething.org.
-LINKS LINKS LINKS
 
 
-Please spend a minute reading UX Movement's very short but great article that taught me lots of things about why your links should never say "click here" (or "click"...or "here"). 
+***LINKS LINKS LINKS
 
-These principles transform...
-Click here to order your Thumb Socks
+Links should never say "click here" (or "click"...or "here"). 
+
+Transform:
+**Click here** to order your Thumb Socks
 To become...
-Order your Thumb Socks
+**Order your Thumb Socks**
 
 It's a bit hard to do consistently but we can all move in that direction together. 
