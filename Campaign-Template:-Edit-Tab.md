@@ -58,31 +58,21 @@ this set up allows for content to be more easily updated (updating or rephrasing
 
 Given this, there are two ways to fill in the problem fact field:
 
-**1.Pull a fact from the database.** If a campaign is about helping someone to quit smoking, a keyword to type in
+**1. Pull a fact from the database.** If a campaign is about helping someone to quit smoking, a keyword to type in
 would be “smoking.” After typing in the keyword, a drop down menu will appear with a selection of facts to choose from. Choose the fact you want to use for the campaign, and it will appear in the “Problem Fact” box.  
 
-**2.Create a new fact.** To create a new fact, click the green "plus" sign on the right end of the problem statement box. You will be taken to the "Create a Fact" form. Fill in the “Fact” field with the fact you would like to add. Try to limit your fact to 135 characters. Fill in the “Source” field with fact’s source, using the [Citation Style Guide](https://docs.google.com/a/dosomething.org/document/d/1PtEqReKXU4s3tcXl-CaVvThQSEQcsx7j26k0OwqlCDE/edit), and save the fact using the button at the bottom of the screen. You will be taken back to the campaign creation page and your added fact will appear in the “Problem Fact” field. 
+**2. Create a new fact.** To create a new fact, click the green "plus" sign on the right end of the problem statement box. You will be taken to the "Create a Fact" form. Fill in the “Fact” field with the fact you would like to add. Try to limit your fact to 135 characters. Fill in the “Source” field with fact’s source, using the [Citation Style Guide](https://docs.google.com/a/dosomething.org/document/d/1PtEqReKXU4s3tcXl-CaVvThQSEQcsx7j26k0OwqlCDE/edit), and save the fact using the button at the bottom of the screen. You will be taken back to the campaign creation page and your added fact will appear in the “Problem Fact” field. 
 
-## Solution Fact/Solution Statement (user facing: The Solution) 
-You will notice that the “Problem Fact” in the admin view is followed by two sections: “The Solution Fact” and “The Solution Statement.” For any campaign, you can choose to fill in “The Solution Fact” OR “The Solution Statement,” but NEVER both. Much like the Problem Fact, the Solution Fact must be a cited statement that is proved to solve the problem outlined previously.
+## Solution Fact/Statement (user facing: The Solution) 
+You will notice that the “Problem Fact” in the admin view is followed by two sections: “The Solution Fact” and “The Solution Statement.” For any campaign, you can choose to fill in “The Solution Fact” OR “The Solution Statement,” but NEVER both. Much like the Problem Fact, the Solution Fact must be a cited statement that is proven to solve the problem outlined previously.
 
-To fill in the 
+The Solution Statement does not have to be cited, but should be a well recognized solution to the problem at
+hand. Generally, solution statements derive from expert opinions and case studies. To fill in the Solution Statement, simply type the statement in the box labeled “Solution Statement.”
 
+## Supporting Statement on the Solution
+This statement is responsible for providing some color to the solution fact or statement. It will appear in The Solution column under the Solution fact or Statement (depending on which one is used for the campaign). To fill in the statement in the admin view, simply enter your text in the box labeled “Supporting Statement on the Solution.”    
 
-The Rules: Solution Statement 
-Does not have to be cited, but should be a well recognized solution to the problem at
-hand. Generally, solution statements derive from expert opinions and case studies. 
-
-To Fill in the solution statement, simply type the statement in the box labeled “Solution Statement.” A completed “Solution Statement” is pictured below: 
-
-
-
-The next part of the Know It section to complete is the “Supporting Statement on the Solution.” The statement is responsible for providing some color to the solution fact or statement. It will appear in The Solution column under the Solution fact or Statement (depending on which one is used for the campaign) - as pictured below: 
-
-To fill in the statement in the admin view, simply enter your text in the box labeled “Supporting Statement on the Solution.” A complete “Supporting Statement on the Solution” is shown below: 
-
-
-
+(Ex. _Solution Statement:_ Make and mail a birthday card to help ensure everyone gets to celebrate on their special day! _Supporting Statement on the Solution:_ A shelter staff member will receive the card you send. Then, the staff member, family, or friends will write a personal message inside for the birthday boy or girl.
 Additional Facts 
 
 The next field in the “Know it” section is adding additional Facts. These will appear on the member view in The Problem column - with the title “Learn more about [whatever issue the campaign is addressing}. Pictured below: 
