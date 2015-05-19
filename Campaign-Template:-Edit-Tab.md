@@ -1,16 +1,17 @@
 Congrats on writing your first campaign! A few important rules and tips before we get started:
-* **Respect character counts.** Character counts are listed under most fields and help keep content concise. Not only is it important to consider overwhelming mobile screens and keeping our site looking neat (think dosomething.org/campaigns and the email digest), but it helps ensure that important content is not buried. You'll also make Ben's life easier by sticking as close to character counts as possible.
+* **Respect character counts.** Character counts are listed under most fields and help keep content concise. Not only is it important to consider overwhelming mobile screens and keeping our site looking neat (think dosomething.org/campaigns and the email digest), but it helps ensure that important content is not buried. You'll also make the content editor's life easier by sticking as close to character counts as possible.
 * **Respect help text.** Please consult this wiki and the help text to ensure your content is in the right spot and written in the correct structure. Other products rely on the conventions outlined.
 * **Save your work.** Cause, you know, things happen.
-* **Pretend to be a user.** It's often helpful to have the "Edit" tab up one screen and the "Active" tab open on another. Continuously read through content as it would be published to understand how a user would be interacting with it.
+* **Pretend to be a user.** It's often helpful to have the "Edit" tab up one screen and the "Active" tab open on another. Continuously refresh the "Active" tab to read through content as it would be published to understand how a user would be interacting with it.
 
 Here we go, section by section!
 ## Basic Info
 ### Campaign Title
-A good campaign title should not only give users a sense of what the campaign is about but also incorporate the DoSomething.org brand. We want our titles to be fun, bold, and a bit cheeky. You can come up with something, but if you need help ask Ben to give a few suggestions while he is editing the content. Some examples: Birthday Mail, Trick or Treat for TP, 1 Star for Hate, Mirror Messages. 
+A good campaign title should not only give users a sense of what the campaign is about but also incorporate the DoSomething.org brand. We want our titles to be fun, bold, and a bit cheeky. This title appears anywhere the campaign is referenced - the homepage, the campaign finder, the "Explore Campaigns" page (dosomething.org/campaigns), campaign collections, and the email digest. You can come up with something, but if you need help ask our content editor to give a few suggestions while he is editing the content.  
+(Ex: Birthday Mail, Trick or Treat for TP, 1 Star for Hate, Mirror Messages.)
 
 ### Call to Action 
-A good call to action is simple, concise, and clear. It should tell users exactly what they are being asked to do in the most specific way possible. A call to action is one sentence, a maximum of 65 characters, and will always start with a verb and end with a period.
+A good call to action is simple, concise, and clear. It should tell users exactly what they are being asked to do in the most specific way possible. A call to action is one sentence, a maximum of 65 characters, and will always start with a verb and end with a period. This sentence appears anywhere the campaign is referenced - the homepage, the campaign finder, the "Explore Campaigns" page (dosomething.org/campaigns), campaign collections, and the email digest.
 
 ### Campaign Type
 You must select one of these two options, as the active template will change depending on which you choose:
@@ -18,13 +19,13 @@ You must select one of these two options, as the active template will change dep
 * **SMS Game** This is the category for SMS experiences like The Bully Text and Science Sleuth.
 
 ### Campaign Status
-You must select one of these two options, as it will change if the campaign is displayed to users as open or closed. (Closing campaigns will be discussed in another section.)
+You must select one of these two options, as it will change if the campaign is displayed to users as open or closed. (Closing campaigns will be discussed in another section. - link this)
 
 ### Proof of Impact 
-Copy and paste the link for the campaign's impact sheet in this field. Make sure that the document is at least viewable by everyone at DoSomething.org
+Copy and paste the link for the campaign's impact sheet in this field. Make sure that the document is at least viewable by everyone at DoSomething.org.
 
 ### Cover Image
-This is uploaded by the creative team. If a photo is uploaded to the site but not associated with your campaign, start typing the image's name and you will be provided with a menu of options.
+This is uploaded by the creative team. If a photo is uploaded to the site but not associated with your campaign, start typing the image's name and you will be provided with a menu of options to select from. This image appears anywhere the campaign is referenced - the homepage, the campaign finder, the "Explore Campaigns" page (dosomething.org/campaigns), campaign collections, and the email digest.
 
 ## Pitch Page Additional Info
 Both of the following sections must be filled out for each campaign. They provide a user more context, explicitly call out the value add of signing up, and help optimize pitch pages for search engines.
@@ -33,13 +34,9 @@ Both of the following sections must be filled out for each campaign. They provid
 Follow this suggested template: "Sign up for facts on _______ [issue] and tips on _______ [action]. You’ll also receive [anything the user physically gets like a banner or a sign template]. Plus, you’ll enter for the chance to win _________ [incentive]."(Ex. Sign up for facts on youth homelessness and instructions and stencils for two simple birthday cards. You'll also receive instructions on how to mail your cards. Plus, you’ll enter for the chance to win a $10,000 scholarship!)
 
 ### Secondary Call to Action
-This will be displayed with another "Sign Up" button at the bottom of the pitch page. If possible, include key phrases for SEO. Essentially, rewrite a shorter version of the CTA. (Ex. Send a birthday card.)
+This will be displayed with another "Sign Up" button at the bottom of the pitch page. If possible, include key phrases for SEO. Essentially, rewrite a shorter version of the CTA. (Ex. Send a birthday card.) beta permalink
 
 ## Timing 
-You will notice that on the header image (pictured below) there is a date underneath the Call to Action. 
-
-
-
 All campaigns should have a start and end date. These dates serve two purposes: 
 
 1. They create a sense of urgency 
