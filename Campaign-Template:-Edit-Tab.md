@@ -254,7 +254,23 @@ Check the box next to the number of hours it will take to complete the campaign.
 If the campaign is a staff pick, check this box. The box results in campaigns being weighted more heavily in the finder, on the Explore Campaigns page, showing up in the email digest, and being denoted as a staff pick on the homepage.
 
 ## Sponsors and Partners
+This is where all the information about a corporate partner or strategic partner is housed. 
 
+##### Name
+If the partner has worked on campaign with us before, start slowly typing their name and choose it from the dropdown menu. To add a partner, click the green "+" to the right of the "Name" field.  
+ 
+**Partners Page**
+###### Name
+Add the partner's logo here. Make sure all accents and capitalizations are correct.
+
+###### Partner Logo
+Upload a transparent logo file here.
+
+##### Partner URL
+A campaign with a partner will read "In partnership with "x partner" in the bottom left corner of the campaign template and hyperlink to the partner's website. Add the URL that the partner would like the campaign page to link to.
+
+###### Info
+Text in this field will create a third hyperlinked bullet in the KNOW IT section of the campaign's active state, titled "Why We <3 'x partner'". Work with the biz dev team, the sponsor, and the content editor to write this section. This section is only to be filled out for corporate partners.
 
 ## Creator Info
 This section is used when a campaign is member created (Member Created Campaign: MCC). 
