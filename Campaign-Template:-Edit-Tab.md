@@ -158,101 +158,41 @@ The during copy explains the statement made in the during header. This describes
 (Ex. "Set up a collection box outside the store. Tell people about your drive before they walk in - see the food pile up when they walk out."; "Head to the senior center or retirement home and hand out condoms to seniors in need (get it). Don’t forget the instructions!")
 
 ##### During Tips
-Tips are to help members in either the During or After portion of the action. You can have up to 3 tips. Each has a header, and copy and should use active verbs. The first tip written shows up automatically on desktop, but mobile users must click "View Tips" to open the tips. Therefore, all vital information should be included in During Copy or another persistently visible section.   
+Tips are to help members in either the During or After portion of the action. You can have up to 3 tips. Each tip's header should begin with an active verb. The first tip written always exists on desktop, but mobile users must click "View Tips" to open the tips section. Therefore, all vital information should be included in During Copy or another persistently visible section.  
 
 If you want to add another “Tip” click the “Add Another item” button. If you want to remove an item, click on the “Remove” button. 
  
-## Snap a Pic 
-This is where the user will be directed to take a picture so that they can then verify their action in the “Prove It” section (step 4). The copy should start with “Take a picture of….” followed by campaign specific content. 
+##### Snap a Pic 
+This is where the user will be directed to take a picture so that they can then verify their action in the “Prove It” section (step 4). The copy should start with “Take a picture of….” followed by campaign specific content. Encourage members to strike a certain pose, wear a certain color, or include another person to gently increase the likelihood of quality reportbacks. 
 
-(Ex. Take a picture of the clothing collected and all the people who donated.) 
+(Ex. Take a picture standing triumphantly over the heap of clothes you donated.) 
 
-To fill in: 
+##### After Section 
+The “After” section describes the action the user must take after they have taken a picture in order to complete the campaign.
 
-1. Click the box under “Snap a pic” so that it is highlighted blue. 
-Note: The title for this section will always be “Snap a Pic” 
-
-
-
-2. Fill in the copy. 
-
-
-After Section 
-The “After” section describes the action the user must take after they have taken a picture in order to complete the campaign. For example, if the campaign were a clothing drive it would something like: 
-
-“Now that you’ve complete your drive, take the clothes to a local homeless shelter.” 
-
-To fill it in: 
-
-1. Click the box titled “After Header” so that it is highlighted blue 
-
-
-
-The Rules: After Header 
-The header will state what the member needs to do after taking a picture. The copy in the header	should follow these rules: 
+###### After Header 
+The header will state what the member needs to do after taking a picture. The copy in the header should follow these rules: 
 - Must start with a verb 
 - Should have no punctuation 
 
-Fill in the text. 
-
-
-
-2. Click the box titled “After Copy” so that it is highlighted blue 
-
-
-
-The Rules: After Copy 
+##### After Copy 
 The after copy explains the statement made in the after header. It describes the action the user
 must take after they take a picture. It should not be more than 135 characters. 
 
-Example: "Drop off the food you collected at your local food bank at the time you decided. Then	pat yourself on the back like the boss you are."
+(Ex. Drop off the food you collected at your local food bank at the time you decided. Then	pat yourself on the back like the boss you are.)
 
-Fill in the text. 
-
-
-
-The last section in the “Do it” portion are the “After Tips” 
-
-
-
-The Rules: Tips 
+After Tips 
 Tips are to help members in either the During or After portion of the action. You can have up to 3
-tips. Each has a header, and copy and should use active verbs. 
+tips. Each has a header, and copy and should use active verbs.  
 
-To Fill in “Tips.” 
+If you want to add another “Tip” click the “Add Another item” button. If you want to remove an item, click on the “Remove” button. 
 
-Click on the box titled “Header” so that it is highlighted blue. 
-
-
-
-Fill in the text 
-
-
-2. Click on the box titled “Copy’ so that it is highlighted blue. 
+##### Do It Gallery
+Like the 
+## Prove It
+The next section is the “Prove it” section. This is the section where members can submit the photos taken during the “Do it” section in order to verify their action.
 
 
-
-Fill in the text 
-
-
- If you want to add another “Tip” click the “Add Another item” button. 
-
-
-If you want to remove an item, click on the “Remove” button. 
-
-
-
-Prove it 
-The next section is the “Prove it” section. This is the section where members can submit the photos taken during the “Do it” section in order to verify their action. The picture below shows what this section will look like for the user: 
-
-
-
-
-
-
-
-
-The Rules: Prove it Section 
 We want to quantify the impact of each campaign - and so each campaign will have a report back	noun and a report back verb. 
 
 Report back noun + Report back verb = Campaign impact 
