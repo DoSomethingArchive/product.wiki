@@ -3,6 +3,7 @@ Congrats on writing your first campaign! A few important rules and tips before w
 * **Respect help text.** Please consult this wiki and the help text to ensure your content is in the right spot and written in the correct structure. Other products rely on the conventions outlined.
 * **Save your work.** Cause, you know, things happen.
 * **Pretend to be a user.** It's often helpful to have the "Edit" tab up one screen and the "Active" tab open on another. Continuously refresh the "Active" tab to read through content as it would be published to understand how a user would be interacting with it.
+* The "pitch page" is the page that potential members hit the campaign URL - it shows the header photo, the campaign title, the call to action, everything in the Know It section, a
 
 Here we go, section by section!
 ## Basic Info
@@ -49,7 +50,7 @@ Each of these fields is optional. Only fill each out if it's needed - for campai
 Only check the _Show End Date on Pitch & Action Page_ box if you would like the end date to appear below the call to action on the campaign's pitch page. This should only be checked for campaigns with scholarships attached, or for a campaign with a hard end date like Teens for Jeans.
 
 ## Know It 
-This section outlines 
+This section outlines the specific problem the user will be addressing, details the proven solution, and then provides more context for the call to action than the call to action you filled out in the Basic Info section. The problem and solution sections also appear on the pitch page to give users more context for signing up.
 
 ### The Problem 
 This is the specific issue the campaign call to action is addressing and must ALWAYS be cited. It’s important that our members not only trust us but that they can point to fact when questioned about the action they are taking. The other reason we cite our facts is so that they can be entered into our Facts Database - more details below. 
