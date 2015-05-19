@@ -48,32 +48,10 @@ Each of these fields is optional. Only fill each out if it's needed - for campai
 
 Only check the _Show End Date on Pitch & Action Page_ box if you would like the end date to appear below the call to action on the campaign's pitch page. This should only be checked for campaigns with scholarships attached, or for a campaign with a hard end date like Teens for Jeans.
 
-## Know it 
+## Know It 
+This section outlines 
 
-The next section to fill in is the “Know it” section. It is the first box that appears after the header image on the User View and gives members context for the action they are taking. The User View is below: 
-
-
-
-As you can see the box contains 2 columns: “The Problem” and “The Solution” 
-
-Let’s take a look at the Admin View to see how to fill these sections in and learn some of the rules associated with them: 
-
-1. Click on “Know it” 
-
-
-
-A box will drop down as pictured below 
-
-
-
-
-
-
-The Problem 
-
-2. The first box to fill in is the: “Problem Fact.” 
-
-The Rules:  Problem Fact 
+### The Problem 
 This is the specific issue the campaign call to action is addressing and must ALWAYS be cited. It’s important that our members not only trust us but that they can point to fact when questioned about the action they are taking. The other reason we cite our facts is so that they can be entered into our Facts Database - more details below. 
 
 There are two ways to use the Facts Database and fill in this field: 
