@@ -31,50 +31,25 @@ This is uploaded by the creative team. If a photo is uploaded to the site but no
 Both of the following sections must be filled out for each campaign. They provide a user more context, explicitly call out the value add of signing up, and help optimize pitch pages for search engines.
 
 ### What You Get
-Follow this suggested template: "Sign up for facts on _______ [issue] and tips on _______ [action]. You’ll also receive [anything the user physically gets like a banner or a sign template]. Plus, you’ll enter for the chance to win _________ [incentive]."(Ex. Sign up for facts on youth homelessness and instructions and stencils for two simple birthday cards. You'll also receive instructions on how to mail your cards. Plus, you’ll enter for the chance to win a $10,000 scholarship!)
+Follow this suggested template: "Sign up for facts on _______ [issue] and tips on _______ [action]. You’ll also receive [anything the user physically gets like a banner or a sign template]. Plus, you’ll enter for the chance to win _________ [incentive]."  
+(Ex. Sign up for facts on youth homelessness and instructions and stencils for two simple birthday cards. You'll also receive instructions on how to mail your cards. Plus, you’ll enter for the chance to win a $10,000 scholarship!)
 
 ### Secondary Call to Action
-This will be displayed with another "Sign Up" button at the bottom of the pitch page. If possible, include key phrases for SEO. Essentially, rewrite a shorter version of the CTA. (Ex. Send a birthday card.) beta permalink
+Essentially, rewrite a shorter version of the CTA. If possible, include key phrases for SEO. This will be displayed with another "Sign Up" button at the bottom of the pitch page, and when a "beta" arrives at the campaign via an "alpha's" shared reportback.  
+(Ex. Send a birthday card.) 
 
-## Timing 
-All campaigns should have a start and end date. These dates serve two purposes: 
-
-1. They create a sense of urgency 
-2. Optimize returned search results 
-
-
-Let’s fill out this section! 
-
-1. Click “Timing.” A box will open as pictured below.
-
-
-
-2. In the box are two sub-boxes titled “High Season” and “Low Season” 
-
-The Rules: High Season, Low Season 
+## Timing
+Each of these fields is optional. Only fill each out if it's needed - for campaigns with scholarships attached,  
+Also just because you give something a high season, doesn't mean it needs a low season, and vice versa. 
+However, if you give something a High Season Start Date, make sure you give it a High Season End Date. 
+Campaigns that are in high season will have higher priority than non-seasonal campaigns, and campaigns that are in low season will have lower priority than non-seasonal campaigns.
 High Season: When a campaign should appear higher on search returns and on the home page 
 Low Season: When a campaign should appear lower on search returns and will not appear on the homepage 
 
-Campaigns can have a high season without a low season, and vice versa. However, if you give campaign a High season start date - you must also give it a High season end date. 
-
-To Select a date (for High Season or Low season) 
-
-1. Click month and a drop down menu will appear - select the month 
-
-2. Click Day - drop down will appear - select a number under day 
+Campaigns can have a high season without a low season, and vice versa. However, if you give campaign a High season start date - you must also give it a High season end date.
 
 
-
-3. Click year - select year 
-
-
-
-
-
-
-
-
-Know it 
+## Know it 
 
 The next section to fill in is the “Know it” section. It is the first box that appears after the header image on the User View and gives members context for the action they are taking. The User View is below: 
 
