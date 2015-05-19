@@ -128,3 +128,8 @@ Also note that if you'd like to access this information, make a request of the d
 - Form Submitted Copy
     - After a user fills out the form, the link will persist in the Stuff You Need sub-section. This is the copy a user will see if she clicks on that link after having already filled out the form.
     - Note: you can use copy such as "You submitted this form on [submitted]." and it will pull in the date the user submitted the form (i.e. February 11th).
+
+### Reportbacks
+
+- Collect number of participants
+    - Tick this box if you would like to include the question "How many people did you do this with?" on the reportback form for the campaign.
