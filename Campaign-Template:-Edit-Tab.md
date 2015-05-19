@@ -230,8 +230,14 @@ Upload the file as a PDF.
 These fields are important to fill out for the purpose of the campaign finder, campaign collections, and sorting campaigns on the backend (to know how many have been published in each category, to review report backs by cause space, etc.).
 
 ##### Primary Cause
+Using the dropdown menu, choose the cause which this campaign most prominently impacts.
 
 ##### Cause
+Check the box next to the cause just chosen in the Primary Cause dropdown menu as well as any additional causes that may be impact by the campaign. (Is there a maximum?)
+
+##### Primary Action Type
+Using the dropdown menu, choose the cause which this campaign most prominently impacts.
+
 
 
 ## Sponsors and Partners
