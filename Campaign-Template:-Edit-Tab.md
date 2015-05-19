@@ -1,0 +1,572 @@
+Congrats on writing your first campaign! A few important rules and tips before we get started:
+* **Respect character counts.** Character counts are listed under most fields and help keep content concise. Not only is it important to consider overwhelming mobile screens and keeping our site looking neat (think dosomething.org/campaigns and the email digest), but it helps ensure that important content is not buried. You'll also make Ben's life easier by sticking as close to character counts as possible.
+* **Respect help text.** Please consult this wiki and the help text to ensure your content is in the right spot and written in the correct structure. Other products rely on the conventions outlined.
+* **Save your work.**
+* **Pretend to be a user.** It's often helpful to have the "Edit" tab up one screen and the "Active" tab open on another. Continuously read through content as it would be published to understand how a user would be interacting with it.
+
+Here we go, section by section!
+# Basic Info
+## Campaign Title
+A good campaign title should not only give users a sense of what the campaign is about but also incorporate the DoSomething.org brand. We want our titles to be fun, bold, and a bit cheeky. 
+
+Call to Action 
+A good call to action is simple, concise, and clear. It should tell users exactly what they are being asked to do in the most specific way possible. Ideally, a call to action will be one sentence, have a minimum of 65 characters, and will always start with a verb and end with a period. 
+
+Fill in the text 
+
+4. Next, under campaign type select either: “Campaign” or “SMS Game” 
+
+
+Define: Campaign and SMS Game 
+
+
+5. Select “Active” under campaign status 
+
+
+6. The final box to fill in is “Proof of Impact.” Here you will copy and paste the link for the campaigns impact sheet. Please see attached worksheets for a blank copy of an impact sheet. See Appendix XX for information on how we measure impact. 
+
+
+
+Timing 
+You will notice that on the header image (pictured below) there is a date underneath the Call to Action. 
+
+
+
+All campaigns should have a start and end date. These dates serve two purposes: 
+
+1. They create a sense of urgency 
+2. Optimize returned search results 
+
+
+Let’s fill out this section! 
+
+1. Click “Timing.” A box will open as pictured below.
+
+
+
+2. In the box are two sub-boxes titled “High Season” and “Low Season” 
+
+The Rules: High Season, Low Season 
+High Season: When a campaign should appear higher on search returns and on the home page 
+Low Season: When a campaign should appear lower on search returns and will not appear on the homepage 
+
+Campaigns can have a high season without a low season, and vice versa. However, if you give campaign a High season start date - you must also give it a High season end date. 
+
+To Select a date (for High Season or Low season) 
+
+1. Click month and a drop down menu will appear - select the month 
+
+2. Click Day - drop down will appear - select a number under day 
+
+
+
+3. Click year - select year 
+
+
+
+
+
+
+
+
+Know it 
+
+The next section to fill in is the “Know it” section. It is the first box that appears after the header image on the User View and gives members context for the action they are taking. The User View is below: 
+
+
+
+As you can see the box contains 2 columns: “The Problem” and “The Solution” 
+
+Let’s take a look at the Admin View to see how to fill these sections in and learn some of the rules associated with them: 
+
+1. Click on “Know it” 
+
+
+
+A box will drop down as pictured below 
+
+
+
+
+
+
+The Problem 
+
+2. The first box to fill in is the: “Problem Fact.” 
+
+The Rules:  Problem Fact 
+This is the specific issue the campaign call to action is addressing and must ALWAYS be cited. It’s important that our members not only trust us but that they can point to fact when questioned about the action they are taking. The other reason we cite our facts is so that they can be entered into our Facts Database - more details below. 
+
+There are two ways to use the Facts Database and fill in this field: 
+
+The first, is to pull a fact from the Facts Database 
+
+What is Facts Database? 
+This sitewide database is populated by any fact used in a campaign. It not only creates
+institutional memory, but also allows us to manage the campaigns more easily. Additionally,
+once you make a change to a fact (update it, change wording, correct spelling etc.), it will adjust	throughout the rest of the site. 
+
+1. In the “Problem Fact” box, type in a word related to the campaign call to action. 
+
+For example: if a campaign is about helping someone to quit smoking, a keyword to type in
+would be “smoking.” What this looks like is pictured below: 
+
+
+
+2. After typing in the keyword, a drop down menu will appear with a selection of facts to choose from. 
+
+
+
+3. Choose the fact you want to use for the campaign, and it will appear in the “Problem fact” box	
+
+
+
+
+The second way to use the Facts Database is to create a new fact 
+
+1. Click the Green Plus sign on right end of the problem statement box. 
+
+
+2. You will be taken to a new screen - title at the top will be “Create a fact,” and it pictured below 
+3. Fill in the “Fact” box with the fact you would like to add 
+4. Fill in the “Source” box with fact’s source 
+5. Click the save button at the bottom of the screen 
+
+
+
+
+6. You will be taken back to the campaign creation page and your added fact will appear in the “Problem Fact” Box 
+
+
+
+In the user view the “Problem Fact” will appear as pictured below: 
+
+The Solution 
+
+The next step to complete is “The Solution” - ‘you will notice that the “Problem Fact” in the admin view is followed by two sections: “The Solution Fact” and “The Solution Statement.” For any campaign, you can choose to fill in “The Solution Fact” OR “The Solution Statement,” but NEVER both. 
+
+The Rules: Solution Fact 
+Much like the Problem Fact, the Solution Fact must be a cited statement that is proved to solve the problem in the campaign. 
+
+To fill in the Solution Fact - see directions for filling in the “Problem Fact” 
+
+A completed “Solution Fact” in the Admin View is shown below: 
+
+
+
+The Rules: Solution Statement 
+Does not have to be cited, but should be a well recognized solution to the problem at
+hand. Generally, solution statements derive from expert opinions and case studies. 
+
+To Fill in the solution statement, simply type the statement in the box labeled “Solution Statement.” A completed “Solution Statement” is pictured below: 
+
+
+
+The next part of the Know It section to complete is the “Supporting Statement on the Solution.” The statement is responsible for providing some color to the solution fact or statement. It will appear in The Solution column under the Solution fact or Statement (depending on which one is used for the campaign) - as pictured below: 
+
+To fill in the statement in the admin view, simply enter your text in the box labeled “Supporting Statement on the Solution.” A complete “Supporting Statement on the Solution” is shown below: 
+
+
+
+Additional Facts 
+
+The next field in the “Know it” section is adding additional Facts. These will appear on the member view in The Problem column - with the title “Learn more about [whatever issue the campaign is addressing}. Pictured below: 
+
+
+
+When a member clicks on “Learn more about…” - the pop-up modal will appear as pictured below: 
+
+
+
+To fill in the additional facts - see section on filling in the “Problem Fact.” A completed Fact section in the admin view is pictured below: 
+
+
+
+Frequently Asked Questions (FAQ)
+The last section in the “Know It” section to complete is the “FAQ” (Frequently Asked Questions) - much like the “Facts” section detailed above - the FAQ will appear as a bulleted item under “The Problem.” 
+
+When clicked it will also pop out as a modal 
+
+
+
+To fill in the FAQ section in the Admin view, follow these directions: 
+
+1. Click on the “Question” box so that it is highlighted blue 
+
+Fill in the question 
+
+2. Click on the “answer” box so that it is highlighted blue 
+
+Fill in the answer 
+
+3. To add more Questions and Answers click the “Add another item button” 
+To remove an item, click the “Remove” button 
+
+
+Starter Statement 
+The next section to be filled out is called the “Starter Statement.” This statement serves as a transitional statement between the “Know it” section, which is purely informational, to the “Plan it” section which requires action. It should be no more than 135 characters. The statement will appear under “Plan it” - as pictured below: 
+
+
+
+To fill in the “Starter Statement” in the Admin view: 
+
+1. Click the Starter Statement Title 
+
+A box will appear 
+
+
+2. The first field you will see in the box is titled “Starter Statement Header” - only fill this in if you are creating an SMS game. If you are creating an standard campaign - leave this blank. 
+
+3. Fill in the box titled “Campaign Specific Starter Statement” by clicking the box so that it is highlighted blue. 
+
+
+
+Fill in the statement 
+
+
+
+
+Plan it 
+The “Plan it” section provides a list of all the prep a member needs to do before completing a campaign. The picture below shows what it looks like to users: 
+
+
+
+It can contain up to 4 categories: 
+
+1. Stuff You need - Anything a member needs in order to complete the action 
+2. Time and Place - Advice on timing and location for completing the action 
+3. VIPs - Information on people that may need to be involved to complete the action. 
+4. Hype - Advice on how a member can market the campaign to other people and how to promote it once it goes live. 
+
+Not all of these apply to every campaign, but at least TWO of the categories MUST be filled in in order to complete this section. 
+
+Let’s get this section filled in! 
+
+1. Click “Plan it” 
+A box will drop down 
+
+Stuff you need 
+This will always appear as a bulleted list in the user view - pictured below  
+
+
+
+
+
+Click the box so that it is highlighted blue. 
+
+
+
+Rules: Stuff you Need 
+In order to have the items listed to appear as a bulleted list in the user view, please follow these instructions: 
+Put “ * “ in front of the word. For example, “*paper*crayons*smiles” 
+Capitalize the first letter of the first word in the list. For example, “*Paper” not “*paper” 
+Don’t use articles in a list. For example, *Car NOT *A Car 
+Use periods after the end of a list item if it’s sentence or long fragment. Do not use a period if it’s a single item. 
+
+The entered list will look like this in the admin view: 
+
+
+
+Action Guide 
+
+
+
+What are Action Guides? 
+Action guides are entirely optional, and give people information on how they can take their action	to the next level. They can be very flexible in terms of content. See Appendix for examples of action	guides. 
+
+
+To add an action guide:
+
+1. Click on the green plus sign on the right hand side of the box. 
+
+
+
+This will take you to a new screen - Titled: Create Action Guide. 
+
+
+
+2. Click on “Title” so that it is highlighted blue 
+
+Fill in the title of the action guide 
+
+3. Next click on “Description” so that it is highlighted blue.
+
+
+This field will appear in "Stuff You Need" column on every campaign this Action Guide is linked to. 
+These should be in noun format NOT verb format For example, This script for calling shelters. NOT	View the script.
+
+4. The next sections of the Action Guide are very flexible - when
+filling them in, simply click on the box until it is highlighted blue and enter the text. 
+For more directions on how to fill them - see the Action guide examples in the Appendix 
+
+Time and Place 
+The next empty field is “Time and Place.” Click on the box so that it is highlighted blue. 
+
+
+
+Fill in the text. 
+
+
+
+Very. Important. People (VIP) 
+Next is the VIP section. 
+
+Rules: VIP 
+A VIP is any person needed to complete the campaign action. This could be teachers, friends,
+school administrators etc. 
+
+An example of completed VIP section is: 
+“Grab some friends and create a Crisis Crew to help you post more stickers (and more efficiently!)”
+
+Click the box so that it is highlighted blue. 
+
+
+
+Fill in the box.
+
+
+
+Hype 
+ Next is the Hype box. Click on the box so that it is highlighted blue
+
+
+What’s Hype? 
+This section is all about advice on how a member can promote a campaign. This could be putting up fliers to making an announcement over a school loudspeaker. 
+
+An example of Hype is: 
+“Have models walk a faux catwalk during lunch periods, while someone either makes an announcement or hands out flyers about the show.”
+
+Fill in the section. 
+
+
+
+Location Finder 
+The last field to fill in, in the “Plan it” section is the “Location Finder” 
+
+What is a Location Finder? 
+A location finder is for campaigns that require members to either go or mail something to a specific	place in order to complete the campaign action. This will link off to external site - that lists the	
+locations necessary. 
+
+Click on the “Location Finder” 
+
+
+
+A new box will drop down. The first section to fill in is the “Location Finder Copy.” This should introduce what the location finder is helping users find. 
+
+
+ Click the box so that it highlights blue, and fill in the copy. 
+
+
+ Next, in the box titled “External Location Finder URL” 
+
+
+
+Enter the link where users can find locations. 
+
+On the user view, this will appear as a button labeled “Locate” and pictured below. 
+
+Do it 
+The next section to complete is: “Do it.”
+
+ If member looks at nothing else related to the campaign, this section should be enough for them to complete the action. 
+
+The section will always have the following three parts: 
+1. During 
+2. Snap a Pic 
+3. After 
+
+This is how it looks on the user view: 
+
+
+
+
+Now let’s start filling in these sections: 
+
+
+1. Click “Do it” 
+
+A box will drop down. 
+
+
+During Section: 
+The during section contains tips for when the action starts. For example, if a young person is running clothing drives this section would contain tips for what to do while the drive is happening. 
+
+To fill it in: 
+
+1. Click the box titled: “During Header” so that it is highlighted blue. 
+
+
+
+The Rules: During Header 
+The header will state what the member needs to do before taking a picture. The text in the header	should follow these rules: 
+- Must start with a verb 
+- Must end with an “!” 
+- Should not be more than 25 characters 
+
+Examples: Run your Drive!, Create a Postcard!, Hang up Fliers!
+
+Fill in the text
+
+
+
+2. Click the box titled “During Copy” so that it is highlighted blue. 
+
+The Rules: During Copy 
+The during copy explains the statement made in the during header. This describes the action the
+user must take before they can take a picture. It should not be more than 135 characters. 
+
+
+Example: "Set up a collection box outside the store. Tell people about your drive before they walk	in - see the food pile up when they walk out."; "Head to the senior center or retirement home and	hand out condoms to seniors in need (get it). Don’t forget the instructions!".
+
+Fill in the text 
+
+
+
+3. The next section is called “During Tips.”  In the user view tips appear underneath the copy as pictured below: 
+
+
+The Rules: Tips 
+Tips are to help members in either the During or After portion of the action. You can have up to 3	tips. Each has a header, and copy and should use active verbs. 
+
+Click on the box titled “Header” so that it is highlighted blue. 
+
+
+
+Fill in the text 
+
+
+
+Click on the box titled “Copy” so that it is highlighted blue. 
+
+
+
+Fill in the text 
+
+
+ If you want to add another “Tip” click the “Add Another item” button. 
+
+
+If you want to remove an item, click on the “Remove” button. 
+ 
+
+Snap a Pic 
+
+This is where the user will be directed to take a picture so that they can then verify their action in the “Prove it” section (next).  The copy should start with “Take a picture of….” followed by campaign specific content . For example: 
+
+“ Take a picture of the clothing collected and all the people who donated.” 
+
+To fill in: 
+
+1. Click the box under “Snap a pic” so that it is highlighted blue. 
+Note: The title for this section will always be “Snap a Pic” 
+
+
+
+2. Fill in the copy. 
+
+
+After Section 
+The “After” section describes the action the user must take after they have taken a picture in order to complete the campaign. For example, if the campaign were a clothing drive it would something like: 
+
+“Now that you’ve complete your drive, take the clothes to a local homeless shelter.” 
+
+To fill it in: 
+
+1. Click the box titled “After Header” so that it is highlighted blue 
+
+
+
+The Rules: After Header 
+The header will state what the member needs to do after taking a picture. The copy in the header	should follow these rules: 
+- Must start with a verb 
+- Should have no punctuation 
+
+Fill in the text. 
+
+
+
+2. Click the box titled “After Copy” so that it is highlighted blue 
+
+
+
+The Rules: After Copy 
+The after copy explains the statement made in the after header. It describes the action the user
+must take after they take a picture. It should not be more than 135 characters. 
+
+Example: "Drop off the food you collected at your local food bank at the time you decided. Then	pat yourself on the back like the boss you are."
+
+Fill in the text. 
+
+
+
+The last section in the “Do it” portion are the “After Tips” 
+
+
+
+The Rules: Tips 
+Tips are to help members in either the During or After portion of the action. You can have up to 3
+tips. Each has a header, and copy and should use active verbs. 
+
+To Fill in “Tips.” 
+
+Click on the box titled “Header” so that it is highlighted blue. 
+
+
+
+Fill in the text 
+
+
+2. Click on the box titled “Copy’ so that it is highlighted blue. 
+
+
+
+Fill in the text 
+
+
+ If you want to add another “Tip” click the “Add Another item” button. 
+
+
+If you want to remove an item, click on the “Remove” button. 
+
+
+
+Prove it 
+The next section is the “Prove it” section. This is the section where members can submit the photos taken during the “Do it” section in order to verify their action. The picture below shows what this section will look like for the user: 
+
+
+
+
+
+
+
+
+The Rules: Prove it Section 
+We want to quantify the impact of each campaign - and so each campaign will have a report back	noun and a report back verb. 
+
+Report back noun + Report back verb = Campaign impact 
+Jeans + collected = # of jeans collected 
+Children + tutored = # of children tutored 
+
+To fill in: 
+
+1. Click “Prove it” 
+
+Box will open up. 
+
+
+
+2. Click the box titled “Report back noun” so that it highlights blue. 
+
+Fill in campaign specific noun 
+
+
+
+3. Click the box titled “Report back verb” so that it highlights blue 
+
+Fill in campaign specific verb 
+
+
+4. Click the box titled “Report back copy” so that it highlights blue. This copy should direct user on what picture to submit 
+
+Fill in text 
+
