@@ -128,11 +128,15 @@ This section all about advice on how a member can promote a campaign. This could
 
 (Ex. “Have models walk a faux catwalk during lunch periods, while someone either makes an announcement or hands out flyers about the show.”)
 
-#### Location Finder 
-A location finder is optional and only needs to be filled out for campaigns that require members to either go or mail something to a specific place in order to complete the campaign action. This will either: link off to external site - that lists the	
-locations necessary. 
+#### Location Finder
+A location finder is optional and only needs to be filled out for campaigns that require members to either go or mail something to a specific place in order to complete the campaign action. The _Location Finder Copy_ describes what the location should be used for and any notes the user needs when using the finder.   
 
-Click on the “Location Finder” 
+(Ex. Find a local food bank that accepts donations. Call them to arrange drop off in advance.)
+ 
+ will either: 
+
+* **link off to external site** that lists the locations necessary, like an H & M store finder for Comeback Clothes
+* **link to a staff-curated list** of organizations that have opted in to receive the item, like a list of Meals on Wheels locations for Love Letters
 
 
 
