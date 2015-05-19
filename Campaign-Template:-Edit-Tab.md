@@ -207,15 +207,35 @@ This is what was done to the object or person that made the impact. Capitalize t
 
 (Ex. Collected, Educated, Posted)
 
+##### Report Back Copy
+This sentence precedes the gallery. It should encourage the member to upload their photo to the site (if possible, give a campaign specific reason). If the campaign has a scholarship attached, this section should remind the user that uploading a photo is essential to officially enter to win the scholarship, and should outline scholarship entry rules.
+
+(Ex. Upload your picture to give other members ideas and for a chance to win a $10,000 scholarship! Two cards equals one entry into the scholarship lottery.)
+
 ## Confirmation
+This is the sentence a user sees after reporting back, at the top of the reportback permalink. Acknowledge their participation and note the impact they made. The permalink's hard coded copy will acknowledge that we successfully received their photos (and if applicable, that they are entered to win the scholarship).
+
+(Ex. You kicked ass making birthday cards for children in need.)
 
 ## Incentives
+This is where you note the size of a campaign's scholarship (if it has one) and upload the official rules. If the campaign has a scholarship, rules must always be uploaded for legal reasons.
+
+##### Scholarship Amount
+If there is a scholarship, enter the dollar amount here. Do not add a comma. If there is no scholarship, leave this field blank.
+
+##### Official Rules
+Upload the file as a PDF.
 
 ## Taxonomy and Discovery
+These fields are important to fill out for the purpose of the campaign finder, campaign collections, and sorting campaigns on the backend (to know how many have been published in each category, to review report backs by cause space, etc.).
+
+##### Primary Cause
+
+##### Cause
+
 
 ## Sponsors and Partners
 
 ## Creator Info
 
 ## Additional Info
-
