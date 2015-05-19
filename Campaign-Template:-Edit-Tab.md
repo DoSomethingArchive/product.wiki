@@ -31,11 +31,13 @@ This is uploaded by the creative team. If a photo is uploaded to the site but no
 Both of the following sections must be filled out for each campaign. They provide a user more context, explicitly call out the value add of signing up, and help optimize pitch pages for search engines.
 
 ### What You Get
-Follow this suggested template: "Sign up for facts on _______ [issue] and tips on _______ [action]. You’ll also receive [anything the user physically gets like a banner or a sign template]. Plus, you’ll enter for the chance to win _________ [incentive]."  
+Follow this suggested template: "Sign up for facts on _______ [issue] and tips on _______ [action]. You’ll also receive [anything the user physically gets like a banner or a sign template]. Plus, you’ll enter for the chance to win _________ [incentive]." 
+   
 (Ex. Sign up for facts on youth homelessness and instructions and stencils for two simple birthday cards. You'll also receive instructions on how to mail your cards. Plus, you’ll enter for the chance to win a $10,000 scholarship!)
 
 ### Secondary Call to Action
-Essentially, rewrite a shorter version of the CTA. If possible, include key phrases for SEO. This will be displayed with another "Sign Up" button at the bottom of the pitch page, and when a "beta" arrives at the campaign via an "alpha's" shared reportback.  
+Essentially, rewrite a shorter version of the CTA. If possible, include key phrases for SEO. This will be displayed with another "Sign Up" button at the bottom of the pitch page, and when a "beta" arrives at the campaign via an "alpha's" shared reportback. 
+   
 (Ex. Send a birthday card.) 
 
 ## Timing
@@ -43,7 +45,7 @@ Each of these fields is optional. Only fill each out if it's needed - for campai
 * **High Season:** When a campaign should appear higher on search returns and on the home page 
 * **Low Season:**  When a campaign should appear lower on search returns and will not appear on the homepage 
 
-Only check the __Show End Date on Pitch & Action Page__ if you would like the end date to appear below the call to action on the campaign's pitch page. This should only be checked for campaigns with scholarships attached, or for a campaign with a hard end date like Teens for Jeans.
+Only check the __Show End Date on Pitch & Action Page__ box if you would like the end date to appear below the call to action on the campaign's pitch page. This should only be checked for campaigns with scholarships attached, or for a campaign with a hard end date like Teens for Jeans.
 
 ## Know it 
 
