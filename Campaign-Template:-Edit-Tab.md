@@ -179,45 +179,43 @@ The header will state what the member needs to do after taking a picture. The co
 The after copy explains the statement made in the after header. It describes the action the user
 must take after they take a picture. It should not be more than 135 characters. 
 
-(Ex. Drop off the food you collected at your local food bank at the time you decided. Then	pat yourself on the back like the boss you are.)
+(Ex. Drop off the food you collected at your local food bank at the time you decided. Then pat yourself on the back like the boss you are.)
 
-After Tips 
+##### After Tips 
 Tips are to help members in either the During or After portion of the action. You can have up to 3
 tips. Each has a header, and copy and should use active verbs.  
 
 If you want to add another “Tip” click the “Add Another item” button. If you want to remove an item, click on the “Remove” button. 
 
 ##### Do It Gallery
-Like the 
+Like the Cover Image, this is uploaded by the creative team. If a photo is uploaded to the site but not associated with your campaign, start typing the image's name and you will be provided with a menu of options to select from.   
+
 ## Prove It
-The next section is the “Prove it” section. This is the section where members can submit the photos taken during the “Do it” section in order to verify their action.
+The next section is the “Prove it” section. This is the section where members can submit the photos taken during the “Do it” section in order to verify their action. We want to quantify the impact of each campaign - and so each campaign will have a report back noun and a report back verb.    
 
+Report Back Noun + Report Back Verb = Campaign Impact 
+* Jeans + collected = # of jeans collected 
+* Children + tutored = # of children tutored 
 
-We want to quantify the impact of each campaign - and so each campaign will have a report back	noun and a report back verb. 
+##### Report Back Noun 
+This is the object created or collected or the person impacted. Capitalize the first letter (if there are two words to the noun, capitalize both words).   
 
-Report back noun + Report back verb = Campaign impact 
-Jeans + collected = # of jeans collected 
-Children + tutored = # of children tutored 
+(Ex. Jeans, Senior Citizens, Flyers)
 
-To fill in: 
+##### Report Back Verb 
+This is what was done to the object or person that made the impact. Capitalize the first letter and put the verb in past tense.
 
-1. Click “Prove it” 
+(Ex. Collected, Educated, Posted)
 
-Box will open up. 
+## Confirmation
 
+## Incentives
 
+## Taxonomy and Discovery
 
-2. Click the box titled “Report back noun” so that it highlights blue. 
+## Sponsors and Partners
 
-Fill in campaign specific noun 
+## Creator Info
 
+## Additional Info
 
-
-3. Click the box titled “Report back verb” so that it highlights blue 
-
-Fill in campaign specific verb 
-
-
-4. Click the box titled “Report back copy” so that it highlights blue. This copy should direct user on what picture to submit 
-
-Fill in text 
