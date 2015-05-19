@@ -50,3 +50,10 @@ The campaigns template has the following tabs for admins. If you don't see one o
 ### Archive Activity
 
 * This tab should be used when running a campaign for a second (third, etc.) time. It moves all signups and reportbacks for this campaign over to a campaign run associated with the campaign. This way a user is able to start fresh on a campaign instead of updating her reportback record from a previous year.
+
+### Reportbacks
+
+* This tab shows all reportbacks for the campaign
+* Includes an inbox and reviewed tab
+* The inbox is used to review reportbacks. See documentation on reviewing reportbacks here (link)
+* The reviewed tab allows editors to sort by different status to view which reportbacks are approved, promoted, etc.
