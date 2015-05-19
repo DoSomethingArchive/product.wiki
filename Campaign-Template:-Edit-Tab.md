@@ -3,7 +3,7 @@ Congrats on writing your first campaign! A few important rules and tips before w
 * **Respect help text.** Please consult this wiki and the help text to ensure your content is in the right spot and written in the correct structure. Other products rely on the conventions outlined.
 * **Save your work.** Cause, you know, things happen.
 * **Pretend to be a user.** It's often helpful to have the "Edit" tab up one screen and the "Active" tab open on another. Continuously refresh the "Active" tab to read through content as it would be published to understand how a user would be interacting with it.
-* The "pitch page" is the page that potential members hit the campaign URL - it shows the header photo, the campaign title, the call to action, everything in the Know It section, a
+* The "pitch page" is the page that potential members (or members logged in but not yet signed up for the campaign) see when they land on the campaign URL - it shows the header photo, the campaign title, the call to action, everything in the Know It section, the "What You Get" section, and the secondary call to action. The "action page" shows the Know It, Plan It, Do It, and Prove It sections under the header photo, campaign title, and call to action.
 
 Here we go, section by section!
 ## Basic Info
@@ -50,57 +50,20 @@ Each of these fields is optional. Only fill each out if it's needed - for campai
 Only check the _Show End Date on Pitch & Action Page_ box if you would like the end date to appear below the call to action on the campaign's pitch page. This should only be checked for campaigns with scholarships attached, or for a campaign with a hard end date like Teens for Jeans.
 
 ## Know It 
-This section outlines the specific problem the user will be addressing, details the proven solution, and then provides more context for the call to action than the call to action you filled out in the Basic Info section. The problem and solution sections also appear on the pitch page to give users more context for signing up.
+This section outlines the specific problem the user will be addressing, details the proven solution, and then provides more context for the call to action than the call to action you filled out in the Basic Info section. It concisely explains why the user is doing what they are doing and why it is important. The problem and solution sections also appear on the pitch page to give users more context for signing up.
 
 ### The Problem 
-This is the specific issue the campaign call to action is addressing and must ALWAYS be cited. It’s important that our members not only trust us but that they can point to fact when questioned about the action they are taking. The other reason we cite our facts is so that they can be entered into our Facts Database - more details below. 
+This is the specific issue the campaign call to action is addressing and must ALWAYS be cited. It’s important that our members not only trust us but that they can point to fact when questioned about the action they are taking. The other reason we cite our facts is so that they can be entered into our Facts Database - a sitewide database populated by any fact used in a campaign. It not only creates facts that can be used to create 11 Facts pages, but 
+this set up allows for content to be more easily updated (updating or rephrasing a fact in the database causes the changes to be reflected wherever the fact is listed throughout the site).
 
-There are two ways to use the Facts Database and fill in this field: 
+Given this, there are two ways to fill in The Problem field:
 
-The first, is to pull a fact from the Facts Database 
+**1.Pull a fact from the database.** If a campaign is about helping someone to quit smoking, a keyword to type in
+would be “smoking.” After typing in the keyword, a drop down menu will appear with a selection of facts to choose from. Choose the fact you want to use for the campaign, and it will appear in the “Problem Fact” box.
+**2.Create a new fact.** To create a new fact, click the green "plus" sign on the right end of the problem statement box. You will be taken to the "Create a Fact" form. Fill in the “Fact” field with the fact you would like to add. Try to limit your fact to 135 characters. Fill in the “Source” field with fact’s source, using the [Citation Style Guide](https://docs.google.com/a/dosomething.org/document/d/1PtEqReKXU4s3tcXl-CaVvThQSEQcsx7j26k0OwqlCDE/edit), and save the fact using the button at the bottom of the screen. You will be taken back to the campaign creation page and your added fact will appear in the “Problem Fact” field. 
 
-What is Facts Database? 
-This sitewide database is populated by any fact used in a campaign. It not only creates
-institutional memory, but also allows us to manage the campaigns more easily. Additionally,
-once you make a change to a fact (update it, change wording, correct spelling etc.), it will adjust	throughout the rest of the site. 
-
-1. In the “Problem Fact” box, type in a word related to the campaign call to action. 
-
-For example: if a campaign is about helping someone to quit smoking, a keyword to type in
-would be “smoking.” What this looks like is pictured below: 
-
-
-
-2. After typing in the keyword, a drop down menu will appear with a selection of facts to choose from. 
-
-
-
-3. Choose the fact you want to use for the campaign, and it will appear in the “Problem fact” box	
-
-
-
-
-The second way to use the Facts Database is to create a new fact 
-
-1. Click the Green Plus sign on right end of the problem statement box. 
-
-
-2. You will be taken to a new screen - title at the top will be “Create a fact,” and it pictured below 
-3. Fill in the “Fact” box with the fact you would like to add 
-4. Fill in the “Source” box with fact’s source 
-5. Click the save button at the bottom of the screen 
-
-
-
-
-6. You will be taken back to the campaign creation page and your added fact will appear in the “Problem Fact” Box 
-
-
-
-In the user view the “Problem Fact” will appear as pictured below: 
-
-The Solution 
-
+## The Solution 
+ 
 The next step to complete is “The Solution” - ‘you will notice that the “Problem Fact” in the admin view is followed by two sections: “The Solution Fact” and “The Solution Statement.” For any campaign, you can choose to fill in “The Solution Fact” OR “The Solution Statement,” but NEVER both. 
 
 The Rules: Solution Fact 
