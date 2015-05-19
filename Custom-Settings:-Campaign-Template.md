@@ -20,6 +20,8 @@ If you would only like to ask members for their address and nothing else, then f
 
 We built this specifically for Teens for Jeans as were were both offering banners to users and asked them for their school information.
 
+See https://www.dosomething.org/node/1144/custom-settings for an example of how this was used for Teens for Jeans.
+
 - Select Shipment Item
     - This is the type of item we are sending our members. This is used for data purposes and is not user facing.
 - Shipment Form Link Text
