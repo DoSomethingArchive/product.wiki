@@ -133,3 +133,7 @@ Also note that if you'd like to access this information, make a request of the d
 
 - Collect number of participants
     - Tick this box if you would like to include the question "How many people did you do this with?" on the reportback form for the campaign.
+    - The copy of this question is stored at https://www.dosomething.org/admin/config/dosomething/dosomething_campaign under Standard Campaigns -> Reportback -> Number of Participants Form Label
+    - Note: if you'd like to change this copy it will change for *all campaigns* asking this question.
+
+![image](https://cloud.githubusercontent.com/assets/6330971/7712047/d954004c-fe3c-11e4-9888-fe1b0a5ccf60.png)
