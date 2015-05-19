@@ -4,13 +4,16 @@ The campaigns template has the following tabs for admins. If you don't see one o
 
 ### View
 
-    - View is what a member will see when they are signed up for the campaign and logged in. If the campaign is in the closed state, the view tab will show the closed view of the campaign. Obviously if the campaign is unpublished, members will be taken to a 404 page.
+* View is what a member will see when they are signed up for the campaign and logged in. If the campaign is in the closed state, the view tab will show the closed view of the campaign. Obviously if the campaign is unpublished, members will be taken to a 404 page.
 
 ### Edit
-    * Edit is the form site editors fill out to create a campaign. Nearly all of the changes you'd like to make to a campaign can be made from this form.
-    * For documentation on the edit form see (link)
-* # Revisions
-    * This tab stores all previous revisions that have been made to a campaign. Here you can track who made a change when and also compare from one revision to another.
+
+* Edit is the form site editors fill out to create a campaign. Nearly all of the changes you'd like to make to a campaign can be made from this form.
+* For documentation on the edit form see (link)
+
+# Revisions
+
+* This tab stores all previous revisions that have been made to a campaign. Here you can track who made a change when and also compare from one revision to another.
 * # Custom Settings
     * This tab includes more unique customizations you can make to a campaign including:
         * Different styles for sponsors
