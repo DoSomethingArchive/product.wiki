@@ -47,7 +47,7 @@ We've done a lot of testing to try to get these to convert at a higher rate. A l
 ![] (https://cloud.githubusercontent.com/assets/6331017/7707964/a5bf2fac-fe20-11e4-9f7a-27ee96b91abc.png)
 
 
-* **3.** **Reference facts on a Fact Page in the same way as on Campaign pages, just 11 times**:
+* **3.** **Reference facts on a Fact Page the same as on a Campaign page, just 11 times**:
 
 ![] (https://cloud.githubusercontent.com/assets/6331017/7707963/a5bac976-fe20-11e4-85ff-43e289fc4430.png)
 
