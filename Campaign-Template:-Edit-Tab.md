@@ -98,96 +98,38 @@ The first field you will see in the box is titled “Starter Statement Header”
 The “Plan it” section provides a list of all the prep a member needs to do before completing a campaign. It can contain up to 4 headers:  
 
 1. **Stuff You Need** Anything a member needs in order to complete the action 
-2. **Time and Place** Advice on timing and location for completing the action,
-3. **VIPs** Information on people that may need to be involved to complete the action. 
-4. **Hype** Advice on how a member can market the campaign to other people and how to promote it once it goes live. 
+2. **Time and Place** Advice on when (how long a drive should last, when during the school year something should be held) and where the action should take place
+3. **VIPs** Information on people that may need to be involved to complete the action
+4. **Hype** Advice on how a member can market the campaign to other people and how to promote it once it goes live
 
-Not all of these apply to every campaign, but at least TWO of the categories MUST be filled in in order to complete this section. A good rule of thumb is that all the content in this section should be as specific to the campaign as possible.  
+Not all of these apply to every campaign, but at least TWO of the categories MUST be filled in in order to complete this section. A good rule of thumb is that all the content in this section should be as specific to the campaign as possible. For a drive campaign, marketing is essential. However, for a prom dress drive, suggest that members should advertise at local dress shops.
 
-**Stuff you Need** In order to have the items listed to appear as a bulleted list in the user view, please follow these instructions: 
-* Put “ * “ in front of the word. For example, “*paper*crayons*smiles” 
-* Capitalize the first letter of the first word in the list. For example, “*Paper” not “*paper” 
-* Don’t use articles in a list. For example, *Car NOT *A Car 
-* Use periods after the end of a list item if it’s sentence or long fragment. Do not use a period if it’s a single item. 
+**Stuff you Need** 
+There should be no more than five bullets in this section. For scenarios when a user needs a number of materials to create something ([Bubble Breaks](https://beta.dosomething.org/campaigns/bubble-breaks) is a good example) create an action guide. In order to have the items listed to appear as a bulleted list in the user view, please follow these instructions: 
+* Put "* " in front of the word. For example, “* paper" [enter]* crayons[enter]* smiles[enter]” 
+* Capitalize the first letter of the first word in the list. For example, “* Paper” not “* paper” 
+* Don’t use articles in a list. For example, "* Car NOT *A Car"
+* Use periods after the end of a list item if it’s sentence or long fragment. Do not use a period if it’s a single item.
 
-Action Guide 
+#### Action Guide 
+Action guides are entirely optional, and give people information on how they can take their action to the next level. They can be very flexible in terms of content. See Appendix for examples of action guides. To add an action guide, please see (link).
 
+#### Downloads
+Downloads is a place for additional materials. These could be customizable templates or posters created by the creative team. They should be saved as a .pdf, .jpeg, or .png for uploading here. To upload a file, simply click "Choose File" and then "Upload." Fill in the description following the rules given in the Stuff You Need 
 
-
-What are Action Guides? 
-Action guides are entirely optional, and give people information on how they can take their action	to the next level. They can be very flexible in terms of content. See Appendix for examples of action	guides. 
-
-
-To add an action guide:
-
-1. Click on the green plus sign on the right hand side of the box. 
-
-
-
-This will take you to a new screen - Titled: Create Action Guide. 
-
-
-
-2. Click on “Title” so that it is highlighted blue 
-
-Fill in the title of the action guide 
-
-3. Next click on “Description” so that it is highlighted blue.
-
-
-This field will appear in "Stuff You Need" column on every campaign this Action Guide is linked to. 
-These should be in noun format NOT verb format For example, This script for calling shelters. NOT	View the script.
-
-4. The next sections of the Action Guide are very flexible - when
-filling them in, simply click on the box until it is highlighted blue and enter the text. 
-For more directions on how to fill them - see the Action guide examples in the Appendix 
-
-Time and Place 
-The next empty field is “Time and Place.” Click on the box so that it is highlighted blue. 
-
-
-
-Fill in the text. 
-
-
-
-Very. Important. People (VIP) 
-Next is the VIP section. 
-
-Rules: VIP 
+#### VIP (Very Important People)
 A VIP is any person needed to complete the campaign action. This could be teachers, friends,
-school administrators etc. 
+school administrators, etc.  
 
-An example of completed VIP section is: 
-“Grab some friends and create a Crisis Crew to help you post more stickers (and more efficiently!)”
+(Ex. “Grab some friends and create a Crisis Crew to help you post more stickers (and more efficiently!)”)
 
-Click the box so that it is highlighted blue. 
+#### Hype 
+This section all about advice on how a member can promote a campaign. This could be putting up fliers to making an announcement over a school loudspeaker.  
 
+(Ex. “Have models walk a faux catwalk during lunch periods, while someone either makes an announcement or hands out flyers about the show.”)
 
-
-Fill in the box.
-
-
-
-Hype 
- Next is the Hype box. Click on the box so that it is highlighted blue
-
-
-What’s Hype? 
-This section is all about advice on how a member can promote a campaign. This could be putting up fliers to making an announcement over a school loudspeaker. 
-
-An example of Hype is: 
-“Have models walk a faux catwalk during lunch periods, while someone either makes an announcement or hands out flyers about the show.”
-
-Fill in the section. 
-
-
-
-Location Finder 
-The last field to fill in, in the “Plan it” section is the “Location Finder” 
-
-What is a Location Finder? 
-A location finder is for campaigns that require members to either go or mail something to a specific	place in order to complete the campaign action. This will link off to external site - that lists the	
+#### Location Finder 
+A location finder is optional and only needs to be filled out for campaigns that require members to either go or mail something to a specific place in order to complete the campaign action. This will either: link off to external site - that lists the	
 locations necessary. 
 
 Click on the “Location Finder” 
