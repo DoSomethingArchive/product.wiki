@@ -1,23 +1,21 @@
 Congrats on writing your first campaign! A few important rules and tips before we get started:
 * **Respect character counts.** Character counts are listed under most fields and help keep content concise. Not only is it important to consider overwhelming mobile screens and keeping our site looking neat (think dosomething.org/campaigns and the email digest), but it helps ensure that important content is not buried. You'll also make Ben's life easier by sticking as close to character counts as possible.
 * **Respect help text.** Please consult this wiki and the help text to ensure your content is in the right spot and written in the correct structure. Other products rely on the conventions outlined.
-* **Save your work.**
+* **Save your work.** Cause, you know, things happen.
 * **Pretend to be a user.** It's often helpful to have the "Edit" tab up one screen and the "Active" tab open on another. Continuously read through content as it would be published to understand how a user would be interacting with it.
 
 Here we go, section by section!
-# Basic Info
-## Campaign Title
+## Basic Info
+### Campaign Title
 A good campaign title should not only give users a sense of what the campaign is about but also incorporate the DoSomething.org brand. We want our titles to be fun, bold, and a bit cheeky. 
 
-Call to Action 
-A good call to action is simple, concise, and clear. It should tell users exactly what they are being asked to do in the most specific way possible. Ideally, a call to action will be one sentence, have a minimum of 65 characters, and will always start with a verb and end with a period. 
+### Call to Action 
+A good call to action is simple, concise, and clear. It should tell users exactly what they are being asked to do in the most specific way possible. A call to action is one sentence, a maximum of 65 characters, and will always start with a verb and end with a period.
 
-Fill in the text 
-
-4. Next, under campaign type select either: “Campaign” or “SMS Game” 
-
-
-Define: Campaign and SMS Game 
+### Campaign Type
+You must select one of these two options, as the template will change depending on which you choose:
+* **
+* **
 
 
 5. Select “Active” under campaign status 
