@@ -8,6 +8,7 @@ Here we go, section by section!
 ## Basic Info
 ### Campaign Title
 A good campaign title should not only give users a sense of what the campaign is about but also incorporate the DoSomething.org brand. We want our titles to be fun, bold, and a bit cheeky. This title appears anywhere the campaign is referenced - the homepage, the campaign finder, the "Explore Campaigns" page (dosomething.org/campaigns), campaign collections, and the email digest. You can come up with something, but if you need help ask our content editor to give a few suggestions while he is editing the content.  
+  
 (Ex: Birthday Mail, Trick or Treat for TP, 1 Star for Hate, Mirror Messages.)
 
 ### Call to Action 
@@ -45,7 +46,7 @@ Each of these fields is optional. Only fill each out if it's needed - for campai
 * **High Season:** When a campaign should appear higher on search returns and on the home page 
 * **Low Season:**  When a campaign should appear lower on search returns and will not appear on the homepage 
 
-Only check the __Show End Date on Pitch & Action Page__ box if you would like the end date to appear below the call to action on the campaign's pitch page. This should only be checked for campaigns with scholarships attached, or for a campaign with a hard end date like Teens for Jeans.
+Only check the _Show End Date on Pitch & Action Page_ box if you would like the end date to appear below the call to action on the campaign's pitch page. This should only be checked for campaigns with scholarships attached, or for a campaign with a hard end date like Teens for Jeans.
 
 ## Know it 
 
