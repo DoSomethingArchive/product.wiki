@@ -77,34 +77,19 @@ _Solution Statement:_ Make and mail a birthday card to help ensure everyone gets
 _Supporting Statement on the Solution:_ A shelter staff member will receive the card you send. Then, the staff member, family, or friends will write a personal message inside for the birthday boy or girl.
 
 ### Additional Facts 
-These will appear on the member view under The Problem heading - with the hyperlinked title “Learn more about [whatever issue the campaign is addressing}." When a member clicks this link, a modal will pop-up displaying the cited facts.
+These will appear on the member view under The Problem heading - with the hyperlinked title “Learn more about [whatever issue the campaign is addressing}." When a member clicks this link, a modal will pop up displaying the cited facts. To fill in the additional facts - see option 2 in the instructions about filling in the “Problem Fact.” 
 
-To fill in the additional facts - see section on filling in the “Problem Fact.” A completed Fact section in the admin view is pictured below: 
+### Frequently Asked Questions (FAQ)
+The last section in the “Know It” section to complete is the “FAQ” (Frequently Asked Questions) - much like the “Facts” section detailed above - the FAQ will appear as a bulleted item under “The Problem.” When clicked, a modal will pop up displaying the FAQ.  
 
+Write questions as if a member was asking them (ex. "Where do I send the birthday cards I make?") and answer them in a friendly manner. To add more questions and answers click the “Add another item" button, and to remove an item, click the “Remove” button.  
 
+FAQ can be reordered using the four-way arrows on the left of each question and answer pair. As a best practice, order what is likely to be the most common question first. All campaigns should have FAQ. Don't hesitate to reiterate important information that can be found in the campaign template.
 
-Frequently Asked Questions (FAQ)
-The last section in the “Know It” section to complete is the “FAQ” (Frequently Asked Questions) - much like the “Facts” section detailed above - the FAQ will appear as a bulleted item under “The Problem.” 
+### Video
+If your campaign has a PSA, this is where you add the link. Select "YouTube.com" from the Provider dropdown menu and add the ID of the Youtube video (comes after the ?v=) to the Video ID field.
 
-When clicked it will also pop out as a modal 
-
-
-
-To fill in the FAQ section in the Admin view, follow these directions: 
-
-1. Click on the “Question” box so that it is highlighted blue 
-
-Fill in the question 
-
-2. Click on the “answer” box so that it is highlighted blue 
-
-Fill in the answer 
-
-3. To add more Questions and Answers click the “Add another item button” 
-To remove an item, click the “Remove” button 
-
-
-Starter Statement 
+## Starter Statement 
 The next section to be filled out is called the “Starter Statement.” This statement serves as a transitional statement between the “Know it” section, which is purely informational, to the “Plan it” section which requires action. It should be no more than 135 characters. The statement will appear under “Plan it” - as pictured below: 
 
 
