@@ -58,7 +58,8 @@ I totally promise to:
 
 3. NEVER use italics, unless it is one of those horrid privacy policy or TOS pages.
 
-4. I![](https://cloud.githubusercontent.com/assets/6331017/7706715/1db0027c-fe1a-11e4-8d14-40e646615138.png)
+4. A quite note about inserting **email addresses**
+![](https://cloud.githubusercontent.com/assets/6331017/7706715/1db0027c-fe1a-11e4-8d14-40e646615138.png)
 
 Questions? Email donate@dosomething.org.
 
