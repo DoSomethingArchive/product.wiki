@@ -1,10 +1,10 @@
 ### CONTENT
 
-You, the static content QB, are responsible for all content, images, and updates on the page. You have admin access to make these updates on the backend. Go to Crystal + Keri for support with photos, and to Ben for support with content.
+You, the static content QB, are responsible for all content, images, and updates on the page. You have admin access to make these updates on the backend, and you'll use markdown to edit the style of of the fonts on the page. Go to Keri for support with photos, and to Ben for support with content. Julie is happy to help with edits, UX questions, and any testing.
 
 ### SECTIONS
 
-Static content pages are broken up into sections. All of the sections are optional - the only required element is (Title). 
+Static content pages are broken up into different types of content blocks that admins can use to build pages like Our Team, Donate, and About. This is also known as a Modular Content Management System. All of the blocks are optional - the only required field is (Title). Here are the blocks:
 
 * **Header**:  The purple top, including large white page title (Title) and smaller subtitle (Subtitle) directly below.
 
