@@ -233,15 +233,41 @@ These fields are important to fill out for the purpose of the campaign finder, c
 Using the dropdown menu, choose the cause which this campaign most prominently impacts.
 
 ##### Cause
-Check the box next to the cause just chosen in the Primary Cause dropdown menu as well as any additional causes that may be impact by the campaign. (Is there a maximum?)
+Check the box next to the Cause just chosen in the Primary Cause dropdown menu as well as any additional causes that may be impact by the campaign. (Is there a maximum?)
 
 ##### Primary Action Type
-Using the dropdown menu, choose the cause which this campaign most prominently impacts.
+Using the dropdown menu, choose the type which most accurately describes the action.
 
+##### Action Type
+Check the box next to the Action Type just chosen in the Primary Action Type dropdown menu as well as any additional Action Types that describe the action. (Is there a maximum?)
 
+##### Issue
+Type the issue that this campaign addresses. This will be used in site search and will populate the hyperlinked title to the modal housing Additional Facts in the Know It section, "Learn more about "x" issue." The issue should not be capitalized, and if possible, choose an existing issue by slowly typing and waiting for the field to show a dropdown menu of options.
+
+##### Tags
+Include any key words or phrases we want to associate for both external and internal search. i.e. Music, Hospital, Children, Kids for the campaign "Put on a concert in a Children's Hospital". Also could include celebrity tied to the campaign like Miley Cyrus. If possible, choose an existing tag by slowly typing and waiting for the field to show a dropdown menu of options.
+
+##### Active Hours
+Check the box next to the number of hours it will take to complete the campaign.
+
+##### Staff Pick Status
+If the campaign is a staff pick, check this box. The box results in campaigns being weighted more heavily in the finder, on the Explore Campaigns page, showing up in the email digest, and being denoted as a staff pick on the homepage.
 
 ## Sponsors and Partners
 
+
 ## Creator Info
+This section is used when a campaign is member created (Member Created Campaign: MCC). 
+
+##### Created By
+Slowly type in the UID of the member whose campaign it is and choose their UID from the UIDs that appear in the dropdown menu. Do not simply type in their UID.
+
+##### Created Copy
+Write a short bio of the member, limited to 250 characters.   
+
+(Ex. Kyra is 17 years old and lives in Middlesex, New Jersey. Inspired by learning about the effects of war on soldiers, Kyra wanted to take action. She's been involved with DoSomething for years and is super excited to have created a campaign of her own!)
+
+Where do you a put a photo of a MCC member?
 
 ## Additional Info
+This section should only be filled out if a campaign is active and you want to include timely or specific content for signed up members in their email digest.
