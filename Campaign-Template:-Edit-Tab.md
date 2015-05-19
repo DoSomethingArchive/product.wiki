@@ -139,68 +139,33 @@ For the _External Location Finder URL_ field, either:
 * **link to a staff-curated list** of organizations that have opted in to receive the item, like a list of Meals on Wheels locations for Love Letters
 
 ## Do It 
-If member looks at nothing else related to the campaign, this section should be enough for them to complete the action. _During Header, During Copy, Snap a Pic, After Header,_ and _After Copy_, are required fields. Additionally, at least one tip under the During step must be filled in.
+If member looks at nothing else related to the campaign, this section should be enough for them to complete the action. _During Header, During Copy, Snap a Pic, After Header,_ and _After Copy_, are required fields. Additionally, at least one tip under the During step must be filled in. The three step headers are pulled into transactional emails sent to members after they sign up for the campaign, and the email digest pulls from the first tip listed under the During Copy to populate the content, so it is imperative that all fields are filled out.
 
 #### During Section: 
 The during section contains tips for when the action starts. For example, if a young person is running clothing drives this section would contain tips for what to do while the drive is happening. 
 
 ##### During Header 
-The header will state what the member needs to do before taking a picture. The text in the header	should follow these rules: 
+The header will state what the member needs to do before taking a picture. The text in the header should follow these rules: 
 - Must start with a verb 
 - Must end with an “!” 
-- Should not be more than 25 characters 
+- Should not be more than 25 characters  
 
-Examples: Run your Drive!, Create a Postcard!, Hang up Fliers!
+(Ex. Run your Drive!, Create a Postcard!, Hang up Fliers!)
 
-Fill in the text
+##### During Copy 
+The during copy explains the statement made in the during header. This describes the action the user must take before they can take a picture. It should not be more than 135 characters.  
 
+(Ex. "Set up a collection box outside the store. Tell people about your drive before they walk in - see the food pile up when they walk out."; "Head to the senior center or retirement home and hand out condoms to seniors in need (get it). Don’t forget the instructions!")
 
+##### During Tips
+Tips are to help members in either the During or After portion of the action. You can have up to 3 tips. Each has a header, and copy and should use active verbs. The first tip written shows up automatically on desktop, but mobile users must click "View Tips" to open the tips. Therefore, all vital information should be included in During Copy or another persistently visible section.   
 
-2. Click the box titled “During Copy” so that it is highlighted blue. 
-
-The Rules: During Copy 
-The during copy explains the statement made in the during header. This describes the action the
-user must take before they can take a picture. It should not be more than 135 characters. 
-
-
-Example: "Set up a collection box outside the store. Tell people about your drive before they walk	in - see the food pile up when they walk out."; "Head to the senior center or retirement home and	hand out condoms to seniors in need (get it). Don’t forget the instructions!".
-
-Fill in the text 
-
-
-
-3. The next section is called “During Tips.”  In the user view tips appear underneath the copy as pictured below: 
-
-
-The Rules: Tips 
-Tips are to help members in either the During or After portion of the action. You can have up to 3	tips. Each has a header, and copy and should use active verbs. 
-
-Click on the box titled “Header” so that it is highlighted blue. 
-
-
-
-Fill in the text 
-
-
-
-Click on the box titled “Copy” so that it is highlighted blue. 
-
-
-
-Fill in the text 
-
-
- If you want to add another “Tip” click the “Add Another item” button. 
-
-
-If you want to remove an item, click on the “Remove” button. 
+If you want to add another “Tip” click the “Add Another item” button. If you want to remove an item, click on the “Remove” button. 
  
+## Snap a Pic 
+This is where the user will be directed to take a picture so that they can then verify their action in the “Prove It” section (step 4). The copy should start with “Take a picture of….” followed by campaign specific content. 
 
-Snap a Pic 
-
-This is where the user will be directed to take a picture so that they can then verify their action in the “Prove it” section (next).  The copy should start with “Take a picture of….” followed by campaign specific content . For example: 
-
-“ Take a picture of the clothing collected and all the people who donated.” 
+(Ex. Take a picture of the clothing collected and all the people who donated.) 
 
 To fill in: 
 
