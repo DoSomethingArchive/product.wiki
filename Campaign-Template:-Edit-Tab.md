@@ -52,27 +52,21 @@ Only check the _Show End Date on Pitch & Action Page_ box if you would like the 
 ## Know It 
 This section outlines the specific problem the user will be addressing, details the proven solution, and then provides more context for the call to action than the call to action you filled out in the Basic Info section. It concisely explains why the user is doing what they are doing and why it is important. The problem and solution sections also appear on the pitch page to give users more context for signing up.
 
-### The Problem 
+### Problem Fact (user facing: The Problem) 
 This is the specific issue the campaign call to action is addressing and must ALWAYS be cited. It’s important that our members not only trust us but that they can point to fact when questioned about the action they are taking. The other reason we cite our facts is so that they can be entered into our Facts Database - a sitewide database populated by any fact used in a campaign. It not only creates facts that can be used to create 11 Facts pages, but 
 this set up allows for content to be more easily updated (updating or rephrasing a fact in the database causes the changes to be reflected wherever the fact is listed throughout the site).
 
-Given this, there are two ways to fill in The Problem field:
+Given this, there are two ways to fill in the problem fact field:
 
 **1.Pull a fact from the database.** If a campaign is about helping someone to quit smoking, a keyword to type in
-would be “smoking.” After typing in the keyword, a drop down menu will appear with a selection of facts to choose from. Choose the fact you want to use for the campaign, and it will appear in the “Problem Fact” box.
+would be “smoking.” After typing in the keyword, a drop down menu will appear with a selection of facts to choose from. Choose the fact you want to use for the campaign, and it will appear in the “Problem Fact” box.  
+
 **2.Create a new fact.** To create a new fact, click the green "plus" sign on the right end of the problem statement box. You will be taken to the "Create a Fact" form. Fill in the “Fact” field with the fact you would like to add. Try to limit your fact to 135 characters. Fill in the “Source” field with fact’s source, using the [Citation Style Guide](https://docs.google.com/a/dosomething.org/document/d/1PtEqReKXU4s3tcXl-CaVvThQSEQcsx7j26k0OwqlCDE/edit), and save the fact using the button at the bottom of the screen. You will be taken back to the campaign creation page and your added fact will appear in the “Problem Fact” field. 
 
-## The Solution 
- 
-The next step to complete is “The Solution” - ‘you will notice that the “Problem Fact” in the admin view is followed by two sections: “The Solution Fact” and “The Solution Statement.” For any campaign, you can choose to fill in “The Solution Fact” OR “The Solution Statement,” but NEVER both. 
+## Solution Fact/Solution Statement (user facing: The Solution) 
+You will notice that the “Problem Fact” in the admin view is followed by two sections: “The Solution Fact” and “The Solution Statement.” For any campaign, you can choose to fill in “The Solution Fact” OR “The Solution Statement,” but NEVER both. Much like the Problem Fact, the Solution Fact must be a cited statement that is proved to solve the problem outlined previously.
 
-The Rules: Solution Fact 
-Much like the Problem Fact, the Solution Fact must be a cited statement that is proved to solve the problem in the campaign. 
-
-To fill in the Solution Fact - see directions for filling in the “Problem Fact” 
-
-A completed “Solution Fact” in the Admin View is shown below: 
-
+To fill in the 
 
 
 The Rules: Solution Statement 
