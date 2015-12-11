@@ -35,11 +35,11 @@ The campaigns template has the following tabs for admins. If you don't see one o
     * Impact and signup goals and progress
     * A view of MailChimp and Mobile Commons groups connected to the campaign
     * Asking for # of participants on the reportback form
-* See documentation on the custom settings tab here (link)
+* [Documentation on the Custom Settings Tab](https://github.com/DoSomething/product/wiki/Campaign-Template:-Custom-Settings)
 
 ### Pitch
 
-* This tab shows what the pitch page looks like to users who are not signed up for the campaign
+* This tab shows what the page looks like to users who are not signed up for the campaign. This view is called the "pitch" page, as it pitches the campaign to the user in the hopes that they will sign up.
 
 ### Closed
 
@@ -58,15 +58,16 @@ The campaigns template has the following tabs for admins. If you don't see one o
 
 ### Signups
 
-* This tab shows all users who have signed up for a campaign and the timestamp of their signup.
+* This tab shows all users who have signed up for a campaign and the timestamp of their signup. Please note that timestamps appear in the timezone set in your user profile.
 
 ### Archive Activity
 
-* This tab should be used when running a campaign for a second (third, etc.) time. It moves all signups and reportbacks for this campaign over to a campaign run associated with the campaign. This way a user is able to start fresh on a campaign instead of updating her reportback record from a previous year.
+* This tab should be used when running a campaign for a second (third, etc.) time. It moves all signups and reportbacks for this campaign over to a campaign run associated with the campaign. This way a user is able to start fresh on a campaign instead of updating her reportback record from a previous year and campaign leads are able to more accurately determine sign up and reportback numbers for the new run. 
+* Documentation of Campaign Runs and Archiving Activity Link
 
 ### Reportbacks
 
-* This tab shows all reportbacks for the campaign
-* Includes an inbox and reviewed tab
-* The inbox is used to review reportbacks. See documentation on reviewing reportbacks here (link)
+* This tab shows all reportbacks for the campaign. All reportbacks are either in the inbox or reviewed tab.
+* The inbox displays unreviewed reportbacks, starting with the oldest first. If there are more than 25 reportbacks, they are displayed over multiple pages.
 * The reviewed tab allows editors to sort by different status to view which reportbacks are approved, promoted, etc.
+* Documentation on Reviewing Reportbacks
