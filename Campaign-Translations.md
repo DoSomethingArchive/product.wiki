@@ -9,7 +9,7 @@ The translate tab can be used to translate campaign specific content that lives 
 
 The translate tab is the source of truth for which translations of a campaign exist and are published. Note: even if a translation of a node is published, if the node itself is unpublished non-admin users will get 404'd.
 
-![image](https://cloud.githubusercontent.com/assets/6330971/11752040/4c76b842-a00b-11e5-8cf3-97a7e02a9739.png)
+![image](https://cloud.githubusercontent.com/assets/6330971/11752058/6466d28e-a00b-11e5-8625-d4bb579c3c21.png)
 
 ###Adding a translation
 
