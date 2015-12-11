@@ -17,6 +17,8 @@ Just like all nodes, editing one translation will not impact any of the other tr
 
 ![image](https://cloud.githubusercontent.com/assets/6330971/11755401/275fdc9a-a020-11e5-97f1-84c07f89ae01.png)
 
+Note: only administrators, site admins, and global admins have access to edit the homepage.
+
 ####Title
 
 Content in the title field appears above the finder on the desktop version of the homepage.
@@ -47,4 +49,10 @@ Note: (Luke please add rule about when we need two distinct sponsor terms for th
 
 ![image](https://cloud.githubusercontent.com/assets/6330971/11756141/def27976-a025-11e5-8d65-6927aee98ebb.png)
 
-Note: only administrators, site admins, and global admins have access to edit the homepage.
+####Translations
+
+The translate tab is the source of truth for which translations of the homepage exist and are published. Note: even if a translation of the homepage is published, if the node itself is unpublished non-admin users will get 404'd.
+
+![image](https://cloud.githubusercontent.com/assets/6330971/11756238/94b7eade-a026-11e5-816e-01fa74aa0ef7.png)
+
+The process for adding, editing, publishing, and deleting translations of the homepage exactly mirrors the process for doing so with [campaign nodes](https://github.com/DoSomething/product/wiki/Campaign-Translations). However, you should only be doing any of these functions on the homepage if you really know what you are doing (especially publishing and deleting).
