@@ -34,4 +34,4 @@ The hot module will turn on if:
 
 ## The Win Module
 
-The win module is scheduled to appear for the 30 days after a campaign's hot season end date. It will display the total impact achieved during the campaign's hot season, encourage visitors to the page to add their impact in the Prove It section, as well as 
+The win module is scheduled to appear for the 30 days after a campaign's hot season end date. It will display the total impact achieved during the campaign's hot season, encourage visitors to the page to add their impact in the Prove It section, as well as share the amount of impact created on their Facebook, Twitter, and Tumblr.
