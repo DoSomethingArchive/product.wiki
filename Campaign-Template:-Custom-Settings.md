@@ -63,7 +63,7 @@ Also note that if you'd like to access this information, make a request of the d
     - This number is summed with the web signups number and can be used to display number of people doing. We have run an optimizely test with this and are currently awaiting results.
 - Hot Module progress override copy
     - Copy here will override the default progress copy in the hot module. Note: The default copy changes as progress increases. Override copy is static. If you create override copy, you’ll need to either delete the copy or change it yourself for this text to update.
-    - The copy this overrides are the various "progress copy" values found under the Goals and Hot Module Group of the [Do Something Campaign Config](https://www.dosomething.org/admin/config/dosomething/dosomething_campaign)
+    - The copy this overrides are the various "progress copy" values found under the Goals and Hot Module Group of the [Do Something Campaign Config](https://www.dosomething.org/admin/config/dosomething/dosomething_campaign).
 
 ### Third Party Opt-Ins
 
