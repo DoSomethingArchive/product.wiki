@@ -1,5 +1,8 @@
 ## Calculating the Goal
 
+Goals are calculated using the [Impact Calculator](https://docs.google.com/spreadsheets/d/1f8R4kb9GNM1jnSqZyazO9tDEJE-5hwQstTHOX3SaNC8/edit#gid=201543328) and the [https://docs.google.com/spreadsheets/d/1QB9osXRqwp19dEIhqg0z0wIVrvZ4wlsCYzeZcCaRtdQ/edit#gid=40](Hot Module Goals) tab of the Staff Pick + Event Calendar spreadsheet.
+
+
 ## Setting Up the Hot Module
 
 Take these steps to ensure the hot module is set up correctly:
@@ -10,6 +13,9 @@ A campaign's author can be found by scrolling to the bottom of a campaign's edit
 Note that reportback quantities approved after the campaign goes hot will build on the total reviewed quantity thus far. The total reviewed quantity is calculated by adding the impact quantities of the approved, promoted, and excluded reportbacks. Unreviewed reportbacks and flagged reportback quantities are not added to this number. If the total reviewed quantity should be reset to zero, activity for the campaign needs to archived (LINK).
 
 ![](https://cloud.githubusercontent.com/assets/12396076/11754739/481d2ffa-a01b-11e5-8170-ab607ec3ce60.png)
+
+* **Under Custom Settings >> Goals Settings >> Check the "enable Hot Module" checkbox.**
+* **Set the high season start and end dates for the duration of the campaign. Ensure the years are correct.**
 
 ## Turning on the Hot Module
 
