@@ -1,6 +1,6 @@
 ## Calculating the Goal
 
-Goals are calculated using the [Impact Calculator](https://docs.google.com/spreadsheets/d/1f8R4kb9GNM1jnSqZyazO9tDEJE-5hwQstTHOX3SaNC8/edit#gid=201543328) and the [https://docs.google.com/spreadsheets/d/1QB9osXRqwp19dEIhqg0z0wIVrvZ4wlsCYzeZcCaRtdQ/edit#gid=40](Hot Module Goals) tab of the Staff Pick + Event Calendar spreadsheet.
+Goals are calculated using the [Impact Calculator](https://docs.google.com/spreadsheets/d/1f8R4kb9GNM1jnSqZyazO9tDEJE-5hwQstTHOX3SaNC8/edit#gid=201543328) and the [Hot Module Goals](https://docs.google.com/spreadsheets/d/1QB9osXRqwp19dEIhqg0z0wIVrvZ4wlsCYzeZcCaRtdQ/edit#gid=40) tab of the Staff Pick + Event Calendar spreadsheet.
 
 ## Setting Up the Hot Module
 
