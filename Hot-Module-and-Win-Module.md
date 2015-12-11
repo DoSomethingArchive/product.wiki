@@ -1,7 +1,7 @@
-# Turning on the Hot Module
+## Turning on the Hot Module
 
-# Setting Up the Hot Module
+## Setting Up the Hot Module
 
-# Calculating the Goal
+## Calculating the Goal
 
-# The Win Module
+## The Win Module
