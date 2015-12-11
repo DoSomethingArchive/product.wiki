@@ -49,6 +49,9 @@ Also note that if you'd like to access this information, make a request of the d
 
 ### Goal Settings
 
+- Enable Hot Module
+    - If this is enabled, then the hot module will appear provided that you are within the high season date range (found on the /edit view under Timing). If this is disabled, the hot module will not appear, regardless of whether you are within the high season date range or not.
+    - Also if this is enabled, then the win module will appear provided that you are within 30 days of the high season end date. If this is disabled, then the win module will not appear, regardless of whether you are within 30 days of the high season end date or not.
 - Goal
     - This is the impact goal for the campaign. The impact quantity for any non-flagged reportbacks for the campaign will be summed as progress towards this goal.
 - Progress Update
