@@ -19,13 +19,13 @@
 * Sprint Planning
 * QA Testing
 
-##We are:
+##The Prod Team is:
 * Cross-functional
 * Generative
 * agile (with a small 'a')
 * Champion Documentarians 
 
-##We are not:
+##The Prod Team is *not*:
 * Visual Designers
 * Developers
 * Content Managers (except sometimes, when we are) 
