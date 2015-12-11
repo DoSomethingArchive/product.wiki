@@ -1,7 +1,7 @@
 Congrats on writing your first campaign! A few important rules and tips before we get started:
-* **Respect character counts.** Character counts are listed under most fields and help keep content concise. Not only is it important to consider overwhelming mobile screens and keeping our site looking neat (think dosomething.org/campaigns and the email digest), but it helps ensure that important content is not buried. You'll also make the content editor's life easier by sticking as close to character counts as possible.
+* **Respect character counts.** Character counts are listed under most fields and help keep content concise. Not only is it important to consider overwhelming mobile screens and keeping our site looking neat (think the homepage, dosomething.org/campaigns and the email digest), but it helps ensure that important content is not buried. You'll also make the content editor's life easier by sticking as close to character counts as possible.
 * **Respect help text.** Please consult this wiki and the help text to ensure your content is in the right spot and written in the correct structure. Other products rely on the conventions outlined.
-* **Save your work.** Cause, you know, things happen.
+* **Save your work as you go.** Cause, you know, things happen.
 * **Pretend to be a user.** It's often helpful to have the "Edit" tab up one screen and the "Active" tab open on another. Continuously refresh the "Active" tab to read through content as it would be published to understand how a user would be interacting with it.
 * The "pitch page" is the page that potential members (or members logged in but not yet signed up for the campaign) see when they land on the campaign URL - it shows the header photo, the campaign title, the call to action, everything in the Know It section, the "What You Get" section, and the secondary call to action. The "action page" shows the Know It, Plan It, Do It, and Prove It sections under the header photo, campaign title, and call to action.
 
@@ -17,7 +17,7 @@ A good call to action is simple, concise, and clear. It should tell users exactl
 
 #### Campaign Type
 You must select one of these two options, as the active template will change depending on which you choose:
-* **Campaign** This is the category for most campaigns we do.
+* **Campaign** This is the category for most campaigns we do, like Teens for Jeans.
 * **SMS Game** This is the category for SMS experiences like The Bully Text and Science Sleuth.
 
 #### Campaign Status
@@ -30,7 +30,7 @@ Copy and paste the link for the campaign's impact sheet in this field. Make sure
 This is uploaded by the creative team. If a photo is uploaded to the site but not associated with your campaign, start typing the image's name and you will be provided with a menu of options to select from. This image appears anywhere the campaign is referenced - the homepage, the campaign finder, the "Explore Campaigns" page (dosomething.org/campaigns), campaign collections, and the email digest.
 
 ## Pitch Page Additional Info
-Both of the following sections must be filled out for each campaign. They provide a user more context, explicitly call out the value add of signing up, and help optimize pitch pages for search engines.
+**Both** of the following field must be filled out for each campaign. They provide a user more context, explicitly call out the value add of signing up, increase conversion, and help optimize pitch pages for search engines (Search engines can only crawl content before a log in form.). If only one field is filled out, none of the pitch page content (problem, solution, what you get, secondary call to action) will appear on the pitch page and the campaign will suffer.
 
 #### What You Get
 Follow this suggested template: "Sign up for facts on _______ [issue] and tips on _______ [action]. You’ll also receive [anything the user physically gets like a banner or a sign template]. Plus, you’ll enter for the chance to win _________ [incentive]." 
@@ -38,19 +38,25 @@ Follow this suggested template: "Sign up for facts on _______ [issue] and tips o
 (Ex. Sign up for facts on youth homelessness and instructions and stencils for two simple birthday cards. You'll also receive instructions on how to mail your cards. Plus, you’ll enter for the chance to win a $10,000 scholarship!)
 
 #### Secondary Call to Action
-Essentially, rewrite a shorter version of the CTA. If possible, include key phrases for SEO. This will be displayed with another "Sign Up" button at the bottom of the pitch page, and when a "beta" arrives at the campaign via an "alpha's" shared reportback. 
+Essentially, rewrite a shorter version of the CTA. If possible, include key phrases for SEO. This will be displayed with another "Sign Up" button at the bottom of the pitch page. The secondary call to action is also used when a "beta" arrives at the campaign via an "alpha's" shared reportback.
    
 (Ex. Send a birthday card.) 
 
 ## Timing
-Each of these fields is optional. Only fill each out if it's needed - for campaigns with scholarships attached, or for a campaign with a hard end date like Teens for Jeans, or if a campaign is particularly relevant during a certain time and irrelevant during another (think Trick or Treat for TP; no one cares about it in July). Additionally, just because you give something a high season, doesn't mean it needs a low season, and vice versa. However, if you give something a High Season Start Date, make sure you give it a High Season End Date. Campaigns that are in high season will have higher priority than non-seasonal campaigns (in the finder and Explore Campaigns page), and campaigns that are in low season will have lower priority than non-seasonal campaigns.
-* **High Season:** When a campaign should appear higher on search returns and on the home page 
-* **Low Season:**  When a campaign should appear lower on search returns and will not appear on the homepage 
+Each of these fields is optional. Only fill each out if it's needed. Example of when dates should be used include:
+* for campaigns with scholarships attached
+* for a campaign with a hard end date like Notes from Shawn (because it is a time-blocked marketing partnership)
+* if the campaign will be going through the hot module
+* if a campaign is particularly relevant during a certain time and irrelevant during another (think Trick or Treat for TP; no one cares about it in July)
 
-Only check the _Show End Date on Pitch & Action Page_ box if you would like the end date to appear below the call to action on the campaign's pitch page. This should only be checked for campaigns with scholarships attached, or for a campaign with a hard end date like Teens for Jeans.
+Additionally, just because you give something a high season, doesn't mean it needs a low season, and vice versa. However, if you give something a High Season Start Date, make sure you give it a High Season End Date. Campaigns that are in high season will have higher priority than non-seasonal campaigns (in the finder and Explore Campaigns page), and campaigns that are in low season will have lower priority than non-seasonal campaigns.
+* **High Season:** When a campaign should appear higher in search results, in the finder, and in Explore Campaigns.
+* **Low Season:** When a campaign should appear lower in search results, in the finder, and in Explore Campaigns.
+
+Only check the _Show End Date on Pitch & Action Page_ box if you would like the end date to appear below the call to action on the campaign's pitch page. This should only be checked for campaigns with scholarships attached or with a hard end date.
 
 ## Know It 
-This section outlines the specific problem the user will be addressing, details the proven solution, and then provides more context for the call to action than the call to action you filled out in the Basic Info section. It concisely explains why the user is doing what they are doing and why it is important. The problem and solution sections also appear on the pitch page to give users more context for signing up.
+This section outlines the specific problem the user will be addressing, details the proven solution, and then provides more context for the call to action than the call to action you filled out in the Basic Info section. It concisely explains why the user is doing what they are doing and why it is important. The problem and solution sections also appear on the pitch page to give users more context as they decide about signing up. This section always appears at the top of the action page, unless a campaign is going through the hot module. If the hot module is turned on for a campaign, then the Know It section appears immediately underneath.
 
 #### Problem Fact (user facing: The Problem) 
 This is the specific issue the campaign call to action is addressing and must ALWAYS be cited. It’s important that our members not only trust us but that they can point to fact when questioned about the action they are taking. The other reason we cite our facts is so that they can be entered into our Facts Database - a sitewide database populated by any fact used in a campaign. It not only creates facts that can be used to create 11 Facts pages, but 
@@ -77,7 +83,7 @@ _Solution Statement:_ Make and mail a birthday card to help ensure everyone gets
 _Supporting Statement on the Solution:_ A shelter staff member will receive the card you send. Then, the staff member, family, or friends will write a personal message inside for the birthday boy or girl.
 
 #### Additional Facts 
-These will appear on the member view under The Problem heading - with the hyperlinked title “Learn more about [whatever issue the campaign is addressing}." When a member clicks this link, a modal will pop up displaying the cited facts. To fill in the additional facts - see option 2 in the instructions about filling in the “Problem Fact.” 
+These will appear on the member view under The Problem heading - with the hyperlinked title “Learn more about [whatever issue the campaign is addressing}." When a member clicks this link, a modal will pop up displaying the cited facts. To fill in the additional facts - see option 2 in the instructions about filling in the “Problem Fact.” It is a good practice to fill these out for every campaign.
 
 #### Frequently Asked Questions (FAQ)
 The last section in the “Know It” section to complete is the “FAQ” (Frequently Asked Questions) - much like the “Facts” section detailed above - the FAQ will appear as a bulleted item under “The Problem.” When clicked, a modal will pop up displaying the FAQ.  
@@ -102,7 +108,7 @@ The “Plan it” section provides a list of all the prep a member needs to do b
 3. **VIPs** Information on people that may need to be involved to complete the action
 4. **Hype** Advice on how a member can market the campaign to other people and how to promote it once it goes live
 
-Not all of these apply to every campaign, but at least TWO of the categories MUST be filled in in order to complete this section. A good rule of thumb is that all the content in this section should be as specific to the campaign as possible. For a drive campaign, marketing is essential. However, for a prom dress drive, suggest that members should advertise at local dress shops.
+Not all of these apply to every campaign, but at least TWO of the categories MUST be filled in in order to complete this section. A good rule of thumb is that all the content in this section should be as specific to the campaign as possible. For any drive campaign, marketing is essential. However, for a prom dress drive, suggest that members advertise at local dress shops.
 
 **Stuff you Need** 
 There should be no more than five bullets in this section. For scenarios when a user needs a number of materials to create something ([Bubble Breaks](https://beta.dosomething.org/campaigns/bubble-breaks) is a good example) create an action guide. In order to have the items listed to appear as a bulleted list in the user view, please follow these instructions: 
@@ -115,10 +121,10 @@ There should be no more than five bullets in this section. For scenarios when a 
 Action guides are entirely optional, and give people information on how they can take their action to the next level. They can be very flexible in terms of content. See Appendix for examples of action guides. To add an action guide, please see (link).
 
 #### Downloads
-Downloads is a place for additional materials. These could be customizable templates or posters created by the creative team. They should be saved as a .pdf, .jpeg, or .png for uploading here. To upload a file, simply click "Choose File" and then "Upload." Fill in the description following the rules given in the Stuff You Need 
+Downloads is a place for additional materials. These could be customizable templates or posters created by the creative team. They should be saved as a .pdf, .jpeg, or .png for uploading here. To upload a file, simply click "Choose File" and then "Upload." Fill in the description following the rules given under "Stuff You Need" above.
 
 #### VIP (Very Important People)
-A VIP is any person needed to complete the campaign action. This could be teachers, friends,
+A VIP is any person needed to complete the campaign action. These could be teachers, friends,
 school administrators, etc.  
 
 (Ex. “Grab some friends and create a Crisis Crew to help you post more stickers (and more efficiently!)”)
