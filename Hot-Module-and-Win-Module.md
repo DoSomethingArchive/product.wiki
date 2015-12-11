@@ -11,7 +11,7 @@ A campaign's author can be found by scrolling to the bottom of a campaign's edit
 * **Set the high season start and end dates for the duration of the campaign. Ensure the years are correct.**
 * **Under Custom Settings >> Goals Settings >> Check the "Enable Hot Module" checkbox.**
 * **Under Custom Settings >> Goals Settings >> Goal, enter the calculated goal.** 
-Note that reportback quantities approved after the campaign goes hot will build on the total reviewed quantity thus far. The total reviewed quantity is calculated by adding the impact quantities of the approved, promoted, and excluded reportbacks. Unreviewed reportbacks and flagged reportback quantities are not added to this number. If the total reviewed quantity should be reset to zero, activity for the campaign needs to archived (LINK).
+Note that reportback quantities approved after the campaign goes hot will build on the total approved quantity thus far. The "total approved quantity" is calculated by adding the impact quantities of the approved, promoted, and excluded reportbacks. Unreviewed reportbacks and flagged reportback quantities are not included in this number. If the total reviewed quantity should be reset to zero, activity for the campaign needs to archived (LINK).
 
 ![](https://cloud.githubusercontent.com/assets/12396076/11754739/481d2ffa-a01b-11e5-8170-ab607ec3ce60.png)
 
@@ -24,9 +24,14 @@ The hot module will turn on if:
 
 ![](https://cloud.githubusercontent.com/assets/12396076/11754277/2da7fb3a-a018-11e5-8eb6-712476414647.png)
 
-## Additional Hot Module Features
+## Maintaining the Hot Module
 
+* Review reportbacks for the campaign every couple of days. Based on when reportbacks are approved, impact is added to the graph. Therefore, more consistent reviewing will show a steadier graph and an ever increasing impact. Reviewing reportbacks is especially important near the beginning of a campaign, when the aggregated impact is far from the goal.
+* For a campaign where impact is also aggregated by a third party (like Comeback Clothes), you can update the impact progress displayed in the hot module with this information. Simply subtract the total approved impact from the impact our partner provided, and enter the difference into the "Progress Update" field. (i.e. if partner said 1,000 and the total approved quantity is 100, enter 900 into the field.)
+* The copy in the speech bubble above a campaign lead is hardcoded and changes to encourage different behavior depending on how far we are from the goal. Different messages appear at 0-20%, 21-40%, 41%-60%, 61%-80%, 81%-99%, and 100% and above. However, leads can change the content in the speech bubble by entering their desired copy in the "Hot Module Progress Override copy" field. 
+
+![](https://cloud.githubusercontent.com/assets/12396076/11755087/e3ed7cbc-a01d-11e5-8b33-369f2e93ccda.png)
 
 ## The Win Module
 
-The win module is scheduled to appear for the 30 days after a campaign's hot season end date, but 
+The win module is scheduled to appear for the 30 days after a campaign's hot season end date. It will display the total impact achieved during the campaign's hot season, encourage visitors to the page to add their impact in the Prove It section, as well as 
