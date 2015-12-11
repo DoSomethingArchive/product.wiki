@@ -17,7 +17,7 @@ Just like all nodes, editing one translation will not impact any of the other tr
 
 ![image](https://cloud.githubusercontent.com/assets/6330971/11755401/275fdc9a-a020-11e5-97f1-84c07f89ae01.png)
 
-*Title*
+**Title**
 
 Content in the title field appears above the finder on the desktop version of the homepage.
 
