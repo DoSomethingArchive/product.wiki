@@ -19,8 +19,7 @@ Closed state  (nami)
 
 ##Homepage
 Product Design/finder (julie)      
-Homepage (includes curation) (fantini)  
-Sponsors (fantini)  
+[Homepage Editing](https://github.com/DoSomething/product/wiki/Homepage-Editing)  
 Header/Footer  (julie)  
 
 ##Search
