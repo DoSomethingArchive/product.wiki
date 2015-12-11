@@ -1,42 +1,41 @@
-##Design Process
+##Design Process (julie)
 Process overview  
 Design Brief Template  
 RACI Matrix Template  
 FFA Template  
   
-##Campaigns
-Product design  
-Template Overview  
-Create a new campaign  
-Edit a campaign  
-Hot Module  
-Custom settings  
-Reportbacks  
-Translations  
-Runs  
-Closed state  
+##Campaigns 
+Product design  (julie)  
+Template Overview  (nami)  
+Create a new campaign  (nami)  
+Edit a campaign  (nami)  
+Hot Module  (nami)  
+Custom settings  (fantini)  
+Reportbacks  (fantini)  
+Translations  (fantini)  
+Runs  (nami)  
+Closed state  (nami)  
 
 ##Homepage
-Product Design  
-Curation  
-Finder  
-Global homepage  
-Header/Footer  
+Product Design/finder (julie)      
+Homepage (includes curation) (fantini)  
+Sponsors (fantini)  
+Header/Footer  (julie)  
 
 ##Search
-Product Design
-Overview
+Product Design (julie)  
+Overview (fantini)  
  
 ##Static Content  
-Product Design  
-Edit  
+Product Design  (julie)  
+Edit  (Julie)  
 
-##Facts + Fact Pages
-Product Design  
-Add a fact  
-Fact pages  
-Fact Translations  
+##Facts + Fact Pages (julie)
+Product Design  (julie)  
+Add a fact  (nami)  
+Fact pages  (julie)  
+Fact Translations  (julie)  
 
 ##Global
-Product Design  
-I dunno what else just yet...
+Product Design  (julie)  
+I dunno what else just yet...  
