@@ -3,6 +3,7 @@ Process overview
 Design Brief Template  
 RACI Matrix Template  
 FFA Template  
+Github issue Template
   
 ##Campaigns 
 Product design  (julie)  
