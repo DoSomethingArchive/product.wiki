@@ -25,7 +25,23 @@ Any changes you make to content with a field of a specific translation will only
 
 ###Editing a translation
 
+To edit a translation, click "edit" in the operations column of `/node/[nid]/translate`.
+
+![image](https://cloud.githubusercontent.com/assets/6330971/11751701/11247ca4-a009-11e5-98a8-bf72b903f1bf.png)
+
+Here you can then edit a campaign as you normally would. 
+
+Note: If a campaign exists in multiple translations, any edits you would like to make will need to made in all translations. I.e. if you noticed a typo in the Call to Action of both a US English translation of a campaign _and_ the Global English translation of a campaign, you would have to edit the field in both the US English translation _and_ the Global English translation. This is why for editing purposes it is always best to make sure that the Source Language translation (generally US English) of the campaign is copy edited and completed first before adding any other translations.
+
 ###Publishing a translation
+
+Once you have added and edited and translation you're all set to publish it. In the edit view of the translation, scroll down to the bottom to the Translation menu and enable the checkbox "This translation is published". You must then save the form in order for the translation to be published. Again, users will not be able to access the translation if the node itself is unpublished.
+
+In order to unpublish a translation, simply disable this checkbox.
+
+![image](https://cloud.githubusercontent.com/assets/6330971/11751838/12f24560-a00a-11e5-8d74-be32c77884e4.png)
+
+Note: not all roles have the permission to perform this action.
 
 ###Deleting a translation
 
