@@ -9,7 +9,11 @@ The translate tab is the source of truth for which translations of a campaign ex
 
 ###Adding a translation
 
-To add a translation, click "add" in the operations column of `/node/[nid]/translate`. You will then be taken to the `/edit/` view of the campaign specifically for that language's translation. All of the content from the source language - the original language the campaign was created in - will be copied over into this translation's fields for your translating convenience.
+To add a translation, click "add" in the operations column of `/node/[nid]/translate`. 
+
+![image](https://cloud.githubusercontent.com/assets/6330971/11751386/340d4518-a007-11e5-9430-38ea8edd4fc3.png)
+
+You will then be taken to the `/edit/` view of the campaign specifically for that language's translation. All of the content from the source language - the original language the campaign was created in - will be copied over into this translation's fields for your translating convenience.
 
 The translation will not exist until you save the edit form.
 
