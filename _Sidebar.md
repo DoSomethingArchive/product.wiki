@@ -8,7 +8,6 @@ Github issue Template
 ##Campaigns 
 Product design  (julie)  
 [Creation + Template Overview](https://github.com/DoSomething/product/wiki/Campaign-Template-Overview) (nami)  
-Create a new campaign  (nami)  
 Edit a campaign  (nami)  
 Hot Module + Win Module (nami)  
 [Custom Settings](https://github.com/DoSomething/product/wiki/Campaign-Template:-Custom-Settings)  
