@@ -9,7 +9,11 @@ The homepage can exist in four different languages:
 - Mexican Spanish - for Mexican users
 - Global English - for everyone else
 
-Check the language toggles below the View, Edit, Translate tabs to verify which homepage you are editing. Just like all nodes, editing one translation will not impact any of the other translations unless you are editing a field that has "(all languages)" in the field name. If the field you're editing has "(all languages)" those changes will persist across all translations (i.e. changing a sponsor while editing the Brazilian Portuguese translation will change it for the US English translation as well).
+Check the language toggles below the View, Edit, Translate tabs to verify which homepage you are editing. 
+
+![image](https://cloud.githubusercontent.com/assets/6330971/11755425/68a6f4d6-a020-11e5-95cc-af7ed53cf8d2.png)
+
+Just like all nodes, editing one translation will not impact any of the other translations unless you are editing a field that has "(all languages)" in the field name. If the field you're editing has "(all languages)" those changes will persist across all translations (i.e. changing a sponsor while editing the Brazilian Portuguese translation will change it for the US English translation as well).
 
 ![image](https://cloud.githubusercontent.com/assets/6330971/11755401/275fdc9a-a020-11e5-97f1-84c07f89ae01.png)
 
