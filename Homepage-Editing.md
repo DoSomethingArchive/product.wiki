@@ -38,4 +38,5 @@ Note: any time you change the campaigns, double check that you have listed out _
 ####Sponsors
 
 
+
 Note: only administrators, site admins, and global admins have access to edit the homepage.
