@@ -29,7 +29,7 @@ Content in the subtitle field appears above the finder on the mobile version of 
 
 ####Campaigns
 
-Reference the campaigns you would like to appear on the homepage upon initial load. The first campaign listed will be featured as the most prominent tile on the page.
+Reference the 9 campaigns you would like to appear on the homepage upon initial load. The first campaign listed will be featured as the most prominent tile on the page.
 
 Again, you can reference a different set of campaigns across various translations.
 
@@ -37,6 +37,14 @@ Note: any time you change the campaigns, double check that you have listed out _
 
 ####Sponsors
 
+Reference the sponsors you would like to appear on the homepage. These sponsors will appear on all translations of the homepage.
 
+If you need to edit a sponsors Name or Logo click on the pencil icon next to the sponsors name.
+
+If you need to add another sponsor click on the green plus icon next to the last empty Sponsor field. Add a short 1-2 sentence description of the sponsor in the Description field. Use the sponsor's name in the Name field and upload a transparent .png for the sponsor's logo.
+
+Note: (Luke please add rule about when we need two distinct sponsor terms for the homepage and the campaign template.)
+
+![image](https://cloud.githubusercontent.com/assets/6330971/11756141/def27976-a025-11e5-8d65-6927aee98ebb.png)
 
 Note: only administrators, site admins, and global admins have access to edit the homepage.
