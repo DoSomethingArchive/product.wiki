@@ -65,6 +65,8 @@ Also note that if you'd like to access this information, make a request of the d
     - Copy here will override the default progress copy in the hot module. Note: The default copy changes as progress increases. Override copy is static. If you create override copy, you’ll need to either delete the copy or change it yourself for this text to update.
     - The copy this overrides are the various "progress copy" values found under the Goals and Hot Module Group of the [Do Something Campaign Config](https://www.dosomething.org/admin/config/dosomething/dosomething_campaign).
 
+![image](https://cloud.githubusercontent.com/assets/6330971/11750552/eae6132e-a001-11e5-85ff-fdc1c82e527d.png)
+
 ### Third Party Opt-Ins
 
 These fields are read only on this form. As a campaign lead, you should simply use this field to verify that your campaign is properly connected to MailChimp and Mobile Commons if we want to provide the user with specific experiences via email/SMS.
