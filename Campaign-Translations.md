@@ -5,6 +5,8 @@ Our campaigns have the ability to exist in four languages:
 - Brazilian Portuguese - In Brazilian Portuguese with Brazilian-centric content.
 - Mexican Spanish - In Mexican Spanish with Mexican-centric content.
 
+The translate tab can be used to translate campaign specific content that lives on the node (i.e.Problem Fact, Stuff You Need, Report Back Noun, etc.). All other content on the campaign template that isn't pulled from the fields within the content type are translated via [POEditor](https://poeditor.com) (i.e. The Problem, STEP TWO: PLAN IT, etc.).
+
 The translate tab is the source of truth for which translations of a campaign exist and are published. Note: even if a translation of a node is published, if the node itself is unpublished non-admin users will get 404'd.
 
 ###Adding a translation
@@ -45,4 +47,12 @@ Note: not all roles have the permission to perform this action.
 
 ###Deleting a translation
 
-All other content on the campaign template that isn't pulled from the fields within the content type are translated via [POEditor](https://poeditor.com) (i.e. The Problem, STEP TWO: PLAN IT, etc.).
+In order to delete a translation go to the edit view of a translation, scroll all the way to the bottom and click on the Delete Translation button.
+
+![image](https://cloud.githubusercontent.com/assets/6330971/11751919/ae4f6a10-a00a-11e5-93ff-7efea0449ec8.png)
+
+You'll then be asked to confirm your decision to delete the translation. If you are sure you want to delete, click the Delete button.
+
+![image](https://cloud.githubusercontent.com/assets/6330971/11751935/c939cbf4-a00a-11e5-9e80-f786a7e482a9.png)
+
+Since this action cannot be undone, only delete a translation if you are absolutely sure you want to. If you don't want users to view a translation at this time, you can always just unpublish it.
