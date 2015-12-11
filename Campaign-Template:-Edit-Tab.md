@@ -110,7 +110,7 @@ The “Plan it” section provides a list of all the prep a member needs to do b
 
 Not all of these apply to every campaign, but at least TWO of the categories MUST be filled in in order to complete this section. A good rule of thumb is that all the content in this section should be as specific to the campaign as possible. For any drive campaign, marketing is essential. However, for a prom dress drive, suggest that members advertise at local dress shops.
 
-**Stuff you Need** 
+#### Stuff you Need
 There should be no more than five bullets in this section. For scenarios when a user needs a number of materials to create something ([Bubble Breaks](https://beta.dosomething.org/campaigns/bubble-breaks) is a good example) create an action guide. In order to have the items listed to appear as a bulleted list in the user view, please follow these instructions: 
 * Put "* " in front of the word. For example, “* paper" [enter]* crayons[enter]* smiles[enter]” 
 * Capitalize the first letter of the first word in the list. For example, “* Paper” not “* paper” 
@@ -164,7 +164,7 @@ The during copy explains the statement made in the during header. This describes
 (Ex. "Set up a collection box outside the store. Tell people about your drive before they walk in - see the food pile up when they walk out."; "Head to the senior center or retirement home and hand out condoms to seniors in need (get it). Don’t forget the instructions!")
 
 ##### During Tips
-Tips are to help members in either the During or After portion of the action. You can have up to 3 tips. Each tip's header should begin with an active verb. The first tip written always exists on desktop, but mobile users must click "View Tips" to open the tips section. Therefore, all vital information should be included in During Copy or another persistently visible section.  
+Tips are to help members in either the During or After portion of the action. You can have up to 3 tips. Each tip's header should begin with an active verb. Tip headers should be capitalized like titles (ex. Make Adjustments, Alternate Colors, Test it Out). The first tip written always appears when the campaign is viewed on desktop, but mobile users must click "View Tips" to open the tips section. Therefore, all vital information should be included in During Copy or another persistently visible section.  
 
 If you want to add another “Tip” click the “Add Another item” button. If you want to remove an item, click on the “Remove” button. 
  
@@ -188,8 +188,7 @@ must take after they take a picture. It should not be more than 135 characters.
 (Ex. Drop off the food you collected at your local food bank at the time you decided. Then pat yourself on the back like the boss you are.)
 
 ##### After Tips 
-Tips are to help members in either the During or After portion of the action. You can have up to 3
-tips. Each has a header, and copy and should use active verbs.  
+Tips are to help members in either the During or After portion of the action. You can have up to 3 tips. Each has a header, and copy and should use active verbs.  
 
 If you want to add another “Tip” click the “Add Another item” button. If you want to remove an item, click on the “Remove” button. 
 
@@ -230,7 +229,7 @@ This is where you note the size of a campaign's scholarship (if it has one) and 
 If there is a scholarship, enter the dollar amount here. Do not add a comma. If there is no scholarship, leave this field blank.
 
 ##### Official Rules
-Upload the file as a PDF.
+Upload the file as a PDF. Official rules are required if the campaign has a scholarship.
 
 ## Taxonomy and Discovery
 These fields are important to fill out for the purpose of the campaign finder, campaign collections, and sorting campaigns on the backend (to know how many have been published in each category, to review report backs by cause space, etc.).
@@ -239,19 +238,19 @@ These fields are important to fill out for the purpose of the campaign finder, c
 Using the dropdown menu, choose the cause which this campaign most prominently impacts.
 
 ##### Cause
-Check the box next to the Cause just chosen in the Primary Cause dropdown menu as well as any additional causes that may be impact by the campaign. (Is there a maximum?)
+Check the box next to the Cause just chosen in the Primary Cause dropdown menu as well as any additional causes that may be impacted by the campaign. 1-2 causes is best.
 
 ##### Primary Action Type
 Using the dropdown menu, choose the type which most accurately describes the action.
 
 ##### Action Type
-Check the box next to the Action Type just chosen in the Primary Action Type dropdown menu as well as any additional Action Types that describe the action. (Is there a maximum?)
+Check the box next to the Action Type just chosen in the Primary Action Type dropdown menu as well as any additional Action Types that describe the action. 1-2 action types is best.
 
 ##### Issue
-Type the issue that this campaign addresses. This will be used in site search and will populate the hyperlinked title to the modal housing Additional Facts in the Know It section, "Learn more about "x" issue." The issue should not be capitalized, and if possible, choose an existing issue by slowly typing and waiting for the field to show a dropdown menu of options.
+Type the issue that this campaign addresses. This will be used in site search and will populate the hyperlinked title to the modal housing Additional Facts in the Know It section, "Learn more about "x" issue." The issue should not be capitalized, and if possible, choose an existing issue by typing slowly and waiting for the field to show a dropdown menu of options.
 
 ##### Tags
-Include any key words or phrases we want to associate for both external and internal search. i.e. Music, Hospital, Children, Kids for the campaign "Put on a concert in a Children's Hospital". Also could include celebrity tied to the campaign like Miley Cyrus. If possible, choose an existing tag by slowly typing and waiting for the field to show a dropdown menu of options.
+Include any key words or phrases we want to associate for both external and internal search. i.e. Music, Hospital, Children, Kids for the campaign "Put on a concert in a children's hospital". Also could include celebrity tied to the campaign like Miley Cyrus. If possible, choose an existing tag by slowly typing and waiting for the field to show a dropdown menu of options.
 
 ##### Active Hours
 Check the box next to the number of hours it will take to complete the campaign.
@@ -267,7 +266,7 @@ If the partner has worked on campaign with us before, start slowly typing their 
  
 **Partners Page**
 ###### Name
-Add the partner's logo here. Make sure all accents and capitalizations are correct.
+Add the partner's name here. Make sure all accents and capitalizations are correct.
 
 ###### Partner Logo
 Upload a transparent logo file here.
@@ -276,7 +275,7 @@ Upload a transparent logo file here.
 A campaign with a partner will read "In partnership with "x partner" in the bottom left corner of the campaign template and hyperlink to the partner's website. Add the URL that the partner would like the campaign page to link to.
 
 ###### Info
-Text in this field will create a third hyperlinked bullet in the KNOW IT section of the campaign's active state, titled "Why We <3 'x partner'". Work with the biz dev team, the sponsor, and the content editor to write this section. This section is only to be filled out for corporate partners.
+Text in this field will create a third hyperlinked bullet in the KNOW IT section of the campaign's active state, titled "Why We <3 'x partner'". Work with the biz dev team, the sponsor, and the content editor to write this section. This section is only to be filled out for paying corporate partners.
 
 ## Creator Info
 This section is used when a campaign is member created (Member Created Campaign: MCC). 
@@ -289,7 +288,7 @@ Write a short bio of the member, limited to 250 characters.
 
 (Ex. Kyra is 17 years old and lives in Middlesex, New Jersey. Inspired by learning about the effects of war on soldiers, Kyra wanted to take action. She's been involved with DoSomething for years and is super excited to have created a campaign of her own!)
 
-Where do you a put a photo of a MCC member?
+Ask the creative team to add a photo of a member who created a campaign by going to their user profile and the Edit Info tab.
 
 ## Additional Info
 This section should only be filled out if a campaign is active and you want to include timely or specific content for signed up members in their email digest.
