@@ -24,6 +24,11 @@ The campaigns template has the following tabs for admins. If you don't see one o
 * Edit is the form site editors fill out to create a campaign. Nearly all of the changes you'd like to make to a campaign can be made from this form.
 * [Documentation on the Edit Tab](https://github.com/DoSomething/product/wiki/Campaign-Template:-Edit-Tab)
 
+### Translate
+
+* The translate tab is the source of truth for which translations of a campaign exist and are published.
+* Documentation on the Translate Tab
+
 ### Revisions
 
 * This tab stores all previous revisions that have been made to a campaign. Here you can track who made a change when and also compare from one revision to another.
