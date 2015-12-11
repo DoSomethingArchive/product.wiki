@@ -12,7 +12,7 @@ Product design  (julie)
 Hot Module + Win Module (nami)  
 [Custom Settings](https://github.com/DoSomething/product/wiki/Campaign-Template:-Custom-Settings)  
 Reportbacks  (fantini)  
-Translations  (fantini)  
+[Translations](https://github.com/DoSomething/product/wiki/Campaign-Translations)  
 Runs  (nami)  
 Closed state  (nami)  
 
