@@ -10,7 +10,7 @@ Product design  (julie)
 [Creation + Template Overview](https://github.com/DoSomething/product/wiki/Campaign-Template-Overview) (nami)  
 [Edit a Campaign](https://github.com/DoSomething/product/wiki/Campaign-Template:-Edit-Tab) (nami)  
 Hot Module + Win Module (nami)  
-[Custom Settings](https://github.com/DoSomething/product/wiki/Campaign-Template:-Custom-Settings) 
+[Custom Settings](https://github.com/DoSomething/product/wiki/Campaign-Template:-Custom-Settings)   
 Action Guides 
 Reportbacks  (fantini)  
 [Translations](https://github.com/DoSomething/product/wiki/Campaign-Translations)  
