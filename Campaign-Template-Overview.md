@@ -7,6 +7,8 @@ For our members our regular campaigns have two main states:
 - pitch page (user sees this page if she is not signed up for the campaign; includes info to convince user to sign up for the campaign)
 - action page (user sees this page once she is signed up for the campaign; it includes all the necessary information for completing the action, including a form for the user to report back on her action)
 
+To help determine if you should create a campaign, iterate on a campaign, close a campaign, or archive a campaign, please refer to this [new campaign node ruleset](https://docs.google.com/a/dosomething.org/document/d/1MgRyabN7rV1ARMPfdHcY1MZY4B-MH1FD0vVqv8e59dE/edit?usp=sharing).
+
 In order to create a campaign, go to https://www.dosomething.org/node/add/campaign or hover over and click content->add content->campaign on the admin tool bar.
 
 ![image](https://cloud.githubusercontent.com/assets/6330971/7705948/79cbd144-fe15-11e4-9b32-11317d145e8f.png)
