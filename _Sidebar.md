@@ -1,5 +1,5 @@
 ##Design Process
-[Process overview](https://github.com/DoSomething/product/wiki/Process-Overview) 
+[Process overview](https://github.com/DoSomething/product/wiki/Process-Overview)  
 Design Brief Template  
 RACI Matrix Template  
 FFA Template  
