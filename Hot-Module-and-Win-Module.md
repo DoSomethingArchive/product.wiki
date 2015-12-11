@@ -1,12 +1,21 @@
 ## Calculating the Goal
 
-Goals are calculated using the [Impact Calculator](https://docs.google.com/spreadsheets/d/1f8R4kb9GNM1jnSqZyazO9tDEJE-5hwQstTHOX3SaNC8/edit#gid=201543328) and the [Hot Module Goals](https://docs.google.com/spreadsheets/d/1QB9osXRqwp19dEIhqg0z0wIVrvZ4wlsCYzeZcCaRtdQ/edit#gid=40) tab of the Staff Pick + Event Calendar spreadsheet. Before calculating your goal, and if your campaign has reportbacks, make sure all reportbacks have been reviewed for the campaign.
+Goals are calculated using the [Impact Calculator](https://docs.google.com/spreadsheets/d/1f8R4kb9GNM1jnSqZyazO9tDEJE-5hwQstTHOX3SaNC8/edit#gid=201543328) and the [Hot Module Goals](https://docs.google.com/spreadsheets/d/1QB9osXRqwp19dEIhqg0z0wIVrvZ4wlsCYzeZcCaRtdQ/edit#gid=40) tab of the Staff Pick + Event Calendar spreadsheet. If your campaign has reportbacks, make sure all reportbacks have been reviewed for the campaign before calculating the goal.
 
-* Start by filling out the columns in the [Hot Module Goals](https://docs.google.com/spreadsheets/d/1QB9osXRqwp19dEIhqg0z0wIVrvZ4wlsCYzeZcCaRtdQ/edit#gid=40) tab of the Staff Pick + Event Calendar spreadsheet, using this key:
-* Column A:
-* Column B:
-* Column B:
-* Column B:
+* Start by filling out the columns in the [Hot Module Goals](https://docs.google.com/spreadsheets/d/1QB9osXRqwp19dEIhqg0z0wIVrvZ4wlsCYzeZcCaRtdQ/edit#gid=40) tab of the Staff Pick + Event Calendar spreadsheet, using this key and in the following order:
+
+* Column A: Campaign Name. Self explanatory. :) 
+* Column B: This is the node ID for the campaign. The node ID is the number between /node/ and /edit/ in the campaign URL when you are looking at a campaign's edit tab.
+* Column C: This is the total amount of impact approved thus far. If you have reviewed reportbacks for this campaign less than an hour ago, wait an hour before checking the total impact under Custom Settings >> Goal Settings >> total approved quantity.
+* Column E: Put the name of the campaign QB.
+* Column H: Put in the reportback rate for the campaign. 3% is fair for most campaigns.
+* Column I: This is the average number of items/reportback. (On average, how many jeans will members report back? How many flyers will they post? How many grandparents will they wire?) This can be calculated by using the following SQL query, pulling the results into a CSV, removing all flagged reportbacks and duplicates, and finding the average of the impact. If the average seems high, feel free to recalculate the impact without the largest 5-10 reportbacks.
+* Column J: Is the campaign getting an SMS broadcast? Is it targeted, biweekly, or monthly?
+* Column K:
+* Column L:
+* Column M:
+* Column N:
+* Column G:
 
 ## Setting Up the Hot Module
 
