@@ -1,4 +1,4 @@
-##Product Design Process
+##Design Process
 Process overview  
 Design Brief Template  
 RACI Matrix Template  
