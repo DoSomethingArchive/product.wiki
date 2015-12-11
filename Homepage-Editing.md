@@ -17,17 +17,17 @@ Just like all nodes, editing one translation will not impact any of the other tr
 
 ![image](https://cloud.githubusercontent.com/assets/6330971/11755401/275fdc9a-a020-11e5-97f1-84c07f89ae01.png)
 
-**Title**
+####Title
 
 Content in the title field appears above the finder on the desktop version of the homepage.
 
 Using [site:member-count] will display the current member count with all numbers displayed (i.e. 4,674,214).
 
-*Subtitle*
+####Subtitle
 
 Content in the subtitle field appears above the finder on the mobile version of the homepage.
 
-*Campaigns*
+####Campaigns
 
 Reference the campaigns you would like to appear on the homepage upon initial load. The first campaign listed will be featured as the most prominent tile on the page.
 
@@ -35,7 +35,7 @@ Again, you can reference a different set of campaigns across various translation
 
 Note: any time you change the campaigns, double check that you have listed out _exactly_ 9 campaigns. Any more or less will break the intended design of the page.
 
-*Sponsors*
+####Sponsors
 
 
 Note: only administrators, site admins, and global admins have access to edit the homepage.
