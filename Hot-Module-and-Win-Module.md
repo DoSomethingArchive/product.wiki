@@ -35,7 +35,7 @@ Note that reportback quantities approved after the campaign goes hot will build 
 The hot module will turn on if:
 
 * The current date is between the high season start and end date set on the campaign's edit tab.
-* The "Enable hot module" checkbox under Custom Settings >> Goals Settings is checked. At any time, the hot module can be turned off by unchecking this box.
+* The "Enable hot module" checkbox under Custom Settings >> Goals Settings is checked. At any time, the hot or win module can be turned off by unchecking this box.
 
 ![](https://cloud.githubusercontent.com/assets/12396076/11754277/2da7fb3a-a018-11e5-8eb6-712476414647.png)
 
