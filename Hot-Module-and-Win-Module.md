@@ -4,7 +4,7 @@ Goals are calculated using the [Impact Calculator](https://docs.google.com/sprea
 
 * Start by filling out the columns in the [Hot Module Goals](https://docs.google.com/spreadsheets/d/1QB9osXRqwp19dEIhqg0z0wIVrvZ4wlsCYzeZcCaRtdQ/edit#gid=40) tab of the Staff Pick + Event Calendar spreadsheet, using this key and in the following order:
 
-* Column A: Campaign Name. Self explanatory. :)
+* Column A: Campaign Name. Self explanatory.
 * Column B: This is the node ID for the campaign. The node ID is the number between /node/ and /edit/ in the campaign URL when you are looking at a campaign's edit tab.
 * Column C: This is the total amount of impact approved thus far. If you have reviewed reportbacks for this campaign less than an hour ago, wait an hour before checking the total impact under Custom Settings >> Goal Settings >> total approved quantity.
 * Column E: Put the name of the campaign QB.
