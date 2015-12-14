@@ -5,17 +5,17 @@ Goals are calculated using the [Impact Calculator](https://docs.google.com/sprea
 * Start by filling out the columns in the [Hot Module Goals](https://docs.google.com/spreadsheets/d/1QB9osXRqwp19dEIhqg0z0wIVrvZ4wlsCYzeZcCaRtdQ/edit#gid=40) tab of the Staff Pick + Event Calendar spreadsheet, using this key and in the following order:
 
 * **Column A:** Campaign Name. Self explanatory.
-* Column B: This is the node ID for the campaign. The node ID is the number between /node/ and /edit/ in the campaign URL when you are looking at a campaign's edit tab.
-* Column C: This is the total amount of impact approved thus far. If you have reviewed reportbacks for this campaign less than an hour ago, wait an hour before checking the total impact under Custom Settings >> Goal Settings >> total approved quantity.
-* Column E: Put the name of the campaign QB.
-* Column H: Put in the reportback rate for the campaign. 3% is fair for most campaigns.
-* Column I: This is the average number of items/reportback. (On average, how many jeans will members report back? How many flyers will they post? How many grandparents will they wire?) This can be calculated by using the following SQL query, pulling the results into a CSV, removing all flagged reportbacks and duplicates, and finding the average of the impact. If the average seems high, feel free to recalculate the impact without the largest 5-10 reportbacks.
-* Column J: Is the campaign getting an SMS broadcast? Is it targeted (ex. people who responded to the Charleston broadcast), biweekly, or monthly?
-* Column K: Ask the Digital Media Associate to fill in how many Facebook posts they can allocate toward the campaign.
-* Column L: Put in what kind of (if any) WeeklyDo email support the campaign will get.
+* **Column B:** This is the node ID for the campaign. The node ID is the number between /node/ and /edit/ in the campaign URL when you are looking at a campaign's edit tab.
+* **Column C:** This is the total amount of impact approved thus far. If you have reviewed reportbacks for this campaign less than an hour ago, wait an hour before checking the total impact under Custom Settings >> Goal Settings >> total approved quantity.
+* **Column E:** Put the name of the campaign QB.
+* **Column H:** Put in the reportback rate for the campaign. 3% is fair for most campaigns.
+* **Column I:** This is the average number of items/reportback. (On average, how many jeans will members report back? How many flyers will they post? How many grandparents will they wire?) This can be calculated by using the following SQL query, pulling the results into a CSV, removing all flagged reportbacks and duplicates, and finding the average of the impact. If the average seems high, feel free to recalculate the impact without the largest 5-10 reportbacks.
+* **Column J:** Is the campaign getting an SMS broadcast? Is it targeted (ex. people who responded to the Charleston broadcast), biweekly, or monthly?
+* **Column K:** Ask the Digital Media Associate to fill in how many Facebook posts they can allocate toward the campaign.
+* **Column L:** Put in what kind of (if any) WeeklyDo email support the campaign will get.
 * Column M: Does the campaign have a scholarship? Fill in this space with Yes or No.
-* Column N: Fill this data into the [Impact Calculator](https://docs.google.com/spreadsheets/d/1f8R4kb9GNM1jnSqZyazO9tDEJE-5hwQstTHOX3SaNC8/edit#gid=201543328). Calculate days running based on the duration of the campaign. "Confidence" can be any decimal between .01 and 1 -- a confidence of 1 means you are confident in the calculation of a goal based on the inputs. If this is a new campaign or one that seems difficult, feel free to reduce your confidence in the calculation (maybe between 60 and 90%) to allow for some wiggle room. Write the calculated goal into column N, and note the degree of confidence you used for your calculation.
-* Column G: Add the number in column N to the number in column C and round up or down to nearest ten. (ex. It would be really weird to have a goal of 287 flyers posted, and 290 is very close to 300, so I would just say 300 as the goal.)
+* **Column N:** Fill this data into the [Impact Calculator](https://docs.google.com/spreadsheets/d/1f8R4kb9GNM1jnSqZyazO9tDEJE-5hwQstTHOX3SaNC8/edit#gid=201543328). Calculate days running based on the duration of the campaign. "Confidence" can be any decimal between .01 and 1 -- a confidence of 1 means you are confident in the calculation of a goal based on the inputs. If this is a new campaign or one that seems difficult, feel free to reduce your confidence in the calculation (maybe between 60 and 90%) to allow for some wiggle room. Write the calculated goal into column N, and note the degree of confidence you used for your calculation.
+* **Column G:** Add the number in column N to the number in column C and round up or down to nearest ten. (ex. It would be really weird to have a goal of 287 flyers posted, and 290 is very close to 300, so I would just say 300 as the goal.)
 
 ## Setting Up the Hot Module
 
