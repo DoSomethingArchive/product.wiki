@@ -4,7 +4,7 @@
 
 ### How to Create a New Fact 
 
-Any fact on our site must be pulled from a primary source. A primary source is the first place a fact or statistic is reported. For example, [this](http://www.coalitionforthehomeless.org/the-catastrophe-of-homelessness/facts-about-homelessness/) is not a primary source, but it references the "NYC Department of Homeless Services and Human Resources Administration and NYCStat Shelter Census Reports" which _is_ a primary source. To list this as a source, one would need to find the correct year's report.
+Any fact on our site must be pulled from a primary source. A primary source is the first place a fact or statistic is reported. For example, [this](http://www.coalitionforthehomeless.org/the-catastrophe-of-homelessness/facts-about-homelessness/) is not a primary source, but it references the "NYC Department of Homeless Services and Human Resources Administration and NYCStat Shelter Census Reports" which _is_ a primary source. To list this as a source, one would need to find the correct year's report. Another example might be finding in a New York Times article that the rate of recidivism has decreased. The New York Times cannot be counted as a source, but the study they cite could be. Once you find a primary source, take the following steps to add and cite the source correctly:
 
 * **1.** Content >> Add Content >> Fact
 
