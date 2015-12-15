@@ -8,7 +8,7 @@
 
 ![](https://cloud.githubusercontent.com/assets/6331017/7707390/8288cb40-fe1d-11e4-9362-1c3062ca00a0.png)
 
-* **2.** Type the Fact, Type in Source 
+* **2.** Type the Fact, Type in Source using the [Citation Style Guide](https://docs.google.com/document/d/1PtEqReKXU4s3tcXl-CaVvThQSEQcsx7j26k0OwqlCDE/edit)
 
 ![](https://cloud.githubusercontent.com/assets/6331017/7707389/82838c48-fe1d-11e4-9506-44c4c579feab.png)
 
