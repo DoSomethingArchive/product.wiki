@@ -32,7 +32,7 @@ Edit  (Julie)
 
 ##Facts + Fact Pages (julie)
 Product Design  (julie)  
-Add a fact  (nami)  
+[Add a Fact](https://github.com/DoSomething/product/wiki/Facts-and--Fact-Pages)
 Fact pages  (julie)  
 Fact Translations  (julie)  
 
