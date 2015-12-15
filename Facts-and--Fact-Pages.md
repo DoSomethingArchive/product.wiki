@@ -2,9 +2,10 @@
 
 @aaron had a fantastic idea - let's upload distinct facts to the site, so that if something is wrong or if we quote someone who has a scandal, we can easily edit or delete the fact and/or source across the site. For this reason, we upload each distinct fact into the **fact database** and then reference said facts in campaigns and on fact pages.
 
-### How to create a new fact 
+### How to Create a New Fact 
 
-Any fact on our site must be pulled from a primary source. A primary source is the first place a fact or statistic is reported. For example, [this](http://www.globalissues.org/article/26/poverty-facts-and-stats) is not a primary  
+Any fact on our site must be pulled from a primary source. A primary source is the first place a fact or statistic is reported. For example, [this](http://www.coalitionforthehomeless.org/the-catastrophe-of-homelessness/facts-about-homelessness/) is not a primary source, but it references the "NYC Department of Homeless Services and Human Resources Administration and NYCStat Shelter Census Reports" which _is_ a primary source. To list this as a source, one would need to find the correct year's report.
+
 * **1.** Content >> Add Content >> Fact
 
 ![](https://cloud.githubusercontent.com/assets/6331017/7707390/8288cb40-fe1d-11e4-9362-1c3062ca00a0.png)
@@ -19,7 +20,7 @@ Any fact on our site must be pulled from a primary source. A primary source is t
 
 You can reference facts on either a campaign page and/or a fact page by searching and selecting the fact. 
 
-**Referencing Facts on a campaign page:**
+**Referencing Facts on a Campaign Page:**
 
  * **1.** Know it >> Fact >> start typing fact
 ![](https://cloud.githubusercontent.com/assets/6331017/7707510/286a13ca-fe1e-11e4-8dcc-6fd6d31696d8.png)
