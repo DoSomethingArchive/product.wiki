@@ -4,6 +4,7 @@
 
 ### How to create a new fact 
 
+Any fact on our site must be pulled from a primary source. A primary source is the first place a fact or statistic is reported. For example, [this](http://www.globalissues.org/article/26/poverty-facts-and-stats) is not a primary  
 * **1.** Content >> Add Content >> Fact
 
 ![](https://cloud.githubusercontent.com/assets/6331017/7707390/8288cb40-fe1d-11e4-9362-1c3062ca00a0.png)
