@@ -9,7 +9,7 @@ Github issue Template
 Product design  (julie)  
 [Creation + Template Overview](https://github.com/DoSomething/product/wiki/Campaign-Template-Overview)  
 [Edit a Campaign](https://github.com/DoSomething/product/wiki/Campaign-Template:-Edit-Tab)  
-Hot Module + Win Module (nami)  
+[Hot + Win Module](https://github.com/DoSomething/product/wiki/Hot-Module-and-Win-Module)  
 [Custom Settings](https://github.com/DoSomething/product/wiki/Campaign-Template:-Custom-Settings)     
 Action Guides   
 Reportbacks  (fantini)  
