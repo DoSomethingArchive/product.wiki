@@ -20,7 +20,7 @@ Closed state  (nami)
 ##Homepage
 [Finder Design](https://github.com/DoSomething/product/wiki/Finder-Design)        
 [Homepage Editing](https://github.com/DoSomething/product/wiki/Homepage-Editing)  
-Header/Footer  (julie)  
+[Header/Footer](https://github.com/DoSomething/product/wiki/Header-Footer-edit)  
 
 ##Search
 Product Design (julie)  
