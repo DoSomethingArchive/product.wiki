@@ -33,8 +33,8 @@ Overview (fantini)
 
 ##Facts + Fact Pages (julie)
 Product Design  (julie)  
-[Add a Fact](https://github.com/DoSomething/product/wiki/Facts-and--Fact-Pages)
-Fact pages  (julie)  
+[Add a Fact](https://github.com/DoSomething/product/wiki/Facts-and--Fact-Pages)  
+[Fact pages](https://sites.google.com/a/dosomething.org/brand-center/platform/fact-page-11-facts)  
 Fact Translations  (julie)  
 
 ##Global
