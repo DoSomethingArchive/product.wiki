@@ -28,7 +28,7 @@ Closed state  (nami)
 Overview (fantini)  
  
 ##Static Content  
-[Static Content Design](https://github.com/DoSomething/product/wiki/Static-Content-Design)    
+[Static Design](https://github.com/DoSomething/product/wiki/Static-Content-Design)    
 [Edit](https://sites.google.com/a/dosomething.org/brand-center/platform/static-content)  
 
 ##Facts + Fact Pages
