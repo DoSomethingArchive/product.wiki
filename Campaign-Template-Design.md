@@ -1,1 +1,1 @@
-[Refer to the Archived Product Wiki for all Product Documentation, Wireframes, and Mocks](https://sites.google.com/a/dosomething.org/dosomethinguxwiki/product-archive/campaign-template)
+Refer to the [Archived Product Wiki Page](https://sites.google.com/a/dosomething.org/dosomethinguxwiki/product-archive/campaign-template) for all Product Documentation, Wireframes, and Mocks
