@@ -37,5 +37,4 @@ Overview (fantini)
 [Fact pages](https://sites.google.com/a/dosomething.org/brand-center/platform/fact-page-11-facts)  
 
 ##Global
-Product Design  (julie)  
-I dunno what else just yet...  
+[Design Strategy](https://github.com/DoSomething/product/wiki/Global-Design-Strategy)  
