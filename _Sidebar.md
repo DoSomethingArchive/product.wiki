@@ -28,14 +28,13 @@ Closed state  (nami)
 Overview (fantini)  
  
 ##Static Content  
-[Static Content Design](https://github.com/DoSomething/product/wiki/Static-Content-Design)  
+[Static Content Design](https://github.com/DoSomething/product/wiki/Static-Content-Design)    
 [Edit](https://sites.google.com/a/dosomething.org/brand-center/platform/static-content)  
 
-##Facts + Fact Pages (julie)
-Product Design  (julie)  
+##Facts + Fact Pages
+[Product Design](https://github.com/DoSomething/product/wiki/Fact-Page-Design)  
 [Add a Fact](https://github.com/DoSomething/product/wiki/Facts-and--Fact-Pages)  
 [Fact pages](https://sites.google.com/a/dosomething.org/brand-center/platform/fact-page-11-facts)  
-Fact Translations  (julie)  
 
 ##Global
 Product Design  (julie)  
