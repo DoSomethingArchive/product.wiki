@@ -24,7 +24,7 @@ Closed state  (nami)
 [Header/Footer](https://github.com/DoSomething/product/wiki/Header-Footer-edit)  
 
 ##Search
-Product Design (julie)  
+[Search Design](https://github.com/DoSomething/product/wiki/Search-Design)  
 Overview (fantini)  
  
 ##Static Content  
