@@ -4,13 +4,15 @@
 # [Product Title] Brief
 
 ## 1. Design Brief
-Here’s a two or three sentence description of the product + it’s purpose.
+* Here’s a two or three sentence description of the product + it’s purpose.
 
 
-### Primary KPI   Two lines about the Primary KPI Hypothesis
+### Primary KPI  
+* Two lines about the Primary KPI Hypothesis
 
 
-### Secondary KPI  Two lines about the Secondary KPI Hypothesis
+### Secondary KPI  
+* Two lines about the Secondary KPI Hypothesis
 
 ### Objectives & Goals
 * Design flow to enable members to...
