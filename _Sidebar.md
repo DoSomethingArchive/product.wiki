@@ -3,7 +3,7 @@
 [Design Brief Template](https://github.com/DoSomething/product/wiki/Design-Brief-Template)   
 [RACI Matrix Template](https://github.com/DoSomething/product/wiki/Raci-Matrix-Template) 
 [FFA Template](https://github.com/DoSomething/product/wiki/FFA-Template)   
-Github issue Template
+[Github issue Template](https://github.com/DoSomething/product/wiki/Github-Issue-Template)
   
 ##Campaigns 
 Product design  (julie)  
