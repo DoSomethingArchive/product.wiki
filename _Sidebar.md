@@ -29,7 +29,7 @@ Overview (fantini)
  
 ##Static Content  
 [Static Content Design](https://github.com/DoSomething/product/wiki/Static-Content-Design)  
-Edit  (Julie)  
+[Edit](https://sites.google.com/a/dosomething.org/brand-center/platform/static-content)  
 
 ##Facts + Fact Pages (julie)
 Product Design  (julie)  
