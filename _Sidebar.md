@@ -18,7 +18,7 @@ Runs  (nami)
 Closed state  (nami)  
 
 ##Homepage
-Product Design/finder (julie)      
+[Finder Design](https://github.com/DoSomething/product/wiki/Finder-Design0      
 [Homepage Editing](https://github.com/DoSomething/product/wiki/Homepage-Editing)  
 Header/Footer  (julie)  
 
