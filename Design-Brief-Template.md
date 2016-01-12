@@ -20,7 +20,7 @@
 * Change belief that....
 
 ### Scope
-4-5 bullet points about what is included, and what is not
+* 4-5 bullet points about what is included, and what is not
 
 ### Overall Style / Look / Flow
 * On brand or out of design library?
