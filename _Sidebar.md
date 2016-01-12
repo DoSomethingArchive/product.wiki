@@ -6,7 +6,7 @@
 [Github issue Template](https://github.com/DoSomething/product/wiki/Github-Issue-Template)
   
 ##Campaigns 
-[Product design](https://github.com/DoSomething/product/wiki/Campaign-Template-Design)
+[Campaigns Design](https://github.com/DoSomething/product/wiki/Campaign-Template-Design)  
 [Creation + Template Overview](https://github.com/DoSomething/product/wiki/Campaign-Template-Overview)  
 [Edit a Campaign](https://github.com/DoSomething/product/wiki/Campaign-Template:-Edit-Tab)  
 [Hot + Win Module](https://github.com/DoSomething/product/wiki/Hot-Module-and-Win-Module)  
