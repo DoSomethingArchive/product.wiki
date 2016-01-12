@@ -1,0 +1,1 @@
+Check out this [google doc for specific instructions](https://docs.google.com/document/d/1TW2LVN0cca5YEucNyZB7WBV5X3afzkWdTOr8CUPbKvo/edit#) for how to edit the header + footer in any translation.
