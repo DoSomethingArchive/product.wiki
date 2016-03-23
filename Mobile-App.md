@@ -1,16 +1,17 @@
-#### What Does the Campaign Response Map to in the App?
+## API 
 
-- `data[:index].cover_image.default.sizes.landscape.uri`: Campaign image
-- `data[:index].title`: Main title for campaign _(ex: Music March Out)_
-- `data[:index].tagline`: Call to action tagline _(ex: Run a musical walk out...)_
-- `data[:index].solutions.copy.raw`: Solution statement 1 _(ex: Showing your school board that...)_
-- `data[:index].solutions.support_copy.raw`: Solution statement 2 _(ex: Fight for music by taking up...)_
-- "When you're done, submit your photo...": This copy is static and used for every campaign. Not taken from web anywhere.
+### Campaign
 
-###### [Upload Reportback](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Reportback/Upload%20Reportback*.png)
-- `data[:index].reportback_info.noun`: reportback noun
-- `data[:index].reportback_info.verb`: reportback verb
-- The two above combine to describe what action the user has taken. "Number of :noun :verb" _(ex: Number of protesters attended.)_
+- `cover_image.default.sizes.landscape.uri`: Campaign image
+- `title`: Main title for campaign _(ex: Music March Out)_
+- `tagline`: Call to action tagline _(ex: Run a musical walk out...)_
+- `solutions.copy.raw`: Solution statement 1 _(ex: Showing your school board that...)_
+- `solutions.support_copy.raw`: Solution statement 2 _(ex: Fight for music by taking up...)_
+
+- `reportback_info.noun`
+- `reportback_info.verb`
+
+The "When you're done, submit your photo...": static copy displayed on the Campaign screen -- and used for every campaign. Not taken from web anywhere.
 
 
 Photos should infinite scroll. Android accomplishes this by querying for photos 20 at a time and when the scroll nears the end of the list of photos, it'll query for 20 more.
