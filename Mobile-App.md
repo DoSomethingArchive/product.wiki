@@ -1,16 +1,25 @@
+https://app.dosomething.org
+
+#### DoSomething Android
+* [Github](https://github.com/DoSomething/LetsDoThis-android)
+
+#### DoSomething iOS
+* [Github](https://github.com/DoSomething/LetsDoThis-iOS)
+* [App Store](https://itunes.apple.com/us/app/lets-do-this-find-volunteer/id998995766?ls=1&mt=8)
+
 ## API 
 
 ### Campaign properties
 
 - `cover_image.default.sizes.landscape.uri` - URL of Campaign Cover Image
 - `title`
-- `tagline` -- (*Call to Action* in Phoenix edit)
-- `solutions.copy.raw` -- 1st solution statement (*Solution Statement* in Phoenix edit form)
-- `solutions.support_copy.raw` -- 2nd solution statement (*Solution Support Statement* in Phoenix edit form)
+- `tagline` -- (*Call to Action* in Phoenix admin)
+- `solutions.copy.raw` -- 1st solution statement (*Solution Statement* in Phoenix admin)
+- `solutions.support_copy.raw` -- 2nd solution statement (*Solution Support Statement* in Phoenix admin)
 - `reportback_info.noun`
 - `reportback_info.verb`
 
-The "When you're done, submit your photo...": displayed on the Campaign screen is static text hardcoded in our app code and displayed on every campaign. Not taken from web anywhere.
+The *"When you're done, submit your photo..."* text displayed on the Campaign screen hardcoded in app code and displayed on every campaign. Not taken from web anywhere.
 
 ### Galleries
 
