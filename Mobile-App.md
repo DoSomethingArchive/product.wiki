@@ -1,20 +1,20 @@
 ## API 
 
-### Campaign
+### Campaign properties
 
-- `cover_image.default.sizes.landscape.uri`: Campaign image
-- `title`: Main title for campaign _(ex: Music March Out)_
-- `tagline`: Call to action tagline _(ex: Run a musical walk out...)_
-- `solutions.copy.raw`: Solution statement 1 _(ex: Showing your school board that...)_
-- `solutions.support_copy.raw`: Solution statement 2 _(ex: Fight for music by taking up...)_
-
+- `cover_image.default.sizes.landscape.uri` - URL of Campaign Cover Image
+- `title`
+- `tagline` -- (*Call to Action* in Phoenix edit)
+- `solutions.copy.raw` -- 1st solution statement (*Solution Statement* in Phoenix edit form)
+- `solutions.support_copy.raw` -- 2nd solution statement (*Solution Support Statement* in Phoenix edit form)
 - `reportback_info.noun`
 - `reportback_info.verb`
 
-The "When you're done, submit your photo...": static copy displayed on the Campaign screen -- and used for every campaign. Not taken from web anywhere.
+The "When you're done, submit your photo...": displayed on the Campaign screen is static text hardcoded in our app code and displayed on every campaign. Not taken from web anywhere.
 
+### Galleries
 
-Photos should infinite scroll. Android accomplishes this by querying for photos 20 at a time and when the scroll nears the end of the list of photos, it'll query for 20 more.
+Photos should infinite scroll. Android accomplishes this by querying for photos 20 at a time and when the scroll nears the end of the list of photos, it'll query for 20 more. iOS is currently hardcoded to display the [first 50 approved or promoted](https://github.com/DoSomething/LetsDoThis-iOS/wiki/DS-API#campaign).
 
 ## Push Notifications
 
