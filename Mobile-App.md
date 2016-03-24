@@ -58,13 +58,13 @@ For push notifications, we'll be using [Parse](https://parse.com/).
 
 Our Campaign screen is rendered as React Native Component, we're currently not tracking screen name down to user's activity status like we are Android.
 
-##### Profile
+#### Profile
 
 - `user-profile/self` 
 - `user-profile/:id` 
 - `settings` 
 
-##### Onboarding / Login
+#### Onboarding / Login
 
 - `onboarding-first` 
 - `onboarding-second` 
@@ -72,7 +72,7 @@ Our Campaign screen is rendered as React Native Component, we're currently not t
 - `user-login`
 - `user-register`
 
-##### Error
+#### Error
 - `epic-fail`
 
 ### Events
