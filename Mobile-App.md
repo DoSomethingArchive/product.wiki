@@ -79,21 +79,21 @@ Our Campaign screen is rendered as React Native Component, we're currently not t
 
 Events listed below will be formatted as `Category.Action.Label`. `Label` is optional.
 
-##### Account
+#### Account
 - `account.forgot password` 
 - `account.tap avatar button` 
 - `account.provide mobile number` 
 
-##### News
+#### News
 - `news.read.:news_id`
 - `news.share.:news_id`
 - `news.take action.:news_id` -- Android only
 
-##### Campaign
+#### Campaign
 - `campaign.submit signup.:campaign_id` 
 - `campaign.submit reportback.:campaign_id` 
 
-##### User Behavior
+#### User Behavior
 - `behavior.load more photos` - user loads more photos than the preset (Android only)
 - `behavior.share photo` 
 - `behavior.log out` 
