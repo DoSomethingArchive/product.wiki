@@ -38,70 +38,69 @@ For push notifications, we'll be using [Parse](https://parse.com/).
 
 ## Google Analytics
 
-#### Tracking ID
+### Screen Names
 
-See [here](https://github.com/DoSomething/ServerConfig/wiki/3.0-Mobile-app:-Let's-Do-This#google-analytics).
+#### News
+- `news`
 
-#### Screen Names
+#### Actions
+- `cause-list`
+- `taxonomy-term/:id`
 
-For tracking screen views, use the names below.
+####  Campaign 
 
-##### Main Feed - by Interest Group
+##### Android
+- `campaign/:id/completed`
+- `campaign/:id/proveit`
+- `campaign/:id/pitch`
+- `campaign/:id/reportbackform`
 
-- `taxonomy-term/:id` [\[ref\]](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Main%20Feed.png)
+##### iOS
+- `campaign/:id`
 
-##### Campaign detail - by different states
+Our Campaign screen is rendered as React Native Component, we're currently not tracking screen name down to user's activity status like we are Android.
 
-- `campaign/:id/completed` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Campaign%20Post-Reportback.png)]: View for a campaign the user has already submitted a reportback for
-- `campaign/:id/proveit` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Campaign%20Detail.png)]: View for a campaign the user has signed up for, but not reported back on
-- `campaign/:id/pitch` [\[ref\]](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Campaign%20Presignup.png): View for a campaign the user has NOT yet signed up for
-- `campaign/:id/reportbackform` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Reportback/Upload%20Reportback*.png)]: View for a campaign's reportback form screen in the reportback process
+##### Profile
 
-##### Reportback
-
-- `reportback-item/:id` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Solo%20Reportback.png)]
-
-##### Hub
-
-- `user-profile/self` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Hub/Hub*.png)]: User is viewing their own Hub screen
-- `user-profile/:id` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Hub/Public%20Hub*.png)]: User is viewing the Hub of a different user
-- `settings` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Settings/Settings.png)]: Settings screen
+- `user-profile/self` 
+- `user-profile/:id` 
+- `settings` 
 
 ##### Onboarding / Login
 
-- `onboarding-first` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Onboarding/Actions*.png)]
-- `onboarding-second` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Onboarding/Invites*.png)]
-- `user-connect` [[ref]()]
-- `user-login` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Onboarding/DS%20Sign%20In*.png)]
-- `user-register` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Onboarding/Account%20Creation*.png)]
+- `onboarding-first` 
+- `onboarding-second` 
+- `user-connect`
+- `user-login`
+- `user-register`
 
 ##### Error
-- `epic-fail` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/No%20Connection.png)]
+- `epic-fail`
 
 #### Events
 
-Events listed below will be formatted as `Category.Action.Label`. `Label` is optional so will sometimes be left blank.
+Events listed below will be formatted as `Category.Action.Label`. `Label` is optional.
 
-##### Account Actions
+##### Account
+- `account.forgot password` 
+- `account.tap avatar button` 
+- `account.provide mobile number` 
 
-- `account.forgot password` - clicks on forgot password
-- `account.tap avatar button` - user clicks on the avatar button on the register screen
-- `account.provide mobile number` - user provides mobile # on the register screen
+##### News
+- `news.read.:news_id`
+- `news.share.:news_id`
+- `news.take action.:news_id` -- Android only
 
-##### Campaign Actions
-
-- `campaign.submit signup.:campaign_id` - submits campaign sign up for campaign `:campaign_id`
-- `campaign.submit reportback.:campaign_id` - submits campaign reportback for campaign `:campaign_id`
+##### Campaign
+- `campaign.submit signup.:campaign_id` 
+- `campaign.submit reportback.:campaign_id` 
 
 ##### User Behavior
+- `behavior.load more photos` - user loads more photos than the preset (Android only)
+- `behavior.share photo` 
+- `behavior.log out` 
+- `behavior.tap on feedback form` 
+- `behavior.tap on ideas form`
+- `behavior.tap on privacy policy` 
+- `behavior.tap on review app button`
 
-- `behavior.load more photos` - user loads more photos than the preset (not implemented in iOS)
-- `behavior.expand campaign cell:campaign_id` - user expands campaign cell
-- `behavior.collapse campaign cell:campaign_id` - user collapses campaign cell (note that we're only tracking when the user deliberately taps on a campaign cell to collapse it, **not** when a user opens cell A, scrolls down, and opens cell B, *automatically* collapsing cell A.)
-- `behavior.share photo` - user shares photo
-- `behavior.log out` - user logs out
-- `behavior.tap on feedback form` - taps on feedback form
-- `behavior.tap on ideas form` - taps on the UGC ideas form
-- `behavior.tap on privacy policy` - taps on privacy policy
-- `behavior.tap on review app button` - taps on review app in app store button 
-- `behavior.tap on notif switch` - taps on notifications switch in Settings
