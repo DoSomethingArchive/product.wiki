@@ -1,11 +1,9 @@
 https://app.dosomething.org
 
-#### DoSomething Android
-* [Github](https://github.com/DoSomething/LetsDoThis-android)
-
-#### DoSomething iOS
-* [Github](https://github.com/DoSomething/LetsDoThis-iOS)
-* [App Store](https://itunes.apple.com/us/app/lets-do-this-find-volunteer/id998995766?ls=1&mt=8)
+|        | Download           | Source  |
+| ---        | ---           | ---  |
+Android | Google Play | [Github](https://github.com/DoSomething/LetsDoThis-android)
+iOS | [App Store](https://itunes.apple.com/us/app/lets-do-this-find-volunteer/id998995766?ls=1&mt=8) | [Github](https://github.com/DoSomething/LetsDoThis-iOS)
 
 ## API 
 
