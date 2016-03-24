@@ -75,7 +75,7 @@ Our Campaign screen is rendered as React Native Component, we're currently not t
 ##### Error
 - `epic-fail`
 
-#### Events
+### Events
 
 Events listed below will be formatted as `Category.Action.Label`. `Label` is optional.
 
