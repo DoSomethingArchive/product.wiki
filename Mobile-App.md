@@ -101,4 +101,4 @@ Events listed below will be formatted as `Category.Action.Label`. `Label` is opt
 - `behavior.tap on ideas form`
 - `behavior.tap on privacy policy` 
 - `behavior.tap on review app button`
-
+- `behavior.tap on terms of service` 
