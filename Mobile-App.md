@@ -2,7 +2,7 @@ https://app.dosomething.org
 
 |        | Download           | Source  |
 | ---        | ---           | ---  |
-Android | Google Play | [Github](https://github.com/DoSomething/LetsDoThis-android)
+Android | [Google Play](https://play.google.com/store/apps/details?id=org.dosomething.letsdothis) | [Github](https://github.com/DoSomething/LetsDoThis-android)
 iOS | [App Store](https://itunes.apple.com/us/app/lets-do-this-find-volunteer/id998995766?ls=1&mt=8) | [Github](https://github.com/DoSomething/LetsDoThis-iOS)
 
 ## API 
@@ -21,7 +21,11 @@ The *"When you're done, submit your photo..."* text displayed on the Campaign sc
 
 ### Galleries
 
-Photos should infinite scroll. Android accomplishes this by querying for photos 20 at a time and when the scroll nears the end of the list of photos, it'll query for 20 more. iOS is currently hardcoded to display the [first 50 approved or promoted](https://github.com/DoSomething/LetsDoThis-iOS/wiki/DS-API#campaign).
+Photos should infinite scroll.
+
+Android accomplishes this by querying for photos 20 at a time and when the scroll nears the end of the list of photos, it'll query for 20 more. It first queries for and displays photos that have the `promoted` status, then followed by photos with the `approved` status.
+
+iOS is currently hardcoded to display the [first 50 approved or promoted](https://github.com/DoSomething/LetsDoThis-iOS/wiki/DS-API#campaign).
 
 ## Push Notifications
 
@@ -40,8 +44,15 @@ For push notifications, we'll be using [Parse](https://parse.com/).
 
 #### News
 - `news`
+- `webview` (When viewing the full article -- Android only)
 
 #### Actions
+
+##### Android
+- `causes`
+- `causes/:cause_id`
+
+##### iOS
 - `cause-list`
 - `taxonomy-term/:id`
 
@@ -87,18 +98,17 @@ Events listed below will be formatted as `Category.Action.Label`. `Label` is opt
 #### News
 - `news.read.:news_id`
 - `news.share.:news_id`
-- `news.take action.:news_id` -- Android only
+- `news.take action.:news_id` (Android only)
 
 #### Campaign
 - `campaign.submit signup.:campaign_id` 
 - `campaign.submit reportback.:campaign_id` 
 
 #### User Behavior
-- `behavior.load more photos` - user loads more photos than the preset (Android only)
 - `behavior.share photo` 
 - `behavior.log out` 
 - `behavior.tap on feedback form` 
 - `behavior.tap on ideas form`
 - `behavior.tap on privacy policy` 
 - `behavior.tap on review app button`
-- `behavior.tap on terms of service` 
+- `behavior.tap on terms of service` (iOS only)
