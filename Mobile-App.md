@@ -112,3 +112,7 @@ Events listed below will be formatted as `Category.Action.Label`. `Label` is opt
 - `behavior.tap on privacy policy` 
 - `behavior.tap on review app button`
 - `behavior.tap on terms of service` (iOS only)
+
+## Secret Values
+
+Values for API keys and Facebook App secrets are documented in this private repo: https://github.com/DoSomething/ServerConfig/wiki/3.0-Mobile-app:-Let's-Do-This
