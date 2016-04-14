@@ -5,6 +5,12 @@ https://app.dosomething.org
 Android | [Google Play](https://play.google.com/store/apps/details?id=org.dosomething.letsdothis) | [Github](https://github.com/DoSomething/LetsDoThis-android) | `mobileapp_android`
 iOS | [App Store](https://itunes.apple.com/us/app/dosomething-take-action-on/id998995766?ls=1&mt=8) | [Github](https://github.com/DoSomething/LetsDoThis-iOS)  | `letsdothis_ios`
 
+
+## Actions
+
+All Actions map to terms in our Cause taxonomy vocabulary. For each Cause, we display 
+all active Campaigns (excluding SMS Games) tagged with the Cause (could be Primary or Secondary).
+
 ## API 
 
 ### Campaign properties
