@@ -72,6 +72,8 @@ For push notifications, we'll be using [Parse](https://parse.com/).
 
 ##### iOS
 - `campaign/:id`
+- `campaign/:id/action-guides`
+- `campaign/:id/attachment`
 
 Our Campaign screen is rendered as React Native Component, we're currently not tracking screen name down to user's activity status like we are Android.
 
