@@ -5,6 +5,9 @@ https://app.dosomething.org
 Android | [Google Play](https://play.google.com/store/apps/details?id=org.dosomething.letsdothis) | [Github](https://github.com/DoSomething/LetsDoThis-android) | `mobileapp_android`
 iOS | [App Store](https://itunes.apple.com/us/app/dosomething-take-action-on/id998995766?ls=1&mt=8) | [Github](https://github.com/DoSomething/LetsDoThis-iOS)  | `letsdothis_ios`
 
+## News
+
+News posts are managed via our [LDT News Wordpress site hosted on Pantheon](https://github.com/DoSomething/LetsDoThis-News/wiki).
 
 ## Actions
 
