@@ -1,3 +1,7 @@
+##Editor's Note
+
+The Hot Module and Win Module have been killed because they did not effectively increase report back rate or shares. For a full debrief review the [Failfest presentation](https://docs.google.com/presentation/d/13CeQY9-g0Vm7-S0UNrj_klDK_5WVma5401hAb0s0mw0/edit#slide=id.g1df791dcc_238).
+
 ## Calculating the Goal
 
 Goals are calculated using the [Impact Calculator](https://docs.google.com/spreadsheets/d/1f8R4kb9GNM1jnSqZyazO9tDEJE-5hwQstTHOX3SaNC8/edit#gid=201543328) and the [Hot Module Goals](https://docs.google.com/spreadsheets/d/1QB9osXRqwp19dEIhqg0z0wIVrvZ4wlsCYzeZcCaRtdQ/edit#gid=40) tab of the Staff Pick + Event Calendar spreadsheet. If your campaign has reportbacks, make sure all reportbacks have been reviewed for the campaign before calculating the goal.
