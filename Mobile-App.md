@@ -76,7 +76,7 @@ For push notifications, we'll be using [Parse](https://parse.com/).
 ##### iOS
 - `campaign/:id`
 - `campaign/:id/action-guides`
-- `campaign/:id/attachment`
+- `campaign/:id/attachment/:attachment_id`
 
 Our Campaign screen is rendered as React Native Component, we're currently not tracking screen name down to user's activity status like we are Android.
 
@@ -114,6 +114,7 @@ Events listed below will be formatted as `Category.Action.Label`. `Label` is opt
 #### Campaign
 - `campaign.submit signup.:campaign_id` 
 - `campaign.submit reportback.:campaign_id` 
+- `campaign.download.:campaign_id.:attachment_id` (iOS only)
 
 #### User Behavior
 - `behavior.share photo` 
