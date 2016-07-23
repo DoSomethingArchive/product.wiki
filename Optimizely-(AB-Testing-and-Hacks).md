@@ -15,7 +15,12 @@ A few important tenets to keep in mind about running tests:
 
 ## Testing + Results
 
-* 
+* Before you set up a test, figure out if you need help from a dev to write JavaScript to amend the page. For changing colors, content, sizes, and placements of page elements you are _typically_ fine to run the test with just the insight of the product team. Any additions of new elements, changes that require if/then statements, and/or  test that break the template (which should be _very_ rare) will require a dev, and should therefore be planned more in advance.
+* A test is only as good as how it is tracked. Make sure that the goals you track will allow you to compare the variations to the original (for example, if you are testing the performance of new elements on the page, how will you compare users' behavior to behavior on the original page?).
+* Run through this checklist when running a test:
+- []
+
+
 
 # Hacking
 
@@ -23,6 +28,7 @@ A few important tenets to keep in mind about running tests:
 * Document the hack that you made in a public Slack channel so that people know it was made and why they are seeing behavior different than what is written in the code.
 * Add a calendar reminder for yourself to turn off the hack when it is no longer needed.
 * Make sure that global URLs are considered when setting up the hack -- does the hack need to appear on translations of the campaign as well?
+* Typically, a hack will be something that we want 100% of traffic to see. Make sure to change the traffic allocation of the test to 100% on the variation vs. the original.
 
 # Documentation
 
