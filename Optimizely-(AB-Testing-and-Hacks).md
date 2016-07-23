@@ -13,14 +13,23 @@ A few important tenets to keep in mind about running tests:
 * Test variations should be distinct. (ex. Testing language like "DO IT" vs. "DO THIS" would be much less likely to show a difference than an experiment testing "SIGN UP" vs. "I'M IN", which are very distinct from each other.)
 * Test variations need a decent amount of traffic to achieve statistically significant results in a reasonable amount of time. The more variations of a test, the more time time is required to achieve a conclusive result. Try to run tests on pages (or sets of pages) that get high traffic and limit the number of test variations based on how much time you have to achieve a result. 
 
+
 ## Testing + Results
 
+* Tests and hacks must be set up within the [Phoenix Testing](https://app.optimizely.com/projects/2090121062/experiments) project in Optimizely. This is the only project enabled to run tests on production.
 * Before you set up a test, figure out if you need help from a dev to write JavaScript to amend the page. For changing colors, content, sizes, and placements of page elements you are _typically_ fine to run the test with just the insight of the product team. Any additions of new elements, changes that require if/then statements, and/or  test that break the template (which should be _very_ rare) will require a dev, and should therefore be planned more in advance.
 * A test is only as good as how it is tracked. Make sure that the goals you track will allow you to compare the variations to the original (for example, if you are testing the performance of new elements on the page, how will you compare users' behavior to behavior on the original page?).
 * Run through this checklist when running a test:
-- []
-
-
+- Name the test descriptively and accurately.
+- Implement changes on page or implement Javascript on page.
+- Rename variations appropriately, so that the results will be easy to read.
+- Include and exclude URLs that the test should run on.
+- Allocate traffic to the variations accordingly.
+- Set up goals for the test to measure results.
+- Start the experiment and after 5 minutes, check one URL that it should be running on and one URL that it shouldn't be to ensure that it's set up and turned on correctly.
+- Set a calendar reminder to make sure that you turn off the test when you need to.
+- Alert @memberfacing in Slack that you've started a test so that a) they will know why they are seeing something different on the page then they would normally and b) to report any changes in behavior they see resulting from the test (good or bad).
+- After a few hours, check the experiment results to ensure that the goals are being tracked correctly, ensuring they were set up correctly from a technical and methodological perspective.
 
 # Hacking
 
