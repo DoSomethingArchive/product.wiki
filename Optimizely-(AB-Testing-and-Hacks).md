@@ -26,7 +26,7 @@ A few important tenets to keep in mind about running tests:
 
 # Documentation
 
-Optimizely has extremely [robust documentation and forums](https://community.optimizely.com/?type=recent-threads) that can  be used to answer most all questions about the product. Be sure to Google Search using the terms that Optimizely uses to elicit results (ex. goals, new element, variation, etc.). 
+Optimizely has extremely [robust documentation and forums](https://community.optimizely.com/?type=recent-threads) to answer most all questions about the product. Be sure to Google Search using Optimizely specific terms uses to elicit relevant results (ex. goals, new element, variation, etc.). 
 
 # Quirks
 
