@@ -48,5 +48,5 @@ A few important tenets to keep in mind about running tests:
 * Document the hack that you made in a public Slack channel so that people know it was made and why they are seeing behavior different than what is written in the code.
 * Add a calendar reminder for yourself to turn off the hack when it is no longer needed.
 * Make sure that global URLs are considered when setting up the hack -- does the hack need to appear on translations of the campaign as well?
-* Typically, a hack will be something that we want 100% of traffic to see. Make sure to change the traffic allocation of the test to 100% on the variation vs. the original.
+* Typically, a hack will be something that we want 100% of traffic to see. Make sure to change the traffic allocation of the test to 100% on the variation vs. the original when setting up a hack.
 
