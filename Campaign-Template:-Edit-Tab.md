@@ -21,24 +21,24 @@ You must select one of these two options, as the active template will change dep
 * **SMS Game** This is the category for SMS experiences like The Bully Text and Science Sleuth.
 
 #### Campaign Status
-You must select one of these two options, as it will change if the campaign is displayed to users as open or closed. (Closing campaigns will be discussed in another section. - link this)
+This state of this field (Active or Closed) is determined by the dates set on the run associated with the campaign. If the end date of the run is before the current date, the campaign will appear in the closed state. If the end date of a run is in the future or not set, the campaign will appear in the active state. Refer to runs here and closing campaigns here.
 
 #### Proof of Impact 
-Copy and paste the link for the campaign's impact sheet in this field. Make sure that the document is at least viewable by everyone at DoSomething.org.
+Copy and paste the link for the campaign's impact sheet in this field. Make sure that the document is at least viewable by everyone at DoSomething.org, if not editable.
 
 #### Cover Image
 This is uploaded by the creative team. If a photo is uploaded to the site but not associated with your campaign, start typing the image's name and you will be provided with a menu of options to select from. This image appears anywhere the campaign is referenced - the homepage, the campaign finder, the "Explore Campaigns" page (dosomething.org/campaigns), campaign collections, and the email digest.
 
 ## Pitch Page Additional Info
-**Both** of the following field must be filled out for each campaign. They provide a user more context, explicitly call out the value add of signing up, increase conversion, and help optimize pitch pages for search engines (Search engines can only crawl content before a log in form.). If only one field is filled out, none of the pitch page content (problem, solution, what you get, secondary call to action) will appear on the pitch page and the campaign will suffer.
+**Both** of the following fields must be filled out for each campaign. They provide a user more context, explicitly call out the value add of signing up, increase conversion, and help optimize pitch pages for search engines (Search engines can only crawl content before a log in form, so by filling the fields out, you create more content for the search engines to crawl). If only one field is filled out, none of the pitch page content (problem, solution, what you get, secondary call to action) will appear on the pitch page and the campaign's conversion rate will suffer.
 
 #### What You Get
 Follow this suggested template: "Sign up for facts on _______ [issue] and tips on _______ [action]. You’ll also receive [anything the user physically gets like a banner or a sign template]. Plus, you’ll enter for the chance to win _________ [incentive]." 
    
-(Ex. Sign up for facts on youth homelessness and instructions and stencils for two simple birthday cards. You'll also receive instructions on how to mail your cards. Plus, you’ll enter for the chance to win a $10,000 scholarship!)
+(Ex. Sign up for facts on youth homelessness and instructions and stencils for two simple birthday cards. You'll also receive instructions on how to mail your cards. Plus, you’ll enter for the chance to win a $3,000 scholarship!)
 
 #### Secondary Call to Action
-Essentially, rewrite a shorter version of the CTA. If possible, include key phrases for SEO. This will be displayed with another "Sign Up" button at the bottom of the pitch page. The secondary call to action is also used when a "beta" arrives at the campaign via an "alpha's" shared reportback.
+Essentially, rewrite a shorter version of the CTA. If possible, include key phrases for SEO. This will be displayed with another "Sign Up" button at the bottom of the pitch page. The secondary call to action is also used when a "beta" arrives at the campaign via an "alpha's" shared reportback permalink.
    
 (Ex. Send a birthday card.) 
 
@@ -46,7 +46,6 @@ Essentially, rewrite a shorter version of the CTA. If possible, include key phra
 Each of these fields is optional. Only fill each out if it's needed. Example of when dates should be used include:
 * for campaigns with scholarships attached
 * for a campaign with a hard end date like Notes from Shawn (because it is a time-blocked marketing partnership)
-* if the campaign will be going through the hot module
 * if a campaign is particularly relevant during a certain time and irrelevant during another (think Trick or Treat for TP; no one cares about it in July)
 
 Additionally, just because you give something a high season, doesn't mean it needs a low season, and vice versa. However, if you give something a High Season Start Date, make sure you give it a High Season End Date. Campaigns that are in high season will have higher priority than non-seasonal campaigns (in the finder and Explore Campaigns page), and campaigns that are in low season will have lower priority than non-seasonal campaigns.
@@ -55,12 +54,14 @@ Additionally, just because you give something a high season, doesn't mean it nee
 
 Only check the _Show End Date on Pitch & Action Page_ box if you would like the end date to appear below the call to action on the campaign's pitch page. This should only be checked for campaigns with scholarships attached or with a hard end date.
 
+Remember, the dates set here are only for the purposes of internal search and if the end date should appear on the campaign's header photo. Dates that are set on the campaign run determine whether the campaign appears in the active or closed state. 
+
 ## Know It 
-This section outlines the specific problem the user will be addressing, details the proven solution, and then provides more context for the call to action than the call to action you filled out in the Basic Info section. It concisely explains why the user is doing what they are doing and why it is important. The problem and solution sections also appear on the pitch page to give users more context as they decide about signing up. This section always appears at the top of the action page, unless a campaign is going through the hot module. If the hot module is turned on for a campaign, then the Know It section appears immediately underneath.
+This section outlines the specific problem the campaign will be addressing, details the proven solution, and then provides more context for the call to action than the call to action you filled out in the Basic Info section. It concisely explains why the user is doing what they are doing and why it is important. The problem and solution sections also appear on the pitch page to give users more context as they decide about signing up. This section always appears at the top of the action page, unless a campaign is going through the hot module. If the hot module is turned on for a campaign, then the Know It section appears immediately underneath. As of July 2016, the hot module is no longer used on any campaign.
 
 #### Problem Fact (user facing: The Problem) 
-This is the specific issue the campaign call to action is addressing and must ALWAYS be cited. It’s important that our members not only trust us but that they can point to fact when questioned about the action they are taking. The other reason we cite our facts is so that they can be entered into our Facts Database - a sitewide database populated by any fact used in a campaign. It not only creates facts that can be used to create 11 Facts pages, but 
-this set up allows for content to be more easily updated (updating or rephrasing a fact in the database causes the changes to be reflected wherever the fact is listed throughout the site).
+This is the specific issue the campaign call to action is addressing and must ALWAYS be cited with a source. It’s important that our members not only trust us but that they can point to fact when questioned about the action they are taking. The other reason we cite our facts is so that they can be entered into our Facts Database - a sitewide database populated by any fact used in a campaign. It not only creates facts that can be used to create 11 Facts pages, but 
+this set up allows for content to be more easily updated (updating or rephrasing a fact in the database causes the changes to be reflected wherever the fact is referenced throughout the site).
 
 Given this, there are two ways to fill in the problem fact field:
 
@@ -88,17 +89,17 @@ These will appear on the member view under The Problem heading - with the hyperl
 #### Frequently Asked Questions (FAQ)
 The last section in the “Know It” section to complete is the “FAQ” (Frequently Asked Questions) - much like the “Facts” section detailed above - the FAQ will appear as a bulleted item under “The Problem.” When clicked, a modal will pop up displaying the FAQ.  
 
-Write questions as if a member was asking them (ex. "Where do I send the birthday cards I make?") and answer them in a friendly manner. To add more questions and answers click the “Add another item" button, and to remove an item, click the “Remove” button.  
+Write questions as if a member was asking them (ex. "Where do I send my handmade birthday cards?") and answer them in a friendly manner. To add more questions and answers click the “Add another item" button, and to remove an item, click the “Remove” button.  
 
-FAQ can be reordered using the four-way arrows on the left of each question and answer pair. As a best practice, order what is likely to be the most common question first. All campaigns should have FAQ. Don't hesitate to reiterate important information that can be found in the campaign template.
+FAQ can be reordered using the four-way arrows on the left of each question and answer pair. As a best practice, order what is likely to be the most common question first. All campaigns should have FAQ. Don't hesitate to reiterate important information that can be found in the campaign template in this section in a Q + A format.
 
 #### Video
-If your campaign has a PSA, this is where you add the link. Select "YouTube.com" from the Provider dropdown menu and add the ID of the Youtube video (comes after the ?v=) to the Video ID field.
+If your campaign has a PSA, this is where you add the link. Select "YouTube.com" from the Provider dropdown menu and add the ID of the Youtube video (comes after the ?v= in the video URL) to the Video ID field. Make sure the video is public.
 
 ## Starter Statement 
 This statement serves as a transitional statement between the “Know it” section, which is purely informational, to the “Plan it” section which requires action. It should be no more than 135 characters. The statement will appear directly under the “Plan It” section header.  
 
-The first field you will see in the box is titled “Starter Statement Header” - only fill this in if you are creating an SMS game - link. If you are creating an standard campaign - leave this blank. 
+The first field you will see in the box is titled “Starter Statement Header” - only fill this in if you are creating an SMS game. If you are creating an standard campaign - leave this blank. 
 
 ## Plan it 
 The “Plan it” section provides a list of all the prep a member needs to do before completing a campaign. It can contain up to 4 headers:  
@@ -142,7 +143,7 @@ A location finder is optional and only needs to be filled out for campaigns that
 For the _External Location Finder URL_ field, either: 
 
 * **link off to external site** that lists the locations necessary, like an H & M store finder for Comeback Clothes
-* **link to a staff-curated list** of organizations that have opted in to receive the item, like a list of Meals on Wheels locations for Love Letters
+* **link to a staff-curated map** of organizations that have opted in to receive the item, like a CartoDB created map of homeless shelters accepting tampons and pads
 
 ## Do It 
 If member looks at nothing else related to the campaign, this section should be enough for them to complete the action. _During Header, During Copy, Snap a Pic, After Header,_ and _After Copy_, are required fields. Additionally, at least one tip under the During step must be filled in. The three step headers are pulled into transactional emails sent to members after they sign up for the campaign, and the email digest pulls from the first tip listed under the During Copy to populate the content, so it is imperative that all fields are filled out.
@@ -193,7 +194,7 @@ Tips are to help members in either the During or After portion of the action. Yo
 If you want to add another “Tip” click the “Add Another item” button. If you want to remove an item, click on the “Remove” button. 
 
 ##### Do It Gallery
-Like the Cover Image, this is uploaded by the creative team. If a photo is uploaded to the site but not associated with your campaign, start typing the image's name and you will be provided with a menu of options to select from.   
+Like the Cover Image, this is uploaded by the creative team. If a photo is uploaded to the site but not associated with your campaign, start typing the image's name and you will be provided with a menu of options to select from. This image is not required. 
 
 ## Prove It
 The next section is the “Prove it” section. This is the section where members can submit the photos taken during the “Do it” section in order to verify their action. We want to quantify the impact of each campaign - and so each campaign will have a report back noun and a report back verb.    
@@ -247,7 +248,7 @@ Using the dropdown menu, choose the type which most accurately describes the act
 Check the box next to the Action Type just chosen in the Primary Action Type dropdown menu as well as any additional Action Types that describe the action. 1-2 action types is best.
 
 ##### Issue
-Type the issue that this campaign addresses. This will be used in site search and will populate the hyperlinked title to the modal housing Additional Facts in the Know It section, "Learn more about "x" issue." The issue should not be capitalized, and if possible, choose an existing issue by typing slowly and waiting for the field to show a dropdown menu of options.
+Type the issue that this campaign addresses. This content will be used in site search and will populate the hyperlinked title to the modal housing Additional Facts in the Know It section, "Learn more about "x" issue." The copy should not be capitalized, and if possible, choose an existing issue by typing slowly and waiting for the field to show a dropdown menu of options.
 
 ##### Tags
 Include any key words or phrases we want to associate for both external and internal search. i.e. Music, Hospital, Children, Kids for the campaign "Put on a concert in a children's hospital". Also could include celebrity tied to the campaign like Miley Cyrus. If possible, choose an existing tag by slowly typing and waiting for the field to show a dropdown menu of options.
@@ -278,7 +279,9 @@ A campaign with a partner will read "In partnership with "x partner" in the bott
 Text in this field will create a third hyperlinked bullet in the KNOW IT section of the campaign's active state, titled "Why We <3 'x partner'". Work with the biz dev team, the sponsor, and the content editor to write this section. This section is only to be filled out for paying corporate partners.
 
 ## Creator Info
-This section is used when a campaign is member created (Member Created Campaign: MCC). Member created campaigns are exactly what they sound like -- campaigns where the original idea came from a member. There are handful existing on the site, but because of a number of reasons, new ones are rarerly published. However, it is important to maintain the ones that are already published.
+This section is used when a campaign is member created (Member Created Campaign: MCC). Member created campaigns are exactly what they sound like -- campaigns where the original idea came from a member. There are handful existing on the site, but because of a number of reasons, new ones are rarerly published. However, it is important to maintain the ones that are already published. 
+
+For campaigns that are member created, their image appears in the [header photo](https://cloud.githubusercontent.com/assets/12396076/17087248/a538d076-51d3-11e6-9c91-d5da74f4b062.png) and can be clicked to reveal a short bio of the member.
 
 ##### Created By
 Slowly type in the UID of the member whose campaign it is and choose their UID from the UIDs that appear in the dropdown menu. Do not simply type in their UID.
@@ -291,4 +294,4 @@ Write a short bio of the member, limited to 250 characters.
 Ask the creative team to add a photo of a member who created the campaign by going to their user profile and the Edit Info tab.
 
 ## Additional Info
-This section should only be filled out if a campaign is active and you want to include timely or specific content for signed up members in their email digest.
+This section should only be filled out if a campaign is active and you want to include timely or specific content for signed up members in their email digest. This copy should be erased after the email digest goes out that week.
