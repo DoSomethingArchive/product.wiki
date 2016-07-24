@@ -26,19 +26,18 @@ Like most instances of copy that appear on template pages, copy like "You rocked
 
 ## Submitting Over SMS
 
-* web vs. mobile accounts
-* only staff picks
-* can just text in the rerptback keyowrkd
-* fake email address
-* 
+For campaigns with SMS flows (typically sponsored and staff pick campaigns), members can submit reportbacks over SMS. These reportbacks are sent to the same place as reportbacks submitted over web, and are reviewed in the exact same manner. A few notes:
 
-
+* Only a small number of campaigns will ever have reportbacks that come in via SMS, as the majority of the campaigns in the database have never been a staff pick or sponsored. Additionally, not all staff picks have SMS flows. Check with the mobile team or campaign lead to find out if a campaign has an SMS flow.
+* For each campaign with an SMS flow, there is a keyword that is used to start the reportback submission flow. This means that a member not signed up for the campaign can submit a reportback for the campaign. This is a rare occurrence, but can happen (right?).
+* Because of the way the system is set up, some members have two unconnected accounts -- one on web with their email address, and one on mobile with their phone number. Additionally, some members have only given us their phone number, or only given use their email address, and therefore only exist on one platform. Lastly, some members provided us their emails and phone numbers at the same time, and have one account with both their email address and phone number. For members with two unconnected accounts, reportbacks they submit over mobile will never be associated with their web account. Competition leads should be cautioned against suggesting members text in the reportback keyword to reportback unless the member's phone number and email address are associated with the same account. In the case that a member in a competition with two unconnected accounts reported back via mobile, their reportback would not appear in the leaderboard.
+* For a reportback to appear in the inbox, the reportback must be associated with a UID and email address. If a reportback is submitted by a member who has only given us their phone number and has never reported back, we will create a UID for them in Drupal, and assign a fake email address in this format: [theirphonenumber]@mobile (ex. 8609890489@mobile).
 
 # Reviewing
 
 The process of reviewing reportbacks is detailed [here](https://github.com/DoSomething/phoenix/wiki/Campaigns-Guide).
 
-A few notes on the reviewing proces:
+A few notes on the reviewing process:
 * While reportbacks are stored on the campaign run in the database, they are only accessible in the Drupal UI via the campaign node by clicking the [reportbacks tab](https://thor.dosomething.org/us/node/3271/rb) (viewable when logged in as an admin). Navigating to the [reportbacks tab](https://thor.dosomething.org/us/node/6151/rb) on the campaign run node will not allow you to see reviewed and pending reportbacks.
 * Reportbacks arrive in the inbox when a new photo is uploaded to the site and submitted. Photos in the inbox are ordered by oldest first and are shown 25 at a time. There is no way to skip to newer reportbacks without reviewing older ones first. In the case that there is an overwhelming number of reportbacks to review (woo!), [a script](https://github.com/DoSomething/phoenix/issues/6392) has been created to batch exclude reportbacks below a certain impact quantity to clear the inbox. After the impact quantity threshold has been decided and approved by the appropriate campaign lead, the script can be run by a dev. 
 * All 25 reportbacks must be reviewed before the reviewer can submit their choices (ex. approved, promoted, excluded, flagged). If a reviewer is trying to submit their review choices and is getting a Drupal error not allowing them to submit, it is likely because some photos were not assigned a review choice.
