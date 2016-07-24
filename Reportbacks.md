@@ -1,4 +1,4 @@
-# Member Facing
+# Reportback Submission
 
 "Reportbacks" only exist for campaigns like Teens for Jeans and Trick or Treat for TP -- campaigns that follow [this template](https://www.dosomething.org/us/campaigns/trick-or-treat-tp). SMS games and experiences, like Don't Drive Intexticated or Less Stress Text -- campaigns that follow [this template](https://cloud.githubusercontent.com/assets/12396076/17085009/59c24182-519b-11e6-977e-581e845056d5.png) -- do not have reportbacks. Therefore, this documentation only covers campaigns of the former variety.
 
@@ -35,7 +35,7 @@ For campaigns with SMS flows (typically sponsored and staff pick campaigns), mem
 
 # Reviewing
 
-The process of reviewing reportbacks is detailed [here](https://github.com/DoSomething/phoenix/wiki/Campaigns-Guide).
+The process of reviewing reportbacks is detailed [here](https://github.com/DoSomething/phoenix/wiki/Reportback-Reviewing).
 
 A few notes on the reviewing process:
 * While reportbacks are stored on the campaign run in the database, they are only accessible in the Drupal UI via the campaign node by clicking the [reportbacks tab](https://thor.dosomething.org/us/node/3271/rb) (viewable when logged in as an admin). Navigating to the [reportbacks tab](https://thor.dosomething.org/us/node/6151/rb) on the campaign run node will not allow you to see reviewed and pending reportbacks.
@@ -48,11 +48,17 @@ A few notes on the reviewing process:
 
 Currently, members can only submit one repotback per run of a campaign. However, they can update their repotback any number of times before the campaign closes. This results in a data structure as follows:
 
-* UID 
-* Run NID
-* RBID
-* FID
-* 
+* UID -- the user ID for the member, as referenced in Drupal.
+* Run NID -- the run NID for the campaign that the reportback is associated with
+* Created at
+* Updated at
+* RBID -- the reportback ID
+* FID -- the file ID for the photo submitted. Multiple FIDs can be associated with one RBID.
+* Status
+* Flagged Status
+
+
+If any file (photo) associated with an
 
 
 
