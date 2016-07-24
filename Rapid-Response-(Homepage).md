@@ -7,12 +7,12 @@ In the past, we have taken over our homepage in two different ways for rapid res
 
 Another is the takeover of one to several tiles on the page, like we did for the tragedy in Orlando, FL, which had a member voices tile alongside 4 tiles housing resources to cope with the tragedy. As as note, the homepage can show either 9 tiles or 5 tiles, depending on how many campaigns are referenced on [the backend](https://thor.dosomething.org/us/node/1141/edit) of the site.
 
-Note: this is a recreation of the homepage for the purposes of this guide. On the day itself, we removed the black overlays and copy (ex. "Orlando: Get Help // Crisis hotlines and other resources to start the healing process.") on the four resource tiles to the left of the black tile via Optimizely. 
+*Note:* this is a recreation of the homepage for the purposes of this guide. On the day itself, we removed the black overlays and copy (ex. "Orlando: Get Help // Crisis hotlines and other resources to start the healing process.") on the four resource tiles to the left of the black tile via Optimizely. 
 ![](https://cloud.githubusercontent.com/assets/12396076/17086286/c80c0388-51bb-11e6-8219-0bc2dcfbf850.png)
 
 After the campaigns and content team has let you know which format you'll need to set up and for which experiences (Should the response appear on the US English, Global English, Brazilian Portuguese, and/or Mexican Spanish translations of the site?), give the appropriate engineers a heads up that you will need their help later in the day.
 
-Make sure that you, the campaigns team, the content team, and the creative team have all synced on the language and aesthetic of the homepage. For example, for the Orlando takeover, the largest tile on the homepage showed the dummy campaign's actual title and call to action while the video played in the background. However, the four resource tiles had the description (ex. Crisis hotlines and other resources to start the healing process) within the image itself, so we turned off the dummy campaign's title and call to action using Optimizely. Without knowing these distinctions up front, you or the creative team might have to redo assets later. 
+Make sure that you, the campaigns team, the content team, and the creative team have all synced on the language and aesthetic of the homepage. For example, for the Orlando takeover, the largest tile on the homepage showed the dummy campaign's actual title and call to action while the video played in the background. However, the four resource tiles had the description (ex. Crisis hotlines and other resources to start the healing process) within the image itself, so we turned off the dummy campaign's title and call to action using Optimizely. By syncing on these distinctions up front, you and the creative team will not have to redo assets later in the process. 
 
 # Dummy Campaigns
 
@@ -31,9 +31,14 @@ If you need a video tile, send the Charleston video tile node [Charleston video 
 
 # Redirects
 
-
+I
 
 # Optimizely
 
-For the second type of homepage takeover, we used Optimizely to remove the campaign title, call to action, and black overlays (with the help of a dev) from the four resource tiles to the left of the black tile. The 
+For the second type of homepage takeover, we used Optimizely to remove the campaign title, call to action, and black overlays (with the help of a dev) from the four resource tiles to the left of the black tile. The campaign title and call to action can easily be removed within Optimizely's editor by right clicking and removing each of the elements on the page. The removal of the black overlay requires CSS from a dev:
+
+`.finder--results .gallery.-featured li:nth-of-type(2) .wrapper:before {
+  background-image: none !important;
+}`
+
 
