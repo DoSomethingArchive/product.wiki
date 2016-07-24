@@ -44,6 +44,10 @@ A few notes on the reviewing process:
 * Only one person can review reportbacks for a campaign at a time. Multiple people reviewing will cause errors.
 * Reportback submitting and reviewing code is both complicated and of critical importance to our KPIs, and should only be updated with rigorous QA when absolutely necessary.
 
+# Manually Adding Reportbacks
+
+Sometimes, members will be unable to submit a reportback or miss the submission deadline for a reason out of their control. In these scenarios, they might ask the campaign lead to submit the reportback for them. Once the campaign/competition lead has received all the information that the site requires for reportback submission, they can manually input it into [this form](https://www.dosomething.org/admin/users/rb/add) on the member's behalf. The help text on the form should be followed _exactly_ for the form to work correctly. Sometimes multiple upload attempts are required for the photo to submit.
+
 # Data Structure
 
 Currently, members can only submit one repotback per run of a campaign. However, they can update their repotback any number of times before the campaign closes. This results in a data structure as follows:
@@ -57,9 +61,7 @@ Currently, members can only submit one repotback per run of a campaign. However,
 * Status
 * Flagged Status
 
-
-If any file (photo) associated with an
-
+If any file (photo) associated with a RBID is marked as flagged, the entire RBID will receive a flagged status of 1, and the impact quantity associated with that RBID will not be counted towards the impact total for that run. 
 
 
 
