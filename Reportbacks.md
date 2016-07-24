@@ -1,12 +1,17 @@
 # Member Facing
-Members submit reportbacks (photos proving they took the campaign's action) in the PROVE IT section of the campaign. Only members who have signed up for a campaign can reportback on it. 
 
-Currently, members can only submit one repotback per run of a campaign. However, they can update their reportback any number of times before the campaign closes -- meaning that they can submit any number of photos and update the amount of impact they create through the end of the campaign. There is currently no way for members to delete photos they've uploaded to the site.
+Currently, members can only submit one repotback per run of a campaign. However, they can update their reportback any number of times before the campaign closes -- meaning that they can submit any number of photos and update their impact quantity  (ex. jeans collected, cards made, etc.) through the end of the campaign. There is currently no way for members to delete photos they've uploaded to the site.
 
 After submitting one photo, members are unable to change their impact quantity or quote without adding a new photo. This is to prevent updates to the impact quantity that are not backed up by a photo proving the additional impact.
 
 ## Submitting Over the Web
+Members submit reportbacks (photos proving they took the campaign's action) in the PROVE IT section of the campaign. Only members who have signed up for a campaign can report back on it. Photos cannot be smaller than 480 by 480 pixels, and all photos submitted are required to have a caption under 60 characters. 
 
+After members submit a reportback, they are brought to the alpha permalink page, which looks like this.
+
+
+
+From here, they have the option t o
 
 
 ## Submitting Over SMS
