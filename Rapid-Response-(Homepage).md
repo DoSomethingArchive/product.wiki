@@ -2,7 +2,7 @@
 
 In the past, we have taken over our homepage in two different ways for rapid response. One is the full page takeover like we did for the tragedy in Charleston, SC.
 
-dosomething.org/charleston
+[dosomething.org/charleston](dosomething.org/charleston)
 ![](https://cloud.githubusercontent.com/assets/12396076/17086030/aad0f59a-51b5-11e6-985e-98d7fc51faa0.png) 
 
 Another is the takeover of one to several tiles on the page, like we did for the tragedy in Orlando, FL, which had a member voices tile alongside 4 tiles housing resources to cope with the tragedy. As as note, the homepage can show either 9 tiles or 5 tiles, depending on how many campaigns are referenced on [the backend](https://thor.dosomething.org/us/node/1141/edit) of the site.
@@ -35,5 +35,5 @@ If you need a video tile, send the Charleston video tile node [Charleston video 
 
 # Optimizely
 
-For the second type of homepage takeover, we used Optimizely to remove the campaign title, call to action, and black overlays (with the help of a dev) from the four resource tiles to the left of the black tile.
+For the second type of homepage takeover, we used Optimizely to remove the campaign title, call to action, and black overlays (with the help of a dev) from the four resource tiles to the left of the black tile. The 
 
