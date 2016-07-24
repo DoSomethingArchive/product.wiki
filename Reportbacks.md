@@ -12,12 +12,18 @@ After members submit a reportback, they are brought to the alpha permalink page,
 https://thor.dosomething.org/reportback/80601
 ![](https://cloud.githubusercontent.com/assets/12396076/17084924/a3ff1066-5198-11e6-873c-bee00031330a.png)
 
-From here, members have the option to share their photo via Facebook, Twitter, or Tumblr. If someone clicks on the link that was shared, they are brought to the beta permalink page, which highlights the alpha's reportback photo and caption, and invites the beta to sign up for the campaign by highlighting the campaign's problem and solution. The title of the permalink will change to pull in the alpha's first name. If the campaign has closed, the button will say "EXPLORE CAMPAIGNS" and will bring members to the Explore Campaigns Page.
+From here, members have the option to share their photo via Facebook, Twitter, or Tumblr. 
+
+![](https://cloud.githubusercontent.com/assets/12396076/17084930/d8c25cea-5198-11e6-8965-ecd7bd07aa8a.png)
+
+If someone (a beta) clicks on the link that was shared on social media, they are brought to the beta permalink page, which highlights the alpha's reportback photo and caption, and invites the beta to sign up for the campaign by highlighting the campaign's problem and solution. The title of the permalink will change to pull in the alpha's first name and invite the beta to join DoSomething.org. If the campaign has closed, the button will say "EXPLORE CAMPAIGNS" and will bring members to the Explore Campaigns Page.
 
 ![](https://cloud.githubusercontent.com/assets/12396076/17084906/0329b57e-5198-11e6-9583-7fb4cffe607a.png)
 
+Like most instances of copy that appear on template pages, copy like "You rocked this campaign!" can be edited in the [Drupal configuration](https://thor.dosomething.org/admin/config/dosomething/dosomething_campaign). Please note that if any similar fields are updated in the Drupal config, the new copy needs to be translated, POEditor needs to be refreshed with prod content, and the translated content needs to be added so that the Brazilian Portuguese and Mexican Spanish experiences are not "infiltrated" by English content.
 
 ## Submitting Over SMS
+
 
 
 # Reviewing
@@ -29,8 +35,7 @@ A few notes on the reviewing proces:
 * Reportbacks arrive in the inbox when a new photo is uploaded to the site and submitted. Photos in the inbox are ordered by oldest first and are shown 25 at a time.
 * All 25 reportbacks must be reviewed before the reviewer can submit their choices (ex. approved, promoted, excluded, flagged). If a reviewer is trying to submit their review choices and is getting a Drupal error not allowing them to submit, it is likely because some photos were not assigned a review choice.
 * Only one person can review reportbacks for a campaign at a time. Multiple people reviewing will cause errors.
-* Reportbacks
-
+* Reportback submitting and reviewing code is both fragile and of critical importance to our KPIs, and should only be updated with rigorous QA when absolutely necessary.
 
 # Data Structure
 
