@@ -9,9 +9,12 @@ Members submit reportbacks (photos proving they took the campaign's action) in t
 
 After members submit a reportback, they are brought to the alpha permalink page, which looks like this.
 
+https://thor.dosomething.org/reportback/80601
 
 
-From here, they have the option t o
+From here, members have the option to share their photo via Facebook, Twitter, or Tumblr. If someone clicks on the link that was shared, they are brought to the beta permalink page, which highlights the alpha's reportback photo and caption, and invites the beta to sign up for the campaign by highlighting the campaign's problem and solution. The title of the permalink will change to pull in the alpha's first name. If the campaign has closed, the button will say "EXPLORE CAMPAIGNS" and will bring members to the Explore Campaigns Page.
+
+https://cloud.githubusercontent.com/assets/12396076/17084906/0329b57e-5198-11e6-9583-7fb4cffe607a.png
 
 
 ## Submitting Over SMS
