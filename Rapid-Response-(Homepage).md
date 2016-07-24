@@ -39,7 +39,7 @@ A vanity URL like dosomething.org/[name] needs to be set up to redirect people h
 
 ## Takeover Type 2 (Orlando)
 
-
+For the four resource tiles, we linked out to three of our blog posts on Medium and one third party site aggregating a list of vigils. Once the dummy campaigns were set up (redirects can only be set up once you have determined both the dummy campaign URL and the destination URL) create [a spreadsheet](https://docs.google.com/a/dosomething.org/spreadsheets/d/1JBTiCdBvK3QRz35muLnAewmqxSk0hvIDke-SZd4aQRA/edit?usp=sharing) with both URLs for the DevOps team to reference. If the response is going to be appear on more than one experience (GL EN, BR PR, MX SP), make sure that you've taken note of this in the spreadsheet and similarly advised the DevOps team of the global URL needs.
 
 # Optimizely
 
@@ -51,4 +51,6 @@ For the second type of homepage takeover, we used Optimizely to remove the campa
 
 (Dave, I think this CSS is only for tile 2 -- can you amend it to be more versatile?)
 
+# Test
 
+Once everything is set up, test all redirects and the appearance of the site on both desktop and mobile. If the experience is different around the world, be sure to test using [Torguard](https://github.com/DoSomething/phoenix/wiki/VPN-Server-for-Testing-International-Sites), our VPN service.
