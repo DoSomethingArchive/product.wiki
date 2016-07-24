@@ -22,6 +22,7 @@ Closed state  (nami)
 [Finder Design](https://github.com/DoSomething/product/wiki/Finder-Design)        
 [Homepage Editing](https://github.com/DoSomething/product/wiki/Homepage-Editing)  
 [Header/Footer](https://github.com/DoSomething/product/wiki/Header-Footer-edit)  
+[Rapid Response](https://github.com/DoSomething/product/wiki/Rapid-Response-(Homepage))
 
 ##Search
 [Search Design](https://github.com/DoSomething/product/wiki/Search-Design)  
