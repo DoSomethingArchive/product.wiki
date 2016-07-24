@@ -27,11 +27,19 @@ Generally, campaign nodes can be referenced on homepage without being published.
 
 # Video Tiles
 
-If you need a video tile, send the Charleston video tile node [Charleston video tile node](https://www.dosomething.org/node/5464/edit) to the creative team as an example, and have them send you the link to the node when all assets have been uploaded. Remind them that the video must be less than 2 MB to be uploaded to the node.
+If you need a video tile, send the [Charleston video tile node](https://www.dosomething.org/node/5464/edit) to the creative team as an example, and have them send you the link to the node when all assets have been uploaded. Remind them that the video must be less than 2 MB to be uploaded to the node.
 
 # Redirects
 
-I
+Currently, redirect requests go to Morgan and/or the DevOps team to set up in Fastly.
+
+## Takeover Type 1 (Charleston)
+
+A vanity URL like dosomething.org/[name] needs to be set up to redirect people hitting the homepage URL to the voices screen. Generally, the URL is one that lives on even if the homepage is returned to normal -- as in, people can still access dosomething.org/charleston to see our response to the tragedy. (Dave, can you make this part make more sense? What exactly does that vanity URL point at?)
+
+## Takeover Type 2 (Orlando)
+
+
 
 # Optimizely
 
@@ -40,5 +48,7 @@ For the second type of homepage takeover, we used Optimizely to remove the campa
 `.finder--results .gallery.-featured li:nth-of-type(2) .wrapper:before {
   background-image: none !important;
 }`
+
+(Dave, I think this CSS is only for tile 2 -- can you amend it to be more versatile?)
 
 
