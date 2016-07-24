@@ -46,7 +46,9 @@ A few notes on the reviewing process:
 
 # Manually Adding Reportbacks
 
-Sometimes, members will be unable to submit a reportback or miss the submission deadline for a reason out of their control. In these scenarios, they might ask the campaign lead to submit the reportback for them. Once the campaign/competition lead has received all the information that the site requires for reportback submission, they can manually input it into [this form](https://www.dosomething.org/admin/users/rb/add) on the member's behalf. The help text on the form should be followed _exactly_ for the form to work correctly. Sometimes multiple upload attempts are required for the photo to submit.
+Sometimes, members will be unable to submit a reportback or miss the submission deadline for a reason out of their control. In these scenarios, they might ask the campaign lead to submit the reportback for them. 
+
+Once the campaign/competition lead has received all the information that the site requires for reportback submission, they can manually input it into [this form](https://www.dosomething.org/admin/users/rb/add) on the member's behalf. The help text on the form should be followed _exactly_ for the form to work correctly. Sometimes multiple upload attempts are required for the photo to submit.
 
 # Data Structure
 
