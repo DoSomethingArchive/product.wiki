@@ -278,7 +278,7 @@ A campaign with a partner will read "In partnership with "x partner" in the bott
 Text in this field will create a third hyperlinked bullet in the KNOW IT section of the campaign's active state, titled "Why We <3 'x partner'". Work with the biz dev team, the sponsor, and the content editor to write this section. This section is only to be filled out for paying corporate partners.
 
 ## Creator Info
-This section is used when a campaign is member created (Member Created Campaign: MCC). 
+This section is used when a campaign is member created (Member Created Campaign: MCC). Member created campaigns are exactly what they sound like -- campaigns where the original idea came from a member. There are handful existing on the site, but because of a number of reasons, new ones are rarerly published. However, it is important to maintain the ones that are already published.
 
 ##### Created By
 Slowly type in the UID of the member whose campaign it is and choose their UID from the UIDs that appear in the dropdown menu. Do not simply type in their UID.
@@ -288,7 +288,7 @@ Write a short bio of the member, limited to 250 characters.
 
 (Ex. Kyra is 17 years old and lives in Middlesex, New Jersey. Inspired by learning about the effects of war on soldiers, Kyra wanted to take action. She's been involved with DoSomething for years and is super excited to have created a campaign of her own!)
 
-Ask the creative team to add a photo of a member who created a campaign by going to their user profile and the Edit Info tab.
+Ask the creative team to add a photo of a member who created the campaign by going to their user profile and the Edit Info tab.
 
 ## Additional Info
 This section should only be filled out if a campaign is active and you want to include timely or specific content for signed up members in their email digest.
