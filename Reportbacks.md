@@ -1,5 +1,7 @@
 # Member Facing
 
+"Reportbacks" only exist for campaigns like Teens for Jeans and Trick or Treat for TP -- campaigns that follow [this template](https://www.dosomething.org/us/campaigns/trick-or-treat-tp). SMS games and experiences, like Don't Drive Intexticated or Less Stress Text -- campaigns that follow [this template](https://cloud.githubusercontent.com/assets/12396076/17085009/59c24182-519b-11e6-977e-581e845056d5.png) -- do not have reportbacks. Therefore, this documentation only covers campaigns of the former variety.
+
 Currently, members can only submit one repotback per run of a campaign. However, they can update their reportback any number of times before the campaign closes -- meaning that they can submit any number of photos and update their impact quantity  (ex. jeans collected, cards made, etc.) through the end of the campaign. There is currently no way for members to delete photos they've uploaded to the site.
 
 After submitting one photo, members are unable to change their impact quantity or quote without adding a new photo. This is to prevent updates to the impact quantity that are not backed up by a photo proving the additional impact.
@@ -24,6 +26,12 @@ Like most instances of copy that appear on template pages, copy like "You rocked
 
 ## Submitting Over SMS
 
+* web vs. mobile accounts
+* only staff picks
+* can just text in the rerptback keyowrkd
+* fake email address
+* 
+
 
 
 # Reviewing
@@ -32,10 +40,10 @@ The process of reviewing reportbacks is detailed [here](https://github.com/DoSom
 
 A few notes on the reviewing proces:
 * While reportbacks are stored on the campaign run in the database, they are only accessible in the Drupal UI via the campaign node by clicking the [reportbacks tab](https://thor.dosomething.org/us/node/3271/rb) (viewable when logged in as an admin). Navigating to the [reportbacks tab](https://thor.dosomething.org/us/node/6151/rb) on the campaign run node will not allow you to see reviewed and pending reportbacks.
-* Reportbacks arrive in the inbox when a new photo is uploaded to the site and submitted. Photos in the inbox are ordered by oldest first and are shown 25 at a time.
+* Reportbacks arrive in the inbox when a new photo is uploaded to the site and submitted. Photos in the inbox are ordered by oldest first and are shown 25 at a time. There is no way to skip to newer reportbacks without reviewing older ones first. In the case that there is an overwhelming number of reportbacks to review (woo!), [a script](https://github.com/DoSomething/phoenix/issues/6392) has been created to batch exclude reportbacks below a certain impact quantity to clear the inbox. After the impact quantity threshold has been decided and approved by the appropriate campaign lead, the script can be run by a dev. 
 * All 25 reportbacks must be reviewed before the reviewer can submit their choices (ex. approved, promoted, excluded, flagged). If a reviewer is trying to submit their review choices and is getting a Drupal error not allowing them to submit, it is likely because some photos were not assigned a review choice.
 * Only one person can review reportbacks for a campaign at a time. Multiple people reviewing will cause errors.
-* Reportback submitting and reviewing code is both fragile and of critical importance to our KPIs, and should only be updated with rigorous QA when absolutely necessary.
+* Reportback submitting and reviewing code is both complicated and of critical importance to our KPIs, and should only be updated with rigorous QA when absolutely necessary.
 
 # Data Structure
 
