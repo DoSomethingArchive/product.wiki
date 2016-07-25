@@ -39,10 +39,10 @@ The process of reviewing reportbacks is detailed [here](https://github.com/DoSom
 
 A few notes on the reviewing process:
 * Reportbacks are collections of photos, an impact quantity, a quote submitted by a member. Photos have their own file IDs (FIDs) that are tied to a reportback (RBID). The _files_ are what are marked as approved, promoted, excluded, and flagged, and these choices ladder up to a status on the reportback itself (a NULL, 0, or 1). The status of the RBID determines if the quantity tied to the reportback is counted in the total impact count of a campaign run (reportbacks with any file marked as flagged are given a status of 1 and are not counted in the impact quantity). The status of the files determines if the photos are shown in the campaign gallery in the PROVE IT section (for example, excluded and flagged files are not shown in the gallery).
-* While reportbacks are stored on the campaign run in the database, they are only accessible in the Drupal UI via the campaign node by clicking the [reportbacks tab](https://thor.dosomething.org/us/node/3271/rb) (viewable when logged in as an admin). Navigating to the [reportbacks tab](https://thor.dosomething.org/us/node/6151/rb) on the campaign run node will not allow you to see reviewed and pending reportbacks.
-* Reportbacks arrive in the inbox when a new photo is uploaded to the site and submitted. Photos in the inbox are ordered by oldest first and are shown 25 at a time. There is no way to skip to newer reportbacks without reviewing older ones first. In the case that there is an overwhelming number of reportbacks to review (woo!), [a script](https://github.com/DoSomething/phoenix/issues/6392) has been created to batch exclude reportbacks below a certain impact quantity to clear the inbox. After the impact quantity threshold has been decided and approved by the appropriate campaign lead, the script can be run by a dev. 
-* All 25 reportbacks must be reviewed before the reviewer can submit their choices (ex. approved, promoted, excluded, flagged). If a reviewer is trying to submit their review choices and is getting a Drupal error not allowing them to submit, it is likely because some photos were not assigned a review choice.
-* Only one person can review reportbacks for a campaign at a time. Multiple people reviewing will cause errors.
+* While reportbacks and their files are stored on the campaign run in the database, they are only accessible in the Drupal UI via the campaign node by clicking the [reportbacks tab](https://thor.dosomething.org/us/node/3271/rb) (viewable when logged in as an admin). Navigating to the [reportbacks tab](https://thor.dosomething.org/us/node/6151/rb) on the campaign run node will not allow you to see reviewed and pending reportbacks.
+* Reportback files arrive in the inbox when a new photo is uploaded to the site and submitted. Photos in the inbox are ordered by oldest first and are shown 25 at a time. There is no way to skip to newer reportbacks without reviewing older ones first. In the case that there is an overwhelming number of reportbacks to review (woo!), [a script](https://github.com/DoSomething/phoenix/issues/6392) has been created to batch exclude reportbacks below a certain impact quantity to clear the inbox. After the impact quantity threshold has been decided and approved by the appropriate campaign lead, the script can be run by a dev. 
+* All 25 reportback files must be reviewed before the reviewer can submit their choices (ex. approved, promoted, excluded, flagged). If a reviewer is trying to submit their review choices and is getting a Drupal error not allowing them to submit, it is likely because some photos were not assigned a review choice.
+* Only one person can review reportback files for a campaign at a time. Multiple people reviewing will cause errors.
 * Reportback submitting and reviewing code is both complicated and of critical importance to our KPIs. Any changes should be rigorously tested.
 
 # Manually Adding Reportbacks
@@ -68,12 +68,10 @@ Currently, members can only submit one reportback per run of a campaign. However
 * Quantity -- the amount of "nouns verbed" by the member (ex. jeans collected, cards made). There is only one quantity associated with each RBID, and it can be updated any number of times while the campaign is still open.
 * Why_Participated -- the member's answer to the question, "Why is this campaign important to you?" There is only one quote associated with each RBID, and it can be updated any number of times while the campaign is still open.
 * Num_Participants -- a field sometimes turned on for the reportback section of campaigns, asking members how many people they participated in the campaign with. It's not used often because it's not necessarily a meaningful number (ex. if you ran a jean drive at your school, did you participate in the campaign with the ten members of your club that organized the drive with you, or the 250 people in your school who donated jeans?)
-* Flagged -- this contents of this field is either a NULL, 0, or 1. If it's NULL, it means the reportback has not been reviewed yet. If it's 0, it means that all FIDs associated with the reportback
-* Flagged_Reason --
-* Promoted --
-* Promoted_Reason -- 
-
-
+* Flagged -- this contents of this field is either a NULL, 0, or 1. If it's NULL, it means the reportback has not been reviewed yet. If it's 0, it means that no FIDs associated with the reportback have been reviewed as `flagged`. If it's 1, it means that at least one FID associated with the reportback has been reviewed as `flagged`. A status of 1 removes the corresponding quantity from the impact total for the run. 
+* Flagged_Reason -- when a reviewer flags a file, they can note why they flagged the file (ex. irrelevant, inappropriate, etc.). That reason is noted here.
+* Promoted -- Aaron? 
+* Promoted_Reason -- Aaron?
 
 `dosomething_reportback_file`
 
