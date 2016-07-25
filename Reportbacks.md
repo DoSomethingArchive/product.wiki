@@ -29,7 +29,7 @@ Like most instances of copy that appear on template pages, copy like "You rocked
 For campaigns with SMS flows (typically sponsored and staff pick campaigns), members can submit reportbacks over SMS. These reportbacks are sent to the same place as reportbacks submitted over web, and are reviewed in the exact same manner. A few notes:
 
 * Only a small number of campaigns will ever have reportbacks that come in via SMS, as the majority of the campaigns in the database have never been a staff pick or sponsored. Additionally, not all staff picks have SMS flows. Check with the mobile team or campaign lead to find out if a campaign has an SMS flow.
-* For each campaign with an SMS flow, there is a keyword that is used to start the reportback submission flow. This means that a member not signed up for the campaign can submit a reportback for the campaign. This is a rare occurrence, but can happen (right?).
+* For each campaign with an SMS flow, there is a keyword that is used to start the reportback submission flow. This means that a member not signed up for the campaign can submit a reportback for the campaign. This is a rare occurrence, but can happen (James?).
 * Because of the way the system is set up, some members have two unconnected accounts -- one on web with their email address, and one on mobile with their phone number. Additionally, some members have only given us their phone number, or only given use their email address, and therefore only exist on one platform. Lastly, some members provided us their emails and phone numbers at the same time, and have one account with both their email address and phone number. For members with two unconnected accounts, reportbacks they submit over mobile will never be associated with their web account. Competition leads should be cautioned against suggesting members text in the reportback keyword to reportback unless the member's phone number and email address are associated with the same account. In the case that a member in a competition with two unconnected accounts reported back via mobile, their reportback would not appear in the leaderboard.
 * For a reportback to appear in the inbox, the reportback must be associated with a UID and email address. If a reportback is submitted by a member who has only given us their phone number and has never reported back, we will create a UID for them in Drupal, and assign a fake email address in this format: [theirphonenumber]@mobile (ex. 8609890489@mobile).
 
@@ -38,11 +38,12 @@ For campaigns with SMS flows (typically sponsored and staff pick campaigns), mem
 The process of reviewing reportbacks is detailed [here](https://github.com/DoSomething/phoenix/wiki/Reportback-Reviewing).
 
 A few notes on the reviewing process:
+* Reportbacks are collections of photos, an impact quantity, a quote submitted by a member. Photos have their own file IDs (FIDs) that are tied to a reportback (RBID). The _files_ are what are marked as approved, promoted, excluded, and flagged, and these choices ladder up to a status on the reportback itself (a NULL, 0, or 1). The status of the RBID determines if the quantity tied to the reportback is counted in the total impact count of a campaign run (reportbacks with any file marked as flagged are given a status of 1 and are not counted in the impact quantity). The status of the files determines if the photos are shown in the campaign gallery in the PROVE IT section (for example, excluded and flagged files are not shown in the gallery).
 * While reportbacks are stored on the campaign run in the database, they are only accessible in the Drupal UI via the campaign node by clicking the [reportbacks tab](https://thor.dosomething.org/us/node/3271/rb) (viewable when logged in as an admin). Navigating to the [reportbacks tab](https://thor.dosomething.org/us/node/6151/rb) on the campaign run node will not allow you to see reviewed and pending reportbacks.
 * Reportbacks arrive in the inbox when a new photo is uploaded to the site and submitted. Photos in the inbox are ordered by oldest first and are shown 25 at a time. There is no way to skip to newer reportbacks without reviewing older ones first. In the case that there is an overwhelming number of reportbacks to review (woo!), [a script](https://github.com/DoSomething/phoenix/issues/6392) has been created to batch exclude reportbacks below a certain impact quantity to clear the inbox. After the impact quantity threshold has been decided and approved by the appropriate campaign lead, the script can be run by a dev. 
 * All 25 reportbacks must be reviewed before the reviewer can submit their choices (ex. approved, promoted, excluded, flagged). If a reviewer is trying to submit their review choices and is getting a Drupal error not allowing them to submit, it is likely because some photos were not assigned a review choice.
 * Only one person can review reportbacks for a campaign at a time. Multiple people reviewing will cause errors.
-* Reportback submitting and reviewing code is both complicated and of critical importance to our KPIs, and should only be updated with rigorous QA when absolutely necessary.
+* Reportback submitting and reviewing code is both complicated and of critical importance to our KPIs. Any changes should be rigorously tested.
 
 # Manually Adding Reportbacks
 
@@ -52,7 +53,31 @@ Once the campaign/competition lead has received all the information that the sit
 
 # Data Structure
 
-Currently, members can only submit one repotback per run of a campaign. However, they can update their repotback any number of times before the campaign closes. This results in a data structure as follows:
+Currently, members can only submit one reportback per run of a campaign. However, they can update their reporback any number of times before the campaign closes. This results in a data structure as follows, across two tables in our database:
+
+`dosomething_reportback`
+
+![](https://cloud.githubusercontent.com/assets/12396076/17102542/145bfbee-5248-11e6-9438-3c8f205ca246.png)
+
+* RBID -- the reportback ID. Members can only have one per campaign run.
+* UID -- the user ID for the member, as referenced in Drupal.
+* NID -- the node ID of the campaign that the member is reporting back on
+* Run NID -- the campaign run NID that the reportback is associated with
+* Created -- the UNIX timestamp for the time the reportback was created at by the member
+* Updated -- the UNIX timestamp for the time the reportback was updated at by the member (Aaron?)
+* Quantity -- the amount of "nouns verbed" by the member (ex. jeans collected, cards made). There is only one quantity associated with each RBID, and it can be updated any number of times while the campaign is still open.
+* Why_Participated -- the member's answer to the question, "Why is this campaign important to you?" There is only one quote associated with each RBID, and it can be updated any number of times while the campaign is still open.
+* Num_Participants -- a field sometimes turned on for the reportback section of campaigns, asking members how many people they participated in the campaign with. It's not used often because it's not necessarily a meaningful number (ex. if you ran a jean drive at your school, did you participate in the campaign with the ten members of your club that organized the drive with you, or the 250 people in your school who donated jeans?)
+* Flagged -- this contents of this field is either a NULL, 0, or 1. If it's NULL, it means the reportback has not been reviewed yet. If it's 0, it means that all FIDs associated with the reportback
+* Flagged_Reason --
+* Promoted --
+* Promoted_Reason -- 
+
+
+
+`dosomething_reportback_file`
+
+![](https://cloud.githubusercontent.com/assets/12396076/17102497/dbcb8484-5247-11e6-8cdf-33b7338e7283.png)
 
 * UID -- the user ID for the member, as referenced in Drupal.
 * Run NID -- the run NID for the campaign that the reportback is associated with
@@ -62,6 +87,7 @@ Currently, members can only submit one repotback per run of a campaign. However,
 * FID -- the file ID for the photo submitted. Multiple FIDs can be associated with one RBID.
 * Status
 * Flagged Status
+* FID -- the file ID for the photo submitted. Multiple FIDs can be associated with one RBID.
 
 If any file (photo) associated with a RBID is marked as flagged, the entire RBID will receive a flagged status of 1, and the impact quantity associated with that RBID will not be counted towards the impact total for that run. 
 
