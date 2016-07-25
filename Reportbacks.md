@@ -77,15 +77,14 @@ Currently, members can only submit one reportback per run of a campaign. However
 
 ![](https://cloud.githubusercontent.com/assets/12396076/17102497/dbcb8484-5247-11e6-8cdf-33b7338e7283.png)
 
-* UID -- the user ID for the member, as referenced in Drupal.
-* Run NID -- the run NID for the campaign that the reportback is associated with
-* Created at
-* Updated at
-* RBID -- the reportback ID
-* FID -- the file ID for the photo submitted. Multiple FIDs can be associated with one RBID.
-* Status
-* Flagged Status
-* FID -- the file ID for the photo submitted. Multiple FIDs can be associated with one RBID.
+* RBID -- the reportback ID. Members can only have one per campaign run.
+* FID -- the user ID for the member, as referenced in Drupal.
+* Caption -- the up to 60 character caption for the member submitted photo  
+* Status -- the review choice assigned to the file by an admin (ex. approved, promoted, excluded, flagged, pending)
+* Reviewed -- the UNIX timestamp when the file was assigned a choice (approved, promoted, excluded, flagged)
+* Reviewer -- this is the UID of the admin that reviewed the file. For this reason, admin accounts should never be shared between staff members or staff members and interns.
+* Review_Source -- this shows where the reportback was reviewed. Examples include the[taxonomy page](https://www.dosomething.org/taxonomy/term/16/rb) or the inbox on the campaign page itself.
+* Source -- this is the origination source of the reportback. Currently, only reportbacks that come through the mobile app are tagged (ex. `mobileapp_ios` and `mobileapp_android`)
 
 If any file (photo) associated with a RBID is marked as flagged, the entire RBID will receive a flagged status of 1, and the impact quantity associated with that RBID will not be counted towards the impact total for that run. 
 
