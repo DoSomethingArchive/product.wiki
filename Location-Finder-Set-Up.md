@@ -2,13 +2,15 @@
 
 # Tool
 
-Some campaigns require t
+Some campaigns require a location finder -- a tool for members to figure out where to send a donated or created item, like birthday cards or period products. 
 
-You can login at: https://nmody.carto.com/login. The password is for admin@dosomething.org and is stored in LastPass.
+On a map like the one above, members can click on the dot nearest their hometown and find the name of an organization accepting their donations. To create this map for the web experience, we use Carto. (There is a different method used for members to find a location over SMS.)
+
+You can login at: https://nmody.carto.com/login. The username is admin@dosomething.org and the password is stored in LastPass. This software was previously called CartoDB.
 
 # Set Up CSV
 
-Maps are created from datasets, which are created in 
+Maps are created from datasets, which are created from CSVs. Once the campaign lead has 
 
 
 1. 
@@ -22,11 +24,16 @@ Maps are created from datasets, which are created in
 # Quirks
 
 * zoom in
-* zip code v. street address geolocation
+* The best way to map locations from a CSV onto a map is to geo-locate off the zipcode, vs. a street address. This works well because zip codes are always unique, while the Carto software has some issues differentiating "
+zip code v. street address geolocation
 * 
 
 # Updating During Campaign
 
-# Documentation
 
-Like other softwares that we purchase, we https://carto.com/docs/
+
+# Documentation + Support
+
+As we pay for the software, we have some level of customer support. Use it!
+
+Like other softwares that we purchase, Carto has a ton of existing documentation in both [their site](https://carto.com/docs/) and in [forums](http://gis.stackexchange.com/questions/tagged/carto). Use it! 
