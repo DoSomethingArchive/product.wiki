@@ -6,7 +6,7 @@ Some campaigns require a location finder -- a tool for members to figure out whe
 
 On a map like the one above, members can click on the dot nearest their hometown and find the name of an organization accepting their donations. To create this map for the web experience, we use Carto. (There is a different method used for members to find a location over SMS.)
 
-You can login at: carto.com/login. The username is admin@dosomething.org and the password is stored in LastPass. This software was previously called CartoDB.
+You can login at: [carto.com/login](carto.com/login). The username is admin@dosomething.org and the password is stored in LastPass. This software was previously called CartoDB.
 
 # Set Up CSV
 
@@ -40,14 +40,12 @@ Toggle to the "Data View" at the top of the page. On one of the column headers, 
 4. Make sure that the infowindow will appear when you "Click" and you haven't set settings for "Hover" -- this map needs to work even if people access it on mobile web.
 5. If you want, you can click the paintbrush icon in the same gray menu and change the color and size of the dots on the map.
 6. Click into a few (around 10) of the map's dots and ensure that they are placed where they should be.
-
+7. Publish the map using the button in the top right corner of the Map View. Share the link with the campaigns lead to publish on the site.
 
 # Quirks
 
-* 
-* The best way to map locations from a CSV onto a map is to geo-locate off the zipcode, vs. a street address. This works well because zip codes are always unique, while the Carto software has some issues differentiating "
-zip code v. street address geolocation
-* 
+* Weirdly, if you are very zoomed into the map as the map creator, that "very zoomed in" view is what is going to appear for folks accessing the map through the link in step 7 above. Always make sure that you've zoomed out the correct amount when exiting the Carto software application.
+* The best way to map locations from a CSV onto a map is to geo-reference off the zipcode in the CSV, vs. a street address. This works well because zip codes are always unique, while the Carto software has some issues differentiating "Avon, CT" from "Avon, OH."
 
 # Updating During Campaign
 
