@@ -2,16 +2,16 @@
 
 Campaign runs are nodes that:
 
-a) store sign up and reportback activity for a campaign during a set amount of time  
+a) store campaign sign up and reportback activity during a set amount of time  
 b) determine whether the associated campaign is in its active or closed state  
 c) store and display the closed state content for a campaign  
-d) group signup and reportback activity for a campaign, providing the basis for all campaign related data  
+d) group signup and reportback activity for a campaign, providing the basis for all campaign related data 
 
 # The Purpose
 
 Campaigns are closed and re-opened at different times for different reasons. Sometimes, a campaign was a timeblocked staff pick (had a sponsor, scholarship, influencer, was a spotlight campaign ) OR maybe there was a cause win that means that the campaign is no longer relevant!
 - For example, [Beat the Microbead](https://www.dosomething.org/us/campaigns/beat-microbead) saw related legislation pass in the US, but microbeads are still is a problem in the rest of the world, so we could theoretically keep that open for global members to fight the good fight.
-- [Dunk You Very Much](https://www.dosomething.org/us/campaigns/dunk-you-very-much) was a campaign deemed relevant to both GL EN and US EN audiences. When it ran in the spring of 2015, it was open for both GL EN and US EN audiences, and had a scholarship available for US EN users, but not for GL EN users. After the scholarship closed in the US, we wanted to close the campaign in the US, but wanted to keep it open for GL EN users (because we don’t run scholarships outside the US, there is no reason to close the campaign for GL EN members). Additionally, we have limited campaigns available on "outside the US” experiences, so we want to keep as many campaigns as possible open for those users.
+- [Dunk You Very Much](https://www.dosomething.org/us/campaigns/dunk-you-very-much) was a campaign deemed relevant to both GL EN and US EN audiences. When it ran in the spring of 2015, it was open for both GL EN and US EN audiences, and had a scholarship available for US EN users, but not for GL EN users. After the scholarship closed in the US, we wanted to close the campaign in the US, but wanted to keep it open for GL EN users (because we don’t run scholarships outside the US, there is no reason to close the campaign for GL EN members). Additionally, we have limited campaigns available on "outside the US” experiences (GL EN, MX SP, and BR PG), so we want to keep as many campaigns as possible open for those users.
 
 For these different scenarios, we want to group activity in a meaningful way. For example, when a campaign has a scholarship attached, the volume of sign ups and rate of reporting back will be higher than if there wasn't a scholarship attached, because organizational efforts are being applied to drive success before a deadline. Without distinguishing that timeblock from the time the campaign was merely in the database, it would be harder to parse meaning from stats like "average days to reportback" or "conversion rate" or "reportback rate."
 
@@ -19,41 +19,44 @@ For these different scenarios, we want to group activity in a meaningful way. Fo
 
 *Important Note: Campaigns cannot be published without a run being set.
 
-To set up a run on a new campaign, you first need to [create a campaign](https://github.com/DoSomething/product/wiki/Campaign-Template-Overview). Then, create a new run in the Drupal config by going to Content > Add Content > Campaign Run.
+To set up a run on a new campaign, you first need to [create a campaign](https://github.com/DoSomething/product/wiki/Campaign-Template-Overview). Then, create a new run in the Drupal configuration by going to Content > Add Content > Campaign Run while logged in as an admin.
 
 ### Basic Info
 Fill out the description and title fields, and then type the campaign name in the "campaign" field slowly, and then choose the correct campaign in the dropdown menu.
 
 ### Timing
 
-These dates determine whether the campaign is open or closed, and group sign up and reportback activity. If the run has no end date selected, the campaign will stay active. If the campaign run does have an end date, the campaign will automatically switch to the closed state at 12:05 AM the day after the end date. The dates set here are different than the dates set on the campaign node. 
+These dates determine whether the campaign is open or closed, and group sign up and reportback activity. If the run has no end date selected, the campaign will stay active until the end of time, If the campaign run does have an end date, the campaign will automatically switch to the closed state at 12:05 AM the day after the end date. The dates set here are different than the dates set on the campaign node. 
 
 To select an end date, click "Show End Date" and use the dropdown menu to select a date. Be sure the date is correct, and not simply the date that autofills in the field. If the campaign is translated and open across different translations, then the start and end dates must be correctly set for every translation of the run. 
 
 ### What You Did, The Buzz, and Winners
 
-When filled out, this content appears in the campaign closed state ([example](https://www.dosomething.org/us/campaigns/bake-sales-babies)). These fields are filled out by the campaign lead. Regardless if they are filled out or not, however, the campaign will close 5 minutes after the set end date.
+When the current date is after the campaign run's end date, this content appears in the campaign closed state ([example](https://www.dosomething.org/us/campaigns/bake-sales-babies)). These fields are filled out by the campaign lead. Regardless if they are filled out or not, however, the campaign will close 5 minutes after the set end date.
 
 The inner workings of these three sections are detailed here (link).
 
 # Setting a Run (on the Campaign Node)
 
-Once a run is created, head to the campaign node and the "Current Run" field under "Basic Info". The run you created and associated with the campaign should autofill in that field.
+Once a run is created, head to the campaign node and the "Current Run" field under "Basic Info". The run you created and associated with the campaign should appear in that field's dropdown menu.
 
 # Translating a Run
 
-If a campaign is running in multiple translations, you'll need to translate the run (by going to the run node, clicking the translate tab, and clicking add in the column titled "Operations" in the appropriate translation row). Once you've added a translation, check to see that the description, title, campaign, and timing fields are set correctly, and save. Return to the associated campaign node, go to the translation of the campaign you need to set a run for, and set the run under the "Current Run" field.
+If a campaign is going to be active across multiple translations, you'll need to translate the run (by going to the run node, clicking the translate tab, and clicking add in the column titled "Operations" in the appropriate translation row). Once you've added a translation, check to see that the description, title, campaign, and timing fields are set correctly, and save. Return to the associated campaign node, go to the translation of the campaign you need to set a run for, and set the run under the "Current Run" field.
 
 Please note that associated runs will _not_ appear in the dropdown menu for translations unless the _run node_ is translated correctly.
 
 # When You Should Set a New Run
+
+Create and set a new run for a campaign when: 
 
 * You do not want members to be able to add to their previous impact total (because now there is a competition running or because it may give someone an unfair chance in a scholarship drawing).
 * You want to be able to separate future signups and/or reportbacks from previous sign ups, and don’t have a reason to create a new campaign (ex. you’re adding a scholarship opportunity).
 * Signup and reportback activity is going to be behave dramatically differently than it has in the past.
 
 If a campaign is going to be active in more than one translation, think very critically about whether the activity should be grouped across translations. Here's a couple of ways to think about it:
-
+* Thumb Wars is running without a sponsor, and it is decided that the campaign that can run in both US EN and GL EN. In the US, the campaign has a scholarship for the entirety of March and April.
+* Beat the Microbead is a campaign that was created in both US EN and GL EN, with both translations set to run 1. On the very last day of June 2016 (I'm making this up) we saw related legislation pass in the US, meaning that members don't need to do the campaign anymore. However, microbeads are still is a problem in the rest of the world, so we would want keep that open for global members to fight the good fight. In this case, we should close run 1 of both the US EN and GL EN translations, create a run 2 in GL EN, and change the "Current Run" field on the GL EN translation of the campaign 
 
 
 # Runs + Mobile Commons
