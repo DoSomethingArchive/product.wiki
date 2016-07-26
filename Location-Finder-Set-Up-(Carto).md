@@ -15,7 +15,7 @@ Maps are created from datasets, which are created from CSVs. Once the campaign l
 * All data should be formatted the same way (two letter abbreviations for states, or all states written out, for example).
 * The zip code field should include leading zeroes. Please make sure that you have changed the format of the content in this field to "zip code."
 * The CSV must include street address, city, state/province, zip code, and country.
-* There should be no typos, all content in spreadsheet should be double checked for correct spelling and grammar (including capitalizations).
+* There should be no typos, all content in spreadsheet should be double checked by the campaign lead for correct spelling and grammar (including capitalizations).
 
 Once they give you this CSV, download it into Excel and concatenate Address Line 1 and Address Line 2, so that content from both of these fields are in one field (column title: Address), and separated by a ", " (ex. If address line 1 says, "2405 Main Street" and address line 2 says "Suite 304", concatenation should bring together both pieces of content as "2405 Main Street, Suite 304".) First Name and Last Name fields should also be concatenated to be listed under a column titled Contact Name. Lastly, concatenate City, State, and Zip Code so they all appear under one column header in this format: "Avon, CT 06001" -- this is so that all of these pieces of information can be displayed in one line in the info window:
 
@@ -25,7 +25,11 @@ Do not delete any of the fields you concatenated. You will be able to show only 
 
 # Upload Dataset and Create Map
 
-Log in to Carto and at the top of the page, choose "Your Datasets" from the menu. Click the New Dataset button and upload your file. Go back to the dashboard and click the New Map button. You'll be prompted to choose which dataset to use for this map, and then click Create Map.
+Log in to Carto and at the top of the page, choose "Your Datasets" from the menu. 
+
+![](  https://cloud.githubusercontent.com/assets/12396076/17155689/318145aa-5354-11e6-8543-d04e659e7d84.png)
+
+Click the New Dataset button and upload your file by clicking Connect Dataset. Go back to the dashboard and click the New Map button. You'll be prompted to choose which dataset to use for this map, and then click Create Map.
 
 Toggle to the "Data View" at the top of the page. On one of the column headers, you'll see an Orange "GEO" rectangle -- click on it. Here is where you can decide how to georeference your data set. Choose "Postal Codes" and then use the drop down menus to select the appropriate columns for both questions. Click the checkbox next to "Override all values. Geocode all your rows, even those with geometry data" and then click CONTINUE.
 
@@ -45,11 +49,17 @@ Toggle to the "Data View" at the top of the page. On one of the column headers, 
 # Quirks
 
 * Weirdly, if you are very zoomed into the map as the map creator, that "very zoomed in" view is what is going to appear for folks accessing the map through the link in step 7 above. Always make sure that you've zoomed out the correct amount when exiting the Carto software application.
-* The best way to map locations from a CSV onto a map is to geo-reference off the zipcode in the CSV, vs. a street address. This works well because zip codes are always unique, while the Carto software has some issues differentiating "Avon, CT" from "Avon, OH."
+* The best way to map locations from a CSV onto a map is to geo-reference off the zipcode in the CSV, vs. a street address. This works well because zip codes are always unique, while the Carto software has some issues differentiating "Avon, CT" from "Avon, OH." 😒 
 
 # Updating During Campaign
 
+During the campaign, drop off locations might opt-in to receive items or opt-out because they have received too many 😱 . It's helpful for a campaign lead to have edit access to the rows on the map. To add or delete a row, you can direct them to the Data View of their Map.
 
+On the far left of any row, you can hover over the empty cell and bring up a menu to add or delete a new row.
+
+![](https://cloud.githubusercontent.com/assets/12396076/17155840/d3042b90-5354-11e6-8076-1d13f768dcdb.png)
+
+Woot! 🎉 
 
 # Documentation + Support
 
