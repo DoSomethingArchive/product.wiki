@@ -17,7 +17,7 @@ Action Guides
 [Reviewing Reportbacks](https://github.com/DoSomething/phoenix/wiki/Reportback-Reviewing)
 [Translations](https://github.com/DoSomething/product/wiki/Campaign-Translations)  
 [Runs](https://github.com/DoSomething/product/wiki/Campaign-Runs)
-Location Finder  
+[Location Finder](https://github.com/DoSomething/product/wiki/Location-Finder-Set-Up-(Carto))
 Closed state  (nami)  
 
 ##Homepage
