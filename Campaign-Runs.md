@@ -15,16 +15,51 @@ Campaigns are closed and re-opened at different times for different reasons. Som
 
 For these different scenarios, we want to group activity in a meaningful way. For example, when a campaign has a scholarship attached, the volume of sign ups and rate of reporting back will be higher than if there wasn't a scholarship attached, because organizational efforts are being applied to drive success before a deadline. Without distinguishing that timeblock from the time the campaign was merely in the database, it would be harder to parse meaning from stats like "average days to reportback" or "conversion rate" or "reportback rate."
 
-# The Set Up
+# Creating a Run
 
-To set up a run, you first need to create a campaign.
+*Important Note: Campaigns cannot be published without a run being set.
 
-# Setting a New Run
+To set up a run on a new campaign, you first need to [create a campaign](https://github.com/DoSomething/product/wiki/Campaign-Template-Overview). Then, create a new run in the Drupal config by going to Content > Add Content > Campaign Run.
 
+### Basic Info
+Fill out the description and title fields, and then type the campaign name in the "campaign" field slowly, and then choose the correct campaign in the dropdown menu.
+
+### Timing
+
+These dates determine whether the campaign is open or closed, and group sign up and reportback activity. If the run has no end date selected, the campaign will stay active. If the campaign run does have an end date, the campaign will automatically switch to the closed state at 12:05 AM the day after the end date. The dates set here are different than the dates set on the campaign node. 
+
+To select an end date, click "Show End Date" and use the dropdown menu to select a date. Be sure the date is correct, and not simply the date that autofills in the field. If the campaign is translated and open across different translations, then the start and end dates must be correctly set for every translation of the run. 
+
+### What You Did, The Buzz, and Winners
+
+When filled out, this content appears in the campaign closed state ([example](https://www.dosomething.org/us/campaigns/bake-sales-babies)). These fields are filled out by the campaign lead. Regardless if they are filled out or not, however, the campaign will close 5 minutes after the set end date.
+
+The inner workings of these three sections are detailed here (link).
+
+# Setting a Run (on the Campaign Node)
+
+Once a run is created, head to the campaign node and the "Current Run" field under "Basic Info". The run you created and associated with the campaign should autofill in that field.
+
+# Translating a Run
+
+If a campaign is running in multiple translations, you'll need to translate the run (by going to the run node, clicking the translate tab, and clicking add in the column titled "Operations" in the appropriate translation row). Once you've added a translation, check to see that the description, title, campaign, and timing fields are set correctly, and save. Return to the associated campaign node, go to the translation of the campaign you need to set a run for, and set the run under the "Current Run" field.
+
+Please note that associated runs will _not_ appear in the dropdown menu for translations unless the _run node_ is translated correctly.
 
 # When You Should Set a New Run
 
 
+
+
 # Runs + Mobile Commons
+
+Some campaigns 
+
+
+https://cloud.githubusercontent.com/assets/12396076/17147783/3c965f74-5332-11e6-86f5-c30280c74190.png
+
+Filling out the description field on a Mobile Commons campaign:
+1) corelates Drupal and MC campaigns
+2) attributes SMS activity to the correct campaign
 
 
