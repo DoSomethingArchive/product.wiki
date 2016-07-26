@@ -48,18 +48,24 @@ Please note that associated runs will _not_ appear in the dropdown menu for tran
 
 # When You Should Set a New Run
 
+* You do not want members to be able to add to their previous impact total (because now there is a competition running or because it may give someone an unfair chance in a scholarship drawing).
+* You want to be able to separate future signups and/or reportbacks from previous sign ups, and don’t have a reason to create a new campaign (ex. you’re adding a scholarship opportunity).
+* Signup and reportback activity is going to be behave dramatically differently than it has in the past.
+
+If a campaign is going to be active in more than one translation, think very critically about whether the activity should be grouped across translations. Here's a couple of ways to think about it:
 
 
 
 # Runs + Mobile Commons
 
-Some campaigns 
-
+Some campaigns (SMS Component and SMS-Only, see definitions [here](https://github.com/DoSomething/quasar/wiki/Glossary)) have activity that exists in both Drupal and Mobile Commons. To identify which Mobile Commons campaign is associated with which campaign in Drupal, we use the description field on Mobile Commons, here:
 
 https://cloud.githubusercontent.com/assets/12396076/17147783/3c965f74-5332-11e6-86f5-c30280c74190.png
 
 Filling out the description field on a Mobile Commons campaign:
-1) corelates Drupal and MC campaigns
-2) attributes SMS activity to the correct campaign
+1) correlates the Drupal and Mobile Commons campaign(s) with each other
+2) attributes SMS activity to the correct campaign run so that sign up numbers take into account both web and mobile activity
 
+We use a comma and space as a delimiter* to separate the campaign NID from the campaign run ID in the "description" field of a Mobile Commons campaign.
 
+A delimiter is a sequence of one or more characters used to specify the boundary between separate, independent regions in plain text or other data streams. An example of a delimiter is the comma character, which acts as a field delimiter in a sequence of comma-separated values. 
