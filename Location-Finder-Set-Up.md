@@ -17,15 +17,34 @@ Maps are created from datasets, which are created from CSVs. Once the campaign l
 * The CSV must include street address, city, state/province, zip code, and country.
 * There should be no typos, all content in spreadsheet should be double checked for correct spelling and grammar (including capitalizations).
 
-Once they give you this CSV, download it into Excel and concatenate Address Line 1 and Address Line 2, so that content from both of these fields are in one field (column title: Address), and separated by a ", " (ex. If address line 1 says, "2405 Main Street" and address line 2 says "Suite 304", concatenation should bring together both pieces of content as "2405 Main Street, Suite 304".) First Name and Last Name fields should also be concatenated to be listed under a column titled Contact Name.
+Once they give you this CSV, download it into Excel and concatenate Address Line 1 and Address Line 2, so that content from both of these fields are in one field (column title: Address), and separated by a ", " (ex. If address line 1 says, "2405 Main Street" and address line 2 says "Suite 304", concatenation should bring together both pieces of content as "2405 Main Street, Suite 304".) First Name and Last Name fields should also be concatenated to be listed under a column titled Contact Name. Lastly, concatenate City, State, and Zip Code so they all appear under one column header in this format: "Avon, CT 06001" -- this is so that all of these pieces of information can be displayed in one line in the info window:
+
+![](https://cloud.githubusercontent.com/assets/12396076/17153902/c294ec0c-534c-11e6-9357-35d17e653083.png)
+
+Do not delete any of the fields you concatenated. You will be able to show only the columns you want to, and you will want to reference the "not concatenated" data.
 
 # Upload Dataset and Create Map
 
+Log in to Carto and at the top of the page, choose "Your Datasets" from the menu. Click the New Dataset button and upload your file. Go back to the dashboard and click the New Map button. You'll be prompted to choose which dataset to use for this map, and then click Create Map.
+
+Toggle to the "Data View" at the top of the page. On one of the column headers, you'll see an Orange "GEO" rectangle -- click on it. Here is where you can decide how to georeference your data set. Choose "Postal Codes" and then use the drop down menus to select the appropriate columns for both questions. Click the checkbox next to "Override all values. Geocode all your rows, even those with geometry data" and then click CONTINUE.
+
+![](https://cloud.githubusercontent.com/assets/12396076/17154214/00e78a90-534e-11e6-93ec-ab7acf218475.png)
+
+1. Title the map and add a description using the copy provided by the campaign lead in the Trello card. You can edit the map name and description by clicking "Edit metadata" in the top left corner of the Map View.
+2. In "Options" in the bottom left corner, turn off the search box, and share options, and turn on the fixed title and fixed description options, as well as the full screen option.
+3. On the right of the screen, yo'll see a gray menu bar, with several icons (a paintbrush, speech bubble, CSS note, etc.) -- click the one that looks like the speech bubble (named infowindow) and turn "on" all the fields that you would want a member to see if they clicked on one of the dots on the map. If you would like the title of the field to appear in the window, add a check to the "title" box next to the toggle switch. (For example, you could have "title" show for address, but no for city, state, and zip code.) Once you have turned on the correct fields and title fields, rearrange the fields so that they appear in the order you want in the info window.
+
+![](https://cloud.githubusercontent.com/assets/12396076/17153388/8e074b26-534a-11e6-91a2-8e0bd6153e2a.png)
+
+4. Make sure that the infowindow will appear when you "Click" and you haven't set settings for "Hover" -- this map needs to work even if people access it on mobile web.
+5. If you want, you can click the paintbrush icon in the same gray menu and change the color and size of the dots on the map.
+6. Click into a few (around 10) of the map's dots and ensure that they are placed where they should be.
 
 
 # Quirks
 
-* zoom in
+* 
 * The best way to map locations from a CSV onto a map is to geo-locate off the zipcode, vs. a street address. This works well because zip codes are always unique, while the Carto software has some issues differentiating "
 zip code v. street address geolocation
 * 
