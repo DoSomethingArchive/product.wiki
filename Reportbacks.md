@@ -51,6 +51,18 @@ Sometimes, members will be unable to submit a reportback or miss the submission 
 
 Once the campaign/competition lead has received all the information that the site requires for reportback submission, they can manually input it into [this form](https://www.dosomething.org/admin/users/rb/add) on the member's behalf. The help text on the form should be followed _exactly_ for the form to work correctly. Sometimes multiple upload attempts are required for the photo to submit.
 
+# Manually Editing Reportback Quantity
+
+Scenario: 
+The member submitted a great photo and caption, but the quantity is off. 
+
+To Fix:
+* While an admin is reviewing the reportbacks, they should right click the submitted time on the far left of the screen, and open the reportback in a new tab.
+* They should mark the file as approved/promoted/excluded.
+* The should save all RB review choices.
+* Immediately after, they can edit the RB quantity by going to https://www.dosomething.org/reportback/RBID/edit (removing the "admin" and adding "/edit") to the URL they opened in a new tab.
+* There, they can scroll down to the quantity, change to the correct quantity, click "update submission"
+
 # Data Structure
 
 Currently, members can only submit one reportback per run of a campaign. However, they can update their reporback any number of times before the campaign closes. This results in a data structure as follows, across two tables in our database:
