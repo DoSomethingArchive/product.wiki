@@ -10,16 +10,18 @@ You can login at: https://nmody.carto.com/login. The username is admin@dosomethi
 
 # Set Up CSV
 
-Maps are created from datasets, which are created from CSVs. Once the campaign lead has 
+Maps are created from datasets, which are created from CSVs. Once the campaign lead has created the list of shelters, they should share you on a Google Spreadsheet or CSV using [this template](https://trello.com/c/Rpjz8hQd/1562-location-finder-request-template) on the FRUGS board. The CSV should be in the following format:
+* All fields should have data included. No fields should be blank, except for if address line 2 is not needed.
+* All data should be formatted the same way (two letter abbreviations for states, or all states written out, for example).
+* The zip code field should include leading zeroes. Please make sure that you have changed the format of the content in this field to "zip code."
+* The CSV must include street address, city, state/province, zip code, and country.
+* There should be no typos, all content in spreadsheet should be double checked for correct spelling and grammar (including capitalizations).
 
-
-1. 
-2. Concatenate
-3. ensure no typos wrong information
+Once they give you this CSV, download it into Excel and concatenate Address Line 1 and Address Line 2, so that content from both of these fields are in one field (column title: Address), and separated by a ", " (ex. If address line 1 says, "2405 Main Street" and address line 2 says "Suite 304", concatenation should bring together both pieces of content as "2405 Main Street, Suite 304".) First Name and Last Name fields should also be concatenated to be listed under a column titled Contact Name.
 
 # Upload Dataset and Create Map
 
-1.
+
 
 # Quirks
 
