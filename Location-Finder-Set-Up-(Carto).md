@@ -6,7 +6,7 @@ Some campaigns require a location finder -- a tool for members to figure out whe
 
 On a map like the one above, members can click on the dot nearest their hometown and find the name of an organization accepting their donations. To create this map for the web experience, we use Carto. (There is a different method used for members to find a location over SMS.)
 
-You can login at: https://nmody.carto.com/login. The username is admin@dosomething.org and the password is stored in LastPass. This software was previously called CartoDB.
+You can login at: carto.com/login. The username is admin@dosomething.org and the password is stored in LastPass. This software was previously called CartoDB.
 
 # Set Up CSV
 
