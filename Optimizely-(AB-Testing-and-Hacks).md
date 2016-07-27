@@ -4,7 +4,7 @@
 
 # Documentation
 
-Optimizely has extremely [robust documentation and forums](https://community.optimizely.com/?type=recent-threads) to answer most all questions about the product. Be sure to Google Search using Optimizely specific terms uses to elicit relevant results (ex. goals, new element, variation, experiment, project, etc.). 
+Optimizely has extremely [robust documentation and forums](https://community.optimizely.com/?type=recent-threads) to answer most all questions about the product. Be sure to Google Search using Optimizely specific terms to elicit relevant results (ex. goals, new element, variation, experiment, project, etc.). 
 
 # Quirks
 
