@@ -3,6 +3,7 @@ Congrats on writing your first campaign! A few important rules and tips before w
 * **Respect help text.** Please consult this wiki and the help text to ensure your content is in the right spot and written in the correct structure. Other products rely on the conventions outlined.
 * **Save your work as you go.** Cause, you know, things happen.
 * **Pretend to be a user.** It's often helpful to have the "Edit" tab up one screen and the "Active" tab open on another. Continuously refresh the "Active" tab to read through content as it would be published to understand how a user would be interacting with it.
+* **Check on mobile.** 40-50% any campaigns' traffic is on mobile. Make sure you are reviewing your campaign on mobile before considering the content final.
 * The "pitch page" is the page that potential members (or members logged in but not yet signed up for the campaign) see when they land on the campaign URL - it shows the header photo, the campaign title, the call to action, everything in the Know It section, the "What You Get" section, and the secondary call to action. The "action page" shows the Know It, Plan It, Do It, and Prove It sections under the header photo, campaign title, and call to action.
 
 Here we go, section by section!
