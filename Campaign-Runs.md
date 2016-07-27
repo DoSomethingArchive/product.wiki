@@ -26,7 +26,7 @@ Fill out the description and title fields, and then type the campaign name in th
 
 ### Timing
 
-These dates determine whether the campaign is open or closed, and group sign up and reportback activity. If the run has no end date selected, the campaign will stay active until the end of time, If the campaign run does have an end date, the campaign will automatically switch to the closed state at 12:05 AM the day after the end date. The dates set here are different than the dates set on the campaign node. 
+These dates determine whether the campaign is open or closed, and group sign up and reportback activity. If the run has no end date selected, the campaign will stay active until the end of time, If the campaign run does have an end date, the campaign will automatically switch to the closed state at 12:05 AM ET the day after the end date. The dates set here are different than the dates set on the campaign node. 
 
 To select an end date, click "Show End Date" and use the dropdown menu to select a date. Be sure the date is correct, and not simply the date that autofills in the field. If the campaign is translated and open across different translations, then the start and end dates must be correctly set for every translation of the run. 
 
