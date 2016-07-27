@@ -30,6 +30,8 @@ Copy and paste the link for the campaign's impact sheet in this field. Make sure
 #### Cover Image
 This is uploaded by the creative team. If a photo is uploaded to the site but not associated with your campaign, start typing the image's name and you will be provided with a menu of options to select from. This image appears anywhere the campaign is referenced - the homepage, the campaign finder, the "Explore Campaigns" page (dosomething.org/campaigns), campaign collections, and the email digest.
 
+Make sure the image has both a landscape and square crop uploaded as we use both crops to represent the campaign in various places on the site on different devices.
+
 ## Pitch Page Additional Info
 **Both** of the following fields must be filled out for each campaign. They provide a user more context, explicitly call out the value add of signing up, increase conversion, and help optimize pitch pages for search engines (Search engines can only crawl content before a log in form, so by filling the fields out, you create more content for the search engines to crawl). If only one field is filled out, none of the pitch page content (problem, solution, what you get, secondary call to action) will appear on the pitch page and the campaign's conversion rate will suffer.
 
