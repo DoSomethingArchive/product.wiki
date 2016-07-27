@@ -22,7 +22,7 @@ You must select one of these two options, as the active template will change dep
 * **SMS Game** This is the category for SMS experiences like The Bully Text and Science Sleuth.
 
 #### Campaign Status
-This state of this field (Active or Closed) is determined by the dates set on the run associated with the campaign. If the end date of the run is before the current date, the campaign will appear in the closed state. If the end date of a run is in the future or not set, the campaign will appear in the active state. Refer to runs here and closing campaigns here.
+This state of this field (Active or Closed) is determined by the dates set on the run associated with the campaign. If the end date of the run is before the current date, the campaign will appear in the closed state. If the end date of a run is in the future or not set, the campaign will appear in the active state. Refer to [runs here](https://github.com/DoSomething/product/wiki/Campaign-Runs) and closing campaigns here.
 
 #### Proof of Impact 
 Copy and paste the link for the campaign's impact sheet in this field. Make sure that the document is at least viewable by everyone at DoSomething.org, if not editable.
