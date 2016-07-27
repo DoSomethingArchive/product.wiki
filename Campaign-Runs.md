@@ -22,7 +22,7 @@ For these different scenarios, we want to group activity in a meaningful way. Fo
 To set up a run on a new campaign, you first need to [create a campaign](https://github.com/DoSomething/product/wiki/Campaign-Template-Overview). Then, create a new run in the Drupal configuration by going to Content > Add Content > Campaign Run while logged in as an admin.
 
 ### Basic Info
-Fill out the description and title fields, and then type the campaign name in the "campaign" field slowly, and then choose the correct campaign in the dropdown menu.
+Fill out the description and title fields, and then type the campaign name in the "campaign" field slowly. A list of campaigns that match what you've entered thus far will appear and you can then choose the correct campaign in the dropdown menu.
 
 ### Timing
 
