@@ -44,7 +44,7 @@ Toggle to the "Data View" at the top of the page. On one of the column headers, 
 4. Make sure that the infowindow will appear when you "Click" and you haven't set settings for "Hover" -- this map needs to work even if people access it on mobile web.
 5. If you want, you can click the paintbrush icon in the same gray menu and change the color and size of the dots on the map.
 6. Click into a few (around 10) of the map's dots and ensure that they are placed where they should be.
-7. Publish the map using the button in the top right corner of the Map View. Share the link with the campaigns lead to publish on the site.
+7. Publish the map using the button in the top right corner of the Map View. Share the link with the campaigns lead to publish on the site. You should click on "Go to map" on the Embed It option -- share that URL with the campaign lead.
 
 # Quirks
 
