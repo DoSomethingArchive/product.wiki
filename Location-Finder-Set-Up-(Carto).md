@@ -36,7 +36,7 @@ Toggle to the "Data View" at the top of the page. On one of the column headers, 
 ![](https://cloud.githubusercontent.com/assets/12396076/17154214/00e78a90-534e-11e6-93ec-ab7acf218475.png)
 
 1. Title the map and add a description using the copy provided by the campaign lead in the Trello card. You can edit the map name and description by clicking "Edit metadata" in the top left corner of the Map View.
-2. In "Options" in the bottom left corner, turn off the search box, and share options, and turn on the fixed title and fixed description options, as well as the full screen option.
+2. In "Options" in the bottom left corner, these should all be turned on: fixed title, fixed description, zoom, legends, full screen.
 3. On the right of the screen, yo'll see a gray menu bar, with several icons (a paintbrush, speech bubble, CSS note, etc.) -- click the one that looks like the speech bubble (named infowindow) and turn "on" all the fields that you would want a member to see if they clicked on one of the dots on the map. If you would like the title of the field to appear in the window, add a check to the "title" box next to the toggle switch. (For example, you could have "title" show for address, but no for city, state, and zip code.) Once you have turned on the correct fields and title fields, rearrange the fields so that they appear in the order you want in the info window.
 
 ![](https://cloud.githubusercontent.com/assets/12396076/17153388/8e074b26-534a-11e6-91a2-8e0bd6153e2a.png)
