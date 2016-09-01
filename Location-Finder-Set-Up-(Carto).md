@@ -17,7 +17,14 @@ Maps are created from datasets, which are created from CSVs. Once the campaign l
 * The CSV must include street address, city, state/province, zip code, and country.
 * There should be no typos, all content in spreadsheet should be double checked by the campaign lead for correct spelling and grammar (including capitalizations).
 
-Once they give you this CSV, download it into Excel and concatenate Address Line 1 and Address Line 2, so that content from both of these fields are in one field (column title: Address), and separated by a ", " (ex. If address line 1 says, "2405 Main Street" and address line 2 says "Suite 304", concatenation should bring together both pieces of content as "2405 Main Street, Suite 304".) First Name and Last Name fields should also be concatenated to be listed under a column titled Contact Name. Lastly, concatenate City, State, and Zip Code so they all appear under one column header in this format: "Avon, CT 06001" -- this is so that all of these pieces of information can be displayed in one line in the info window:
+Once they give you this CSV, download, and do some cleaning on the file. Recommended cleanings:
+* Trim fields
+* Make sure leading zero in the zip is showing up
+* Check "extension" language (looking for consistency)
+* Check phone number is formatted the same
+* General capitalization
+
+Concatenate Address Line 1 and Address Line 2, so that content from both of these fields are in one field (column title: Address), and separated by a ", " (ex. If address line 1 says, "2405 Main Street" and address line 2 says "Suite 304", concatenation should bring together both pieces of content as "2405 Main Street, Suite 304".) First Name and Last Name fields should also be concatenated to be listed under a column titled Contact Name. Lastly, concatenate City, State, and Zip Code so they all appear under one column header in this format: "Avon, CT 06001" -- this is so that all of these pieces of information can be displayed in one line in the info window:
 
 ![](https://cloud.githubusercontent.com/assets/12396076/17153902/c294ec0c-534c-11e6-9357-35d17e653083.png)
 
@@ -29,11 +36,13 @@ Log in to Carto and at the top of the page, choose "Your Datasets" from the menu
 
 ![](  https://cloud.githubusercontent.com/assets/12396076/17155689/318145aa-5354-11e6-8543-d04e659e7d84.png)
 
-Click the New Dataset button and upload your file by clicking Connect Dataset. Go back to the dashboard and click the New Map button. You'll be prompted to choose which dataset to use for this map, and then click Create Map.
+Click the New Dataset button and upload your file by clicking Connect Dataset. Go back to the dashboard, look in the top nav drop-down and click the New Map button. You'll be prompted to choose which dataset to use for this map, and then click Create Map.
 
 Toggle to the "Data View" at the top of the page. On one of the column headers, you'll see an Orange "GEO" rectangle -- click on it. Here is where you can decide how to georeference your data set. Choose "Postal Codes" and then use the drop down menus to select the appropriate columns for both questions. Click the checkbox next to "Override all values. Geocode all your rows, even those with geometry data" and then click CONTINUE.
 
 ![](https://cloud.githubusercontent.com/assets/12396076/17154214/00e78a90-534e-11e6-93ec-ab7acf218475.png)
+
+Sometimes not all the rows will be geo-coded via Postal Codes, you might have to use a different option to geo-code.
 
 1. Title the map and add a description using the copy provided by the campaign lead in the Trello card. You can edit the map name and description by clicking "Edit metadata" in the top left corner of the Map View.
 2. In "Options" in the bottom left corner, these should all be turned on: fixed title, fixed description, zoom, legends, full screen.
