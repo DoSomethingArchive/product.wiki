@@ -14,6 +14,16 @@ After the campaigns and content team has let you know which format they prefer a
 
 Make sure that you, the campaigns team, the content team, and the creative team have all synced on the language and aesthetic of the homepage. For example, for the Orlando takeover, the largest tile on the homepage showed the dummy campaign's actual title and call to action while the video played in the background. However, the four resource tiles had the description (ex. Crisis hotlines and other resources to start the healing process) within the image itself, so we turned off the dummy campaign's title and call to action using Optimizely. By syncing on these distinctions up front, you and the creative team will not have to redo assets later in the process. 
 
+# Turning Off the Gradient in Optimizely
+1. Create an experiment
+2. Click "Options"
+3. Select "Experiment CSS"
+4. Put this there
+
+.gallery li:nth-of-type(1) .tile > .wrapper:before { background: none };
+
+5. Save
+
 # Dummy Campaigns
 
 Currently, the homepage can [only reference](https://www.dosomething.org/us/node/1141/edit) campaign nodes for display. For this reason, to display content that is not a campaign in a tile, you'll need to create "dummy campaigns" to reference on the backend. Note: "dummy campaign" means [creating a campaign](https://www.dosomething.org/us/node/add/campaign) with only the required fields filled out and a cover photo referenced, so that an image appears when the node is referenced on the homepage.
