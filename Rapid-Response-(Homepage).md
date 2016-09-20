@@ -14,6 +14,8 @@ After the campaigns and content team has let you know which format they prefer a
 
 Make sure that you, the campaigns team, the content team, and the creative team have all synced on the language and aesthetic of the homepage. For example, for the Orlando takeover, the largest tile on the homepage showed the dummy campaign's actual title and call to action while the video played in the background. However, the four resource tiles had the description (ex. Crisis hotlines and other resources to start the healing process) within the image itself, so we turned off the dummy campaign's title and call to action using Optimizely. By syncing on these distinctions up front, you and the creative team will not have to redo assets later in the process. 
 
+The campaign title and call to action can easily be removed within Optimizely's editor by right clicking and removing each of the elements.
+
 # Turning Off the Gradient in Optimizely
 1. Create an experiment
 2. Click "Options"
@@ -52,16 +54,6 @@ A vanity URL like dosomething.org/[name] needs to be set up to redirect people h
 For this type of response, you will likely be linking out from the homepage tiles to other sites. For Orlando, the four resource tiles linked out to three of our blog posts on Medium and one third party site with a list of vigils.
 
 Redirects can only be set up once you have determined both the dummy campaign URL and the destination URL. Once the dummy campaigns are set up, create [a spreadsheet](https://docs.google.com/a/dosomething.org/spreadsheets/d/1JBTiCdBvK3QRz35muLnAewmqxSk0hvIDke-SZd4aQRA/edit?usp=sharing) with both URLs for the DevOps team to reference to set up redirects. If the response is going to be appear on more than one translated experience (GL EN, BR PR, MX SP), make sure that you've taken note of this in the spreadsheet and similarly advised the DevOps team of the global URL needs.
-
-# Optimizely
-
-For the second type of homepage takeover, we used Optimizely to remove the campaign title, call to action, and black overlays (with the help of a dev) from the four multicolored resource tiles. The campaign title and call to action can easily be removed within Optimizely's editor by right clicking and removing each of the elements. The removal of the black overlay requires CSS from a dev:
-
-`.finder--results .gallery.-featured li:nth-of-type(2) .wrapper:before {
-  background-image: none !important;
-}`
-
-(Dave, I think this CSS is only for tile 2 -- can you amend it to be more versatile?)
 
 # Test
 
