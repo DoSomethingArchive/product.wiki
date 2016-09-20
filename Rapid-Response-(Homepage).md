@@ -22,7 +22,7 @@ Make sure that you, the campaigns team, the content team, and the creative team 
 
 .gallery li:nth-of-type(#) .tile > .wrapper:before { background: none };
 
-5. Save
+Save
 
 # Dummy Campaigns
 
