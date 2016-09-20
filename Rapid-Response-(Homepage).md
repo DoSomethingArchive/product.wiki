@@ -18,9 +18,9 @@ Make sure that you, the campaigns team, the content team, and the creative team 
 1. Create an experiment
 2. Click "Options"
 3. Select "Experiment CSS"
-4. Put this there
+4. Here's the CSS you will use, replace the # with the number of the tile that you want to remove the gradient on. For example, the big first tile would be a 1
 
-.gallery li:nth-of-type(1) .tile > .wrapper:before { background: none };
+.gallery li:nth-of-type(#) .tile > .wrapper:before { background: none };
 
 5. Save
 
