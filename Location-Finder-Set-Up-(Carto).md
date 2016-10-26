@@ -84,6 +84,7 @@ Say you wanted to show two different sets of data, Data A and Data B, and allow 
 5. You know should see both datasets on the map. To turn on toggle, follow the next steps.
 6. Click Options in the bottom right.
 7. Make sure "Layer Selector" is turned on (blue)
+![screen shot 2016-10-26 at 2 50 10 pm](https://cloud.githubusercontent.com/assets/2658867/19740108/821df740-9b8b-11e6-92e8-df13de6cef6b.png)
 8. You should see "Visible Layers" in the top section of your map
 9. Click "Publish" in the top right
 10. Copy and paste the link in a new tab; try out your toggle!
@@ -92,6 +93,9 @@ Note:
 * You can't change the text of "Visible Layers"
 * If you want to change what the layer name appears as on the toggle, you need to change the name of the Dataset(s)
 * If you want to default show a specific layer, you'll need to hide the layer from the right sidebar.
+
+![screen shot 2016-10-26 at 2 39 51 pm](https://cloud.githubusercontent.com/assets/2658867/19740094/6c175be4-9b8b-11e6-9328-375311ecebf6.png)
+
 
 # Documentation + Support
 
