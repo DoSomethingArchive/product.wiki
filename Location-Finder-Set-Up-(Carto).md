@@ -74,20 +74,22 @@ Woot! 🎉
 
 Say you wanted to show two different sets of data, Data A and Data B, and allow the user to toggle between them. You totally can!
 
-1. Follow the instructions above for uploading datasets
-2. Create the map with the first dataset
-3. In the right section, click Add a Layer
+* Follow the instructions above for uploading datasets
+* Create the map with the first dataset
+* In the right section, click Add a Layer
 
 ![screen shot 2016-10-26 at 2 35 12 pm](https://cloud.githubusercontent.com/assets/2658867/19740037/2f9cc00a-9b8b-11e6-9194-21040121d3fe.png)
 
-4. Select the second dataset
-5. You know should see both datasets on the map. To turn on toggle, follow the next steps.
-6. Click Options in the bottom right.
-7. Make sure "Layer Selector" is turned on (blue)
+*  Select the second dataset
+* You know should see both datasets on the map. To turn on toggle, follow the next steps.
+* Click Options in the bottom right.
+* Make sure "Layer Selector" is turned on (blue)
+
 ![screen shot 2016-10-26 at 2 50 10 pm](https://cloud.githubusercontent.com/assets/2658867/19740108/821df740-9b8b-11e6-92e8-df13de6cef6b.png)
-8. You should see "Visible Layers" in the top section of your map
-9. Click "Publish" in the top right
-10. Copy and paste the link in a new tab; try out your toggle!
+
+* You should see "Visible Layers" in the top section of your map
+* Click "Publish" in the top right
+* Copy and paste the link in a new tab; try out your toggle!
 
 Note:
 * You can't change the text of "Visible Layers"
