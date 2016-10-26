@@ -77,6 +77,9 @@ Say you wanted to show two different sets of data, Data A and Data B, and allow 
 1. Follow the instructions above for uploading datasets
 2. Create the map with the first dataset
 3. In the right section, click Add a Layer
+
+![screen shot 2016-10-26 at 2 35 12 pm](https://cloud.githubusercontent.com/assets/2658867/19740037/2f9cc00a-9b8b-11e6-9194-21040121d3fe.png)
+
 4. Select the second dataset
 5. You know should see both datasets on the map. To turn on toggle, follow the next steps.
 6. Click Options in the bottom right.
