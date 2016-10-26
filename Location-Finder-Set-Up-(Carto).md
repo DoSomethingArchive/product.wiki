@@ -70,6 +70,26 @@ On the far left of any row, you can hover over the empty cell and bring up a men
 
 Woot! 🎉 
 
+# Allowing Users to Toggle Between Two Datasets (Layers)
+
+Say you wanted to show two different sets of data, Data A and Data B, and allow the user to toggle between them. You totally can!
+
+1. Follow the instructions above for uploading datasets
+2. Create the map with the first dataset
+3. In the right section, click Add a Layer
+4. Select the second dataset
+5. You know should see both datasets on the map. To turn on toggle, follow the next steps.
+6. Click Options in the bottom right.
+7. Make sure "Layer Selector" is turned on (blue)
+8. You should see "Visible Layers" in the top section of your map
+9. Click "Publish" in the top right
+10. Copy and paste the link in a new tab; try out your toggle!
+
+Note:
+* You can't change the text of "Visible Layers"
+* If you want to change what the layer name appears as on the toggle, you need to change the name of the Dataset(s)
+* If you want to default show a specific layer, you'll need to hide the layer from the right sidebar.
+
 # Documentation + Support
 
 As we pay for the software, we have some level of customer support. Use it!
