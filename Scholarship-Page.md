@@ -1,0 +1,1 @@
+To hack the scholarship page, please refer to [these](https://docs.google.com/document/d/1_1Cq4fvbyqavCqG8c0F5ZMOnr6AovLV3RiuzlXfIy3U/edit#heading=h.r7t77g3jnbng) instructions.
