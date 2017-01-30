@@ -45,5 +45,7 @@ Overview (fantini)
 ##Mobile App
 [Mobile App](https://github.com/DoSomething/product/wiki/Mobile-App)
 
+## Scholarship Page
+[Scholarship Hack] (https://github.com/DoSomething/product/wiki/Scholarship-Page)
 ##Other
 [Optimizely](https://github.com/DoSomething/product/wiki/Optimizely-(AB-Testing-and-Hacks))
