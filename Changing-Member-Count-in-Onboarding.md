@@ -12,4 +12,8 @@
 12. Assign to a developer 
 13. Once you've received approval, then you merge the pull request
 14. Then you delete your branch
-15. Go to the #Deploys channel and release your patch: @george release phoenix patch
+15. Go to the #deploys channel and release your patch: @george release phoenix patch
+16. This will put your change onto staging.dosomething.org
+17. Check your change
+18. Sync w/ Jen/Mike if you need this deployed to Thor and Production. Otherwise, this change will appear after the next production deploy (M-Th, 930am)
+
