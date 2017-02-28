@@ -26,6 +26,9 @@ Closed state  (nami)
 [Header/Footer](https://github.com/DoSomething/product/wiki/Header-Footer-edit)  
 [Rapid Response](https://github.com/DoSomething/product/wiki/Rapid-Response-(Homepage))
 
+##Onboarding
+[Updating Member Count](https://github.com/DoSomething/product/wiki/Changing-Member-Count-in-Onboarding)
+
 ##Search
 [Search Design](https://github.com/DoSomething/product/wiki/Search-Design)  
 Overview (fantini)  
