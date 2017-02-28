@@ -10,4 +10,6 @@
 10. Fill out the 'Update' and 'Description' field as well. These could be similar to the branch name and provides more context to the change.
 11. Click 'Commit Changes'
 12. Assign to a developer 
-
+13. Once you've received approval, then you merge the pull request
+14. Then you delete your branch
+15. Go to the #Deploys channel and release your patch: @george release phoenix patch
