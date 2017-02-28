@@ -78,16 +78,3 @@ The campaigns template has the following tabs for admins. If you don't see one o
 * The inbox displays unreviewed reportbacks, starting with the oldest first. If there are more than 25 reportbacks, they are displayed over multiple pages.
 * The reviewed tab allows editors to sort by different status to view which reportbacks are approved, promoted, etc.
 * Documentation on Reviewing Reportbacks
-
-### Editing the Gradient of the Hero Image
-* You'll need to do this in Optimizely
-* Create an experiment
-* Click "Options"
-* Select "Experiment CSS"
-* Here's the CSS you will use
-
-.header.-hero:before { background: none }
-
-However, this isn't great for the white font in the Title and CTA. Here's CSS for a semi-gradient:
-
-.header.-hero:before { background: linear-gradient(transparent 40%, rgba(0, 0, 0, .1) 70%, rgba(0, 0, 0, .4) 97%, rgba(0, 0, 0, .65)) }
