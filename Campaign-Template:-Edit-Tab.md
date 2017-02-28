@@ -296,7 +296,7 @@ Write a short bio of the member, limited to 250 characters.
 
 Ask the creative team to add a photo of a member who created the campaign by going to their user profile and the Edit Info tab.
 
-### Editing the Gradient of the Hero Image
+## Editing the Gradient of the Hero Image
 * You'll need to do this in Optimizely
 * Create an experiment
 * Click "Options"
