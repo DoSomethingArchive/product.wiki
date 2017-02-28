@@ -15,5 +15,5 @@
 15. Go to the #deploys channel and release your patch: @george release phoenix patch
 16. This will put your change onto staging.dosomething.org
 17. Check your change
-18. Sync w/ Jen/Mike if you need this deployed to Thor and Production. Otherwise, this change will appear after the next production deploy (M-Th, 930am)
+18. Sync w/ Jen or Mike if you need this deployed to Thor and Production. Otherwise, this change will appear after the next production deploy (M-Th, 930am)
 
