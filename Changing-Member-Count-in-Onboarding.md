@@ -1,0 +1,15 @@
+1. Go to the [Phoenix Repo](https://github.com/DoSomething/phoenix)
+2. Click on '[lib]'(https://github.com/DoSomething/phoenix/tree/dev/lib)
+3. Click on '[themes/dosomething/paraneue_dosomethin]'(https://github.com/DoSomething/phoenix/tree/dev/lib/themes/dosomething/paraneue_dosomething)
+4. Click on '[js]'(https://github.com/DoSomething/phoenix/tree/dev/lib/themes/dosomething/paraneue_dosomething/js)
+5. Click on '[components]'(https://github.com/DoSomething/phoenix/tree/dev/lib/themes/dosomething/paraneue_dosomething/js/components)
+6. Find '[ReportbackItemsSlide.js]'(https://github.com/DoSomething/phoenix/blob/dev/lib/themes/dosomething/paraneue_dosomething/js/components/ReportbackItemsSlide.js)
+7. Click the pencil in the top right to edit the file
+8. Make the change
+9. When you're done, scroll to the bottom and name your branch (*you must make a branch because this change needs to be approved by a developer before it's applied to the actual site*). You should give your branch a descriptive name.
+10. Fill out the 'Update' and 'Description' field as well. These could be similar to the branch name and provides more context to the change.
+11. Click 'Commit Changes'
+12. Assign to a developer 
+
+
+updating member count: lib —> themes/dosomething/paraneue_dosomething —> js —> components —> find the right one
