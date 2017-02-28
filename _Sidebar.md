@@ -8,8 +8,8 @@
   
 ##Campaigns 
 [Campaigns Design](https://github.com/DoSomething/product/wiki/Campaign-Template-Design)  
-[Creation + Template Overview + Hero Image Edits](https://github.com/DoSomething/product/wiki/Campaign-Template-Overview)  
-[Edit a Campaign](https://github.com/DoSomething/product/wiki/Campaign-Template:-Edit-Tab)  
+[Creation + Template Overview](https://github.com/DoSomething/product/wiki/Campaign-Template-Overview)  
+[Edit a Campaign + Hero Image](https://github.com/DoSomething/product/wiki/Campaign-Template:-Edit-Tab)  
 [Hot + Win Module](https://github.com/DoSomething/product/wiki/Hot-Module-and-Win-Module)  
 [Custom Settings](https://github.com/DoSomething/product/wiki/Campaign-Template:-Custom-Settings)     
 Action Guides   
