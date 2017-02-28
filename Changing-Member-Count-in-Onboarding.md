@@ -11,5 +11,3 @@
 11. Click 'Commit Changes'
 12. Assign to a developer 
 
-
-updating member count: lib —> themes/dosomething/paraneue_dosomething —> js —> components —> find the right one
