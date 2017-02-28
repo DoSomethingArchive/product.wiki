@@ -296,5 +296,18 @@ Write a short bio of the member, limited to 250 characters.
 
 Ask the creative team to add a photo of a member who created the campaign by going to their user profile and the Edit Info tab.
 
+### Editing the Gradient of the Hero Image
+* You'll need to do this in Optimizely
+* Create an experiment
+* Click "Options"
+* Select "Experiment CSS"
+* Here's the CSS you will use
+
+.header.-hero:before { background: none }
+
+However, this isn't great for the white font in the Title and CTA. Here's CSS for a semi-gradient:
+
+.header.-hero:before { background: linear-gradient(transparent 40%, rgba(0, 0, 0, .1) 70%, rgba(0, 0, 0, .4) 97%, rgba(0, 0, 0, .65)) }
+
 ## Additional Info
 This section should only be filled out if a campaign is active and you want to include timely or specific content for signed up members in their email digest. This copy should be erased after the email digest goes out that week.
