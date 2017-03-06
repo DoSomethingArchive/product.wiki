@@ -5,7 +5,12 @@ In the past, we have taken over our homepage in two different ways for rapid res
 [dosomething.org/charleston](dosomething.org/charleston)
 ![](https://cloud.githubusercontent.com/assets/12396076/17086030/aad0f59a-51b5-11e6-985e-98d7fc51faa0.png) 
 
-For a full-page homepage takeover like this, you can refer to this https://github.com/DoSomething/charleston and loop in DevOps as soon as possible. Dave and Morgan have worked on this in the past. Here's an example DevOps request: https://github.com/DoSomething/devops/issues/247
+For a full-page homepage takeover like this, you can refer to this https://github.com/DoSomething/charleston and loop in DevOps as soon as possible. Dave and Morgan have worked on this in the past. Here's an example DevOps request: https://github.com/DoSomething/devops/issues/247. You will need to:
+
+1. Create an issue in DevOps
+2. Notify Morgan in the Slack #devops channel
+3. Add this to the Tech Dates calendar
+4. Keep updating the issue you created with additional information
 
 Another is the takeover of one to several tiles on the page, like we did for the tragedy in Orlando, FL, which had a member voices tile alongside 4 tiles housing resources to cope with the tragedy. As as note, the homepage can show either 9 tiles or 5 tiles, depending on how many campaigns are referenced on [the backend](https://thor.dosomething.org/us/node/1141/edit) of the site.
 
