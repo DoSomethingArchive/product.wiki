@@ -1,9 +1,11 @@
 # What You Need
 
-In the past, we have taken over our homepage in two different ways for rapid response. One is the full page takeover like we did for the tragedy in Charleston, SC.
+In the past, we have taken over our homepage in two different ways for rapid response. One is the full page takeover like we did for the tragedy in Charleston, SC where we updated the page throughout the day with new quotes.
 
 [dosomething.org/charleston](dosomething.org/charleston)
 ![](https://cloud.githubusercontent.com/assets/12396076/17086030/aad0f59a-51b5-11e6-985e-98d7fc51faa0.png) 
+
+For a full-page homepage takeover like this, you can refer to this https://github.com/DoSomething/charleston and loop in DevOps as soon as possible. Dave and Morgan have worked on this in the past. Here's an example DevOps request: https://github.com/DoSomething/devops/issues/247
 
 Another is the takeover of one to several tiles on the page, like we did for the tragedy in Orlando, FL, which had a member voices tile alongside 4 tiles housing resources to cope with the tragedy. As as note, the homepage can show either 9 tiles or 5 tiles, depending on how many campaigns are referenced on [the backend](https://thor.dosomething.org/us/node/1141/edit) of the site.
 
@@ -42,8 +44,7 @@ Generally, campaign nodes can be referenced on the homepage without being publis
 If you need a video tile, send the [Charleston video tile node](https://www.dosomething.org/node/5464/edit) to the creative team as an example, and have them send you the link to the image node when all assets have been uploaded. Remind the team that the video must be less than 2 MB to be uploaded to the node.
 
 # Redirects
-
-Currently, redirect requests go to Morgan and/or the DevOps team to set up in Fastly.
+Most redirects happen in Nightwing, but for Takeover Type 1, you will need to loop in DevOps. Traditionally this has been handled by Morgan. Example issue: https://github.com/DoSomething/devops/issues/247
 
 ## Takeover Type 1 (Charleston)
 
