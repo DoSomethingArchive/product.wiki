@@ -1,8 +1,8 @@
 # What You Need
 
-In the past, we have taken over our homepage in two different ways for rapid response. One is the full page takeover like we did for the tragedy in Charleston, SC where we updated the page throughout the day with new quotes.
+In the past, we have taken over our homepage in two different ways for rapid response. One is the full page takeover like we did for the tragedy in Charleston, SC where we updated the page throughout the day with new quotes and when you clicked on the page, it linked out to a blog post. 
 
-[dosomething.org/charleston](www.dosomething.org/charleston)
+[https://www.dosomething.org/charleston](https://www.dosomething.org/charleston)
 ![](https://cloud.githubusercontent.com/assets/12396076/17086030/aad0f59a-51b5-11e6-985e-98d7fc51faa0.png) 
 
 For a full-page homepage takeover like this, you can refer to this https://github.com/DoSomething/charleston and loop in DevOps as soon as possible. Dave and Morgan have worked on this in the past. Here's an example DevOps request: https://github.com/DoSomething/devops/issues/247. You will need to:
@@ -52,8 +52,14 @@ If you need a video tile, send the [Charleston video tile node](https://www.doso
 Most redirects happen in Nightwing, but for Takeover Type 1, you will need to loop in DevOps. Traditionally this has been handled by Morgan. Example issue: https://github.com/DoSomething/devops/issues/247
 
 ## Takeover Type 1 (Charleston)
+You don't need to create a dummy campaign for this full homepage takeover. You will need a vanity URL like dosomething.org/[name-whatever-you-want] for the day after the homepage takeover so that people can still see our response. 
 
-A vanity URL like dosomething.org/[name] needs to be set up to redirect people hitting the homepage URL to the voices screen. Generally, the URL is one that lives on even if the homepage is returned to normal -- as in, people can still access dosomething.org/charleston to see our response to the tragedy. (Dave, can you make this part make more sense? What exactly does that vanity URL point at?)
+Again, for a full-page homepage takeover like this, you can refer to this https://github.com/DoSomething/charleston and loop in DevOps as soon as possible. Dave and Morgan have worked on this in the past. Here's an example DevOps request: https://github.com/DoSomething/devops/issues/247. You will need to:
+
+1. Create an issue in DevOps
+2. Notify Morgan in the Slack #devops channel
+3. Add this to the Tech Dates calendar
+4. Keep updating the issue you created with additional information
 
 ## Takeover Type 2 (Orlando)
 
