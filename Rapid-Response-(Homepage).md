@@ -6,14 +6,17 @@ In the past, we have taken over our homepage in two different ways for rapid res
 -**CHECK WHAT KINDS OF URLS WILL BE SENT OUT BECAUSE UTM PARAMETERS COULD AFFECT REDIRECTS AND WHAT SOMEONE SEES.**
 
 -**CHECK WITH MESSAGING FOR NICHE/MOBILE COMMONS IMPACT**
+What happened with the last homepage takeover was that "Just to note this here, part of the SMS process errors we saw were related to Gambit having an auth'd session to Phoenix (which worked, but new logins wouldn't during the query URI Fastly issue), and SMS continued to flow until Gambit restarted because of a deploy :puppet: made that initiated a service restart and new Auth request that then didn't go through." (via: https://dosomething.slack.com/archives/devops/p1489002473500810)
 
 
 [https://www.dosomething.org/charleston](https://www.dosomething.org/charleston)
 ![](https://cloud.githubusercontent.com/assets/12396076/17086030/aad0f59a-51b5-11e6-985e-98d7fc51faa0.png) 
 
-For a full-page homepage takeover like this, you can refer to this https://github.com/DoSomething/charleston and loop in DevOps as soon as possible. Dave and Morgan have worked on this in the past. Here's an example DevOps request: https://github.com/DoSomething/devops/issues/247. You will need to:
+For a full-page homepage takeover like this, you can refer to this https://github.com/DoSomething/charleston and loop in DevOps as soon as possible. Dave and Morgan have worked on this in the past. Here's an example DevOps request: https://github.com/DoSomething/devops/issues/247 - this issue also includes some of the information about the redirect bugs that popped up. 
 
-1. Create an issue in DevOps
+You will need to:
+
+1. Create an issue in DevOps - if you will be promoting the URL with UTMs, you will need to include this information in the issue along with a link to https://docs.fastly.com/guides/vcl/miscellaneous-VCL-extensions. 
 2. Notify Morgan in the Slack #devops channel
 3. Add this to the Tech Dates calendar
 4. Keep updating the issue you created with additional information
