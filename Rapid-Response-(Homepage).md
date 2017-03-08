@@ -2,6 +2,9 @@
 
 In the past, we have taken over our homepage in two different ways for rapid response. One is the full page takeover like we did for the tragedy in Charleston, SC where we updated the page throughout the day with new quotes and when you clicked on the page, it linked out to a blog post. 
 
+**CHECK WHAT KINDS OF URLS WILL BE SENT OUT - UTM PARAMETERS COULD AFFECT REDIRECTS AND WHAT SOMEONE SEES.**
+
+
 [https://www.dosomething.org/charleston](https://www.dosomething.org/charleston)
 ![](https://cloud.githubusercontent.com/assets/12396076/17086030/aad0f59a-51b5-11e6-985e-98d7fc51faa0.png) 
 
