@@ -5,7 +5,7 @@ In the past, we have taken over our homepage in two different ways for rapid res
 ## IMPORTANT THINGS
 -**CHECK WHAT KINDS OF URLS WILL BE SENT OUT - UTM PARAMETERS COULD AFFECT REDIRECTS AND WHAT SOMEONE SEES.**
 
--**CHECK WITH MESSAGING FOR NICHE/MOBILE COMMONS IMPACT**
+-**CHECK WITH MESSAGING FOR NICHE/MOBILE COMMONS IMPACT.**
 
 
 [https://www.dosomething.org/charleston](https://www.dosomething.org/charleston)
