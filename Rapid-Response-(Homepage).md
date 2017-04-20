@@ -21,6 +21,8 @@ You will need to:
 3. Add this to the Tech Dates calendar
 4. Keep updating the issue you created with additional information
 
+If you want the content to live on its own page like https://www.dosomething.org/international-womens-day, you will need to submit a separate request, for example: https://github.com/DoSomething/devops/issues/252#issuecomment-295777051
+
 Another is the takeover of one to several tiles on the page, like we did for the tragedy in Orlando, FL, which had a member voices tile alongside 4 tiles housing resources to cope with the tragedy. As as note, the homepage can show either 9 tiles or 5 tiles, depending on how many campaigns are referenced on [the backend](https://thor.dosomething.org/us/node/1141/edit) of the site.
 
 *Note:* this is a quick recreation of the Orlando homepage for the purposes of this guide. On the day itself, we removed the black overlays and copy on the four multicolored resource tiles via Optimizely (ex. We removed "Get Help // Crisis hotlines and other resources to start the healing process."). 
