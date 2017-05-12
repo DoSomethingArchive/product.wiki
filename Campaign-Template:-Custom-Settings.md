@@ -145,3 +145,6 @@ Also note that if you'd like to access this information, make a request of the d
     - Note: if you'd like to change this copy it will change for *all campaigns* asking this question.
 
 ![image](https://cloud.githubusercontent.com/assets/6330971/7712047/d954004c-fe3c-11e4-9888-fe1b0a5ccf60.png)
+
+### Affiliate Configurations
+Instructions to implement the opt-out on a campaign here: https://docs.google.com/document/d/1vs0w5dh5ndtRBxFjTMrwt4ltSQihxnp4JRsv8uITBrU/edit
