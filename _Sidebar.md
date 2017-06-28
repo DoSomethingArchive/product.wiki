@@ -19,7 +19,6 @@
 [Translations](https://github.com/DoSomething/product/wiki/Campaign-Translations)  
 [Runs](https://github.com/DoSomething/product/wiki/Campaign-Runs)  
 [Location Finder](https://github.com/DoSomething/product/wiki/Location-Finder-Set-Up-(Carto))  
-Closed state  (nami)  
 
 ## Homepage
 [Finder Design](https://github.com/DoSomething/product/wiki/Finder-Design)        
@@ -53,6 +52,7 @@ Closed state  (nami)
 [Mobile App](https://github.com/DoSomething/product/wiki/Mobile-App)
 
 ## Scholarship Page
-[Scholarship Hack] (https://github.com/DoSomething/product/wiki/Scholarship-Page)
-##Other
+[Scholarship Hack](https://github.com/DoSomething/product/wiki/Scholarship-Page)
+
+## Other
 [Optimizely](https://github.com/DoSomething/product/wiki/Optimizely-(AB-Testing-and-Hacks))
