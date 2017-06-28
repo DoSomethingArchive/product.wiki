@@ -1,4 +1,4 @@
-##Design Process
+## Design Process
 [Process Overview](https://github.com/DoSomething/product/wiki/Process-Overview)  
 [Design Brief Template](https://github.com/DoSomething/product/wiki/Design-Brief-Template)   
 [RACI Matrix Template](https://github.com/DoSomething/product/wiki/Raci-Matrix-Template)   
@@ -6,7 +6,7 @@
 [Github Issue Template](https://github.com/DoSomething/product/wiki/Github-Issue-Template)  
 [Archived Product Wiki](https://sites.google.com/a/dosomething.org/dosomethinguxwiki/home)   
   
-##Campaigns 
+## Campaigns 
 [Campaigns Design](https://github.com/DoSomething/product/wiki/Campaign-Template-Design)  
 [Creation + Template Overview](https://github.com/DoSomething/product/wiki/Campaign-Template-Overview)  
 [Edit a Campaign + Hero Image](https://github.com/DoSomething/product/wiki/Campaign-Template:-Edit-Tab)  
@@ -44,7 +44,7 @@ Closed state  (nami)
 [Fact pages](https://sites.google.com/a/dosomething.org/brand-center/platform/fact-page-11-facts)  
 
 ##Redirects in Nightwing
-[How to Set Up a Redirect]
+[How to Set Up a Redirect](https://github.com/DoSomething/product/wiki/How-to-Set-Up-a-Redirect-in-Nightwing)
 
 ##Global
 [Design Strategy](https://github.com/DoSomething/product/wiki/Global-Design-Strategy) 
