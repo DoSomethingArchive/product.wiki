@@ -13,7 +13,7 @@
 [Hot + Win Module](https://github.com/DoSomething/product/wiki/Hot-Module-and-Win-Module)  
 [Custom Settings](https://github.com/DoSomething/product/wiki/Campaign-Template:-Custom-Settings)     
 
-##Action Guides   
+## Action Guides   
 [Reportbacks](https://github.com/DoSomething/product/wiki/Reportbacks)  
 [Reviewing Reportbacks](https://github.com/DoSomething/phoenix/wiki/Reportback-Reviewing)
 [Translations](https://github.com/DoSomething/product/wiki/Campaign-Translations)  
@@ -21,35 +21,35 @@
 [Location Finder](https://github.com/DoSomething/product/wiki/Location-Finder-Set-Up-(Carto))  
 Closed state  (nami)  
 
-##Homepage
+## Homepage
 [Finder Design](https://github.com/DoSomething/product/wiki/Finder-Design)        
 [Homepage Editing](https://github.com/DoSomething/product/wiki/Homepage-Editing)  
 [Header/Footer](https://github.com/DoSomething/product/wiki/Header-Footer-edit)  
 [Rapid Response](https://github.com/DoSomething/product/wiki/Rapid-Response-(Homepage))
 
-##Onboarding
+## Onboarding
 [Updating Member Count](https://github.com/DoSomething/product/wiki/Changing-Member-Count-in-Onboarding)
 
-##Search
+## Search
 [Search Design](https://github.com/DoSomething/product/wiki/Search-Design)  
 [Refreshing Solr Site Search]
 
-##Static Content  
+## Static Content  
 [Static Design](https://github.com/DoSomething/product/wiki/Static-Content-Design)    
 [Edit](https://sites.google.com/a/dosomething.org/brand-center/platform/static-content)  
 
-##Facts + Fact Pages
+## Facts + Fact Pages
 [Product Design](https://github.com/DoSomething/product/wiki/Fact-Page-Design)  
 [Add a Fact](https://github.com/DoSomething/product/wiki/Facts-and--Fact-Pages)  
 [Fact pages](https://sites.google.com/a/dosomething.org/brand-center/platform/fact-page-11-facts)  
 
-##Redirects in Nightwing
+## Redirects in Nightwing
 [How to Set Up a Redirect](https://github.com/DoSomething/product/wiki/How-to-Set-Up-a-Redirect-in-Nightwing)
 
-##Global
+## Global
 [Design Strategy](https://github.com/DoSomething/product/wiki/Global-Design-Strategy) 
 
-##Mobile App
+## Mobile App
 [Mobile App](https://github.com/DoSomething/product/wiki/Mobile-App)
 
 ## Scholarship Page
