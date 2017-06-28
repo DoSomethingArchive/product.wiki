@@ -32,7 +32,7 @@ Closed state  (nami)
 
 ## Search
 [Search Design](https://github.com/DoSomething/product/wiki/Search-Design)  
-[Refreshing Solr Site Search]
+[Refreshing Solr Site Search](https://github.com/DoSomething/product/wiki/Refreshing-Solr-Site-Search)
 
 ## Static Content  
 [Static Design](https://github.com/DoSomething/product/wiki/Static-Content-Design)    
