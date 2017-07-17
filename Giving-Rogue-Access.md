@@ -9,3 +9,5 @@ For https://rogue.dosomething.org/:
 2. Go to https://aurora.dosomething.org
 3. Search for their email address
 4. Give them Staff Access
+
+If someone needs access to https://rogue-thor.dosomething.org,  you will need to touch base with a Team Bleed Engineer!
