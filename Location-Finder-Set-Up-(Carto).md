@@ -9,26 +9,41 @@ On a map like the one above, members can click on the dot nearest their hometown
 You can login at: [carto.com/login](carto.com/login). The username is admin@dosomething.org and the password is stored in LastPass. This software was previously called CartoDB.
 
 # Set Up CSV
+Maps are created from datasets; in our case, our datasets are in CSV files. Once the campaign lead has created the list of shelters, they should share you on a Google Spreadsheet or CSV using [this template](https://trello.com/c/Rpjz8hQd/1562-location-finder-request-template) on the FRUGS board. 
 
-Maps are created from datasets, which are created from CSVs. Once the campaign lead has created the list of shelters, they should share you on a Google Spreadsheet or CSV using [this template](https://trello.com/c/Rpjz8hQd/1562-location-finder-request-template) on the FRUGS board. The CSV should be in the following format:
+Once they give you this CSV, download, and do some additional cleaning on the file. It should have already been reviewed by the time you receive it. The CSV should be in the following format:
+
 * All fields should have data included. No fields should be blank, except for if address line 2 is not needed.
 * All data should be formatted the same way (two letter abbreviations for states, or all states written out, for example).
 * The zip code field should include leading zeroes. Please make sure that you have changed the format of the content in this field to "zip code."
 * The CSV must include street address, city, state/province, zip code, and country.
 * There should be no typos, all content in spreadsheet should be double checked by the campaign lead for correct spelling and grammar (including capitalizations).
+* If not already present, add a column, Country, and populate it with United States
 
-Once they give you this CSV, download, and do some cleaning on the file. Recommended cleanings:
-* Trim fields
-* Make sure leading zero in the zip is showing up
-* Check "extension" language (looking for consistency)
+Recommended Additional Cleanings:
+* [Trim fields](https://www.ablebits.com/office-addins-blog/2016/11/16/excel-trim-function/)
+* [Make sure leading zero in the zip is showing up](https://www.extendoffice.com/documents/excel/1778-excel-delete-keep-leading-zeros.html)
+* Check "extension" language for the phone number (looking for consistency) - folks submit ext., x, extension. Pick one
 * Check phone number is formatted the same
 * General capitalization
 
-Concatenate Address Line 1 and Address Line 2, so that content from both of these fields are in one field (column title: Address), and separated by a ", " (ex. If address line 1 says, "2405 Main Street" and address line 2 says "Suite 304", concatenation should bring together both pieces of content as "2405 Main Street, Suite 304".) First Name and Last Name fields should also be concatenated to be listed under a column titled Contact Name. Lastly, concatenate City, State, and Zip Code so they all appear under one column header in this format: "Avon, CT 06001" -- this is so that all of these pieces of information can be displayed in one line in the info window:
+Google is a good resource for ways to clean an Excel file quickly, but the Data team is also a good resource.
+
+So that all of these pieces of information can be displayed in one line in the info window:
 
 ![](https://cloud.githubusercontent.com/assets/12396076/17153902/c294ec0c-534c-11e6-9357-35d17e653083.png)
 
-Do not delete any of the fields you concatenated. You will be able to show only the columns you want to, and you will want to reference the "not concatenated" data.
+You'll need to do some Excel work.
+
+1. Create a column called Full Address
+2. [Concatenate](https://www.ablebits.com/office-addins-blog/2015/07/15/excel-concatenate-strings-cells-columns/) Address Line 1 and Address Line 2, so that content from both of these fields are in one field 
+3. ex. If address line 1 says, "2405 Main Street" and address line 2 says "Suite 304", concatenation should bring together both pieces of content as "2405 Main Street, Suite 304".) 
+4. Create a column called Contact Name
+5. First Name and Last Name fields should also be concatenated to be listed under a column titled Contact Name. 
+6. Create a column called City_State_Zip
+7. Concatenate City, State, and Zip Code so they all appear under one column header in this format: "Avon, CT 06001"
+
+Do not delete any of the fields you concatenated.
 
 # Upload Dataset and Create Map
 
