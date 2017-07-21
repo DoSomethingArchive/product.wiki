@@ -33,7 +33,7 @@ So that all of these pieces of information can be displayed in one line in the i
 
 ![](https://cloud.githubusercontent.com/assets/12396076/17153902/c294ec0c-534c-11e6-9357-35d17e653083.png)
 
-You'll need to do some Excel work.
+You'll need to do some Excel work - I would recommend watching some videos on How to Concatenate in Excel.
 
 1. Create a column called Full Address
 2. [Concatenate](https://www.ablebits.com/office-addins-blog/2015/07/15/excel-concatenate-strings-cells-columns/) Address Line 1 and Address Line 2, so that content from both of these fields are in one field 
@@ -45,7 +45,7 @@ You'll need to do some Excel work.
 
 Do not delete any of the fields you concatenated.
 
-# Upload Dataset and Create Map
+# Upload Dataset and Create Map (the below might not be that up to date - refer to Carto documentation!)
 
 Log in to Carto and at the top of the page, choose "Your Datasets" from the menu. 
 
@@ -73,7 +73,9 @@ Sometimes not all the rows will be geo-coded via Postal Codes, you might have to
 # Quirks
 
 * Weirdly, if you are very zoomed into the map as the map creator, that "very zoomed in" view is what is going to appear for folks accessing the map through the link in step 7 above. Always make sure that you've zoomed out the correct amount when exiting the Carto software application.
+
 * The best way to map locations from a CSV onto a map is to geo-reference off the zipcode in the CSV, vs. a street address. This works well because zip codes are always unique, while the Carto software has some issues differentiating "Avon, CT" from "Avon, OH." 😒 
+*
 
 # Updating During Campaign
 
@@ -116,6 +118,6 @@ Note:
 
 # Documentation + Support
 
-As we pay for the software, we have some level of customer support. Use it!
+As we pay for the software, we have some level of customer support. Use it a lot!
 
 Like other softwares that we purchase, Carto has a ton of existing documentation in both [their site](https://carto.com/docs/) and in [forums](http://gis.stackexchange.com/questions/tagged/carto). Use it! 
