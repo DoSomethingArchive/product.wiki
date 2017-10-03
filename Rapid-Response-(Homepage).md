@@ -83,7 +83,9 @@ Redirects can only be set up once you have determined both the dummy campaign UR
 Once everything is set up, test all redirects and the appearance of the site on both desktop and mobile. If the experience is different around the world, be sure to test using [Torguard](https://github.com/DoSomething/phoenix/wiki/VPN-Server-for-Testing-International-Sites), our VPN service.
 
 # Other Homepage Takeovers
+February 2017
 ![allies_transgender_students_homepage](https://cloud.githubusercontent.com/assets/2658867/23570204/3b6a467c-0031-11e7-8180-6b74bce39dcb.png)
 
+October 2017
 ![screen shot 2017-10-03 at 4 08 13 pm](https://user-images.githubusercontent.com/2658867/31146907-1be58140-a856-11e7-9474-4a10f7418752.png)
 
