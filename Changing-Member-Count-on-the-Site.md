@@ -1,11 +1,11 @@
 ### Changing Member Count at the Bottom of Phoenix-ashes Campaign Pages
-1. Update can be made here: https://www.dosomething.org/admin/config/dosomething/dosomething_user
+* Update can be made here: https://www.dosomething.org/admin/config/dosomething/dosomething_user
 
 ### Changing Member Count on Phoenix-next
-1. Update made here: https://github.com/DoSomething/phoenix-next/blob/df641d80ee70ed214328d3d3553a3db631b6e548/resources/assets/components/Page/LandingPage/LandingPage.js#L90-L93
+* Update made here: https://github.com/DoSomething/phoenix-next/blob/df641d80ee70ed214328d3d3553a3db631b6e548/resources/assets/components/Page/LandingPage/LandingPage.js#L90-L93
 
 ### Change Member Count on `/register` Page
-1. Update made here: https://github.com/DoSomething/northstar/blob/d847658f45e9eda61f55e48dd12fa0eb992618e5/resources/lang/en/auth.php#L18
+* Update made here: https://github.com/DoSomething/northstar/blob/d847658f45e9eda61f55e48dd12fa0eb992618e5/resources/lang/en/auth.php#L18
 
 ### Changing Member Count in Onboarding
 1. Go to the [Phoenix Repo](https://github.com/DoSomething/phoenix)
