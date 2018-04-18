@@ -53,8 +53,8 @@
 [Scholarship Hack](https://github.com/DoSomething/product/wiki/Scholarship-Page)
 
 ## Other
-[Optimizely](https://github.com/DoSomething/product/wiki/Optimizely-(AB-Testing-and-Hacks))
 [Updating Member Count on the Site](https://github.com/DoSomething/product/wiki/Changing-Member-Count-on-the-Site)
+[Optimizely](https://github.com/DoSomething/product/wiki/Optimizely-(AB-Testing-and-Hacks))
 
 ## Rogue
 [Rogue Documentation](https://github.com/DoSomething/product/wiki/Rogue-Documentation)
