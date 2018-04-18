@@ -54,7 +54,6 @@
 
 ## Other
 [Optimizely](https://github.com/DoSomething/product/wiki/Optimizely-(AB-Testing-and-Hacks))
-
 [Updating Member Count on the Site](https://github.com/DoSomething/product/wiki/Changing-Member-Count-on-the-Site)
 
 ## Rogue
