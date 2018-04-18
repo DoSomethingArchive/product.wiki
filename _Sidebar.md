@@ -27,9 +27,6 @@
 [Header/Footer](https://github.com/DoSomething/product/wiki/Header-Footer-edit)  
 [Rapid Response](https://github.com/DoSomething/product/wiki/Rapid-Response-(Homepage))
 
-## Onboarding
-[Updating Member Count](https://github.com/DoSomething/product/wiki/Changing-Member-Count-in-Onboarding)
-
 ## Search
 [Search Design](https://github.com/DoSomething/product/wiki/Search-Design)  
 [Refreshing Solr Site Search](https://github.com/DoSomething/product/wiki/Refreshing-Solr-Site-Search)
@@ -57,6 +54,7 @@
 
 ## Other
 [Optimizely](https://github.com/DoSomething/product/wiki/Optimizely-(AB-Testing-and-Hacks))
+[Updating Member Count on the Site](https://github.com/DoSomething/product/wiki/Changing-Member-Count-on-the-Site)
 
 ## Rogue
 [Rogue Documentation](https://github.com/DoSomething/product/wiki/Rogue-Documentation)
