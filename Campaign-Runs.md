@@ -1,6 +1,6 @@
 # Definition
 
-Campaign runs are nodes that:
+Campaign runs:
 
 a) store campaign sign up and reportback activity during a set amount of time  
 b) determine whether the associated campaign is in its active or closed state  
@@ -21,6 +21,11 @@ For these different scenarios, we want to group activity in a meaningful way. Fo
 
 To set up a run on a new campaign, you first need to [create a campaign](https://github.com/DoSomething/product/wiki/Campaign-Template-Overview). Then, create a new run in the Drupal configuration by going to Content > Add Content > Campaign Run while logged in as an admin.
 
+**If you are adding a run to an existing campaign**, you *must* close the previous run. You can do this by going to the campaign edit page in Drupal, clicking the campaign run, and setting a close date. Read the instructions around choosing a date!
+
+![](https://user-images.githubusercontent.com/2658867/41780410-a61a5096-7602-11e8-92fa-746220d43427.png)
+![](https://user-images.githubusercontent.com/2658867/41780424-b0c2930a-7602-11e8-898d-049e3726fac2.png)
+
 ### Basic Info
 Fill out the description and title fields, and then type the campaign name in the "campaign" field slowly. A list of campaigns that match what you've entered thus far will appear and you can then choose the correct campaign in the dropdown menu.
 
@@ -30,21 +35,22 @@ These dates determine whether the campaign is open or closed, and group sign up 
 
 To select an end date, click "Show End Date" and use the dropdown menu to select a date. Be sure the date is correct, and not simply the date that autofills in the field. If the campaign is translated and open across different translations, then the start and end dates must be correctly set for every translation of the run. 
 
-### What You Did, The Buzz, and Winners
+![](https://user-images.githubusercontent.com/2658867/41780424-b0c2930a-7602-11e8-898d-049e3726fac2.png)
 
+### What You Did, The Buzz, and Winners
+_This is only for campaigns that are on Ashes._
 When the current date is after the campaign run's end date, this content appears in the campaign closed state ([example](https://www.dosomething.org/us/campaigns/bake-sales-babies)). These fields are filled out by the campaign lead. Regardless if they are filled out or not, however, the campaign will close 5 minutes after the set end date.
 
-The inner workings of these three sections are detailed here (link).
+# Setting a Run on a Campaign in Ashes
 
-# Setting a Run (on the Campaign Node)
-
-Once a run is created, head to the campaign node and the "Current Run" field under "Basic Info." The run you created and associated with the campaign should appear in that field's dropdown menu.
-
-# Translating a Run
-
-If a campaign is going to be active across multiple translations, you'll need to translate the run (by going to the run node, clicking the translate tab, and clicking add in the column titled "Operations" in the appropriate translation row). Once you've added a translation, check to see that the description, title, campaign, and timing fields are set correctly, and save. Return to the associated campaign node, go to the translation of the campaign you need to set a run for, and set the run under the "Current Run" field.
-
-Please note that associated runs will _not_ appear in the dropdown menu for translations unless the _run node_ is translated correctly.
+Once a run is created:
+1. Head to the campaign node and the "Current Run" field under "Basic Info." 
+2. If there is a run already associated with it, you **must* double check that a close date has already been applied. Check this by clicking the campaign run link there and seeing if there's an end date.
+![](https://user-images.githubusercontent.com/2658867/41780410-a61a5096-7602-11e8-92fa-746220d43427.png)
+![](https://user-images.githubusercontent.com/2658867/41780424-b0c2930a-7602-11e8-898d-049e3726fac2.png)
+3. The run you created and associated with the campaign should appear in that field's dropdown menu.
+4. Pick that
+5. Save the page
 
 # When You Should Set a New Run
 
@@ -53,12 +59,20 @@ Create and set a new run for a campaign when:
 * You do not want members to be able to add to their previous impact total (because now there is a competition running or because it may give someone an unfair chance in a scholarship drawing).
 * You want to be able to separate future signups and/or reportbacks from previous sign ups, and don’t have a reason to create a new campaign (ex. you’re adding a scholarship opportunity).
 * Signup and reportback activity is going to be behave dramatically differently than it has in the past.
+* You are re-opening a campaign
 
 If a campaign is going to be active in more than one translation, think very critically about whether the activity should be grouped across translations. Here's a couple of ways to think about it:
 * Thumb Wars is running without a sponsor, and it is decided that the campaign that can run in both US EN and GL EN, both on run 3. In the US, the campaign has a scholarship for the entirety of March and April. At the end of April, we close the campaign in the US, but want to keep the GL EN translation open. Because we don't want the sign up and reportback numbers to continue increasing while the campaign is open for GL EN members, we should end run 3 for both US EN and GL EN users, create a run 4 in GL EN, and associate it with the GL EN translation of the campaign node.
 * Beat the Microbead is a campaign that was created in both US EN and GL EN, with both translations set to run 1. On the very last day of June 2016 (I'm making this up) we saw related legislation pass in the US, meaning that members don't need to do the campaign anymore. However, microbeads are still is a problem in the rest of the world, so we would want keep that open for global members to fight the good fight. In this case, we should close run 1 of both the US EN and GL EN translations, create a run 2 in GL EN with no end date, and change the "Current Run" field on the GL EN translation of the campaign to run 2. The US EN translation should continue to be associated with run 1 in the "Current Run" field.
 
-# Runs + Mobile Commons
+# Archived Below
+**Translating a Run**
+
+If a campaign is going to be active across multiple translations, you'll need to translate the run (by going to the run node, clicking the translate tab, and clicking add in the column titled "Operations" in the appropriate translation row). Once you've added a translation, check to see that the description, title, campaign, and timing fields are set correctly, and save. Return to the associated campaign node, go to the translation of the campaign you need to set a run for, and set the run under the "Current Run" field.
+
+Please note that associated runs will _not_ appear in the dropdown menu for translations unless the _run node_ is translated correctly.
+
+**Runs + Mobile Commons**
 
 Some campaigns (SMS Component and SMS-Only, see definitions [here](https://github.com/DoSomething/quasar/wiki/Glossary)) have activity that exists in both Drupal and Mobile Commons. To identify which Mobile Commons campaign is associated with which campaign in Drupal, we use the description field on Mobile Commons, here:
 
